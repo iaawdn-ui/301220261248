@@ -71,7 +71,8 @@ class Track:
 
     def __init__(self, img: Image.Image, x=0, y=0, t0=0.0, dur=0.8, dx=0, dy=0,
                  ease="outquart", fade="in", alpha=1.0, clip=None, stagger=0.0,
-                 drift=(0.0, 0.0), t_out=None, out_dur=0.5, out_dy=-18, out_dx=0):
+                 drift=(0.0, 0.0), t_out=None, out_dur=0.5, out_dy=-18, out_dx=0,
+                 pos=None):
         self.img = img
         self.x, self.y = x, y
         self.t0, self.dur = t0, max(0.001, dur)
@@ -84,10 +85,21 @@ class Track:
         self.drift = drift
         self.t_out, self.out_dur = t_out, out_dur
         self.out_dy, self.out_dx = out_dy, out_dx
+        self.pos = pos
 
     def state(self, t):
         if t < self.t0:
             return None
+        if self.pos is not None:
+            x, y = self.pos(t)
+            a = self.alpha * clamp((t - self.t0) / min(0.45, max(self.dur, 0.001)))
+            if self.t_out is not None and t >= self.t_out:
+                q = clamp((t - self.t_out) / self.out_dur)
+                a *= 1 - q
+                y += self.out_dy * q
+                if q >= 1:
+                    return None
+            return (x, y, a) if a > 0.004 else None
         p = clamp((t - self.t0) / self.dur)
         e = self.ease(p)
         x = self.x + self.dx * (1 - e)
