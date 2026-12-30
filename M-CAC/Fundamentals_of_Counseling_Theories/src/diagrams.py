@@ -183,13 +183,13 @@ def d_iceberg(d, p):
     a1 = step(p, 0.12)
     d.polygon([(820, 440), (910, 310), (980, 250), (1050, 310), (1140, 440),
                (1380, 690), (1260, 820), (700, 820), (580, 680)],
-              fill=rgba((238, 249, 253), a1), outline=rgba((150, 198, 218), a1), width=3)
-    layers = [(260, 430, "CONSCIOUS", "What I know I am thinking and feeling now", NAVY),
-              (470, 620, "PRECONSCIOUS", "Memories I can recall with a little effort", TEAL),
-              (655, 820, "UNCONSCIOUS", "Hidden feelings, wishes & early memories", CORAL)]
-    for i, (y0, y1, t, s, c) in enumerate(layers):
+              fill=rgba((206, 231, 243), a1), outline=rgba((92, 155, 185), min(1.0, a1*1.0)), width=5)
+    layers = [(260, 430, "CONSCIOUS", "What I know I am thinking and feeling now", NAVY, (232, 239, 248)),
+              (470, 620, "PRECONSCIOUS", "Memories I can recall with a little effort", TEAL, TEAL_L),
+              (655, 820, "UNCONSCIOUS", "Hidden feelings, wishes & early memories", CORAL, CORAL_L)]
+    for i, (y0, y1, t, s, c, bgc) in enumerate(layers):
         a = step(p, 0.22 + i*0.22)
-        d.rectangle((1480, y0, 1800, y1), fill=rgba(WHITE, a), outline=rgba(c, a), width=3)
+        d.rectangle((1480, y0, 1800, y1), fill=rgba(bgc, a), outline=rgba(c, a), width=3)
         d.text((1500, y0+18), t, font=font(21, True), fill=rgba(c, a))
         for j, ln in enumerate(wrapped(d, s, font(17), 285)):
             d.text((1500, y0+56+j*24), ln, font=font(17), fill=rgba(INK, a))

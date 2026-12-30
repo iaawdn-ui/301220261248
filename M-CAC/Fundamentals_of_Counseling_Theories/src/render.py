@@ -60,11 +60,12 @@ def ambient(d, p, dark=False):
     c = (255, 255, 255, 7) if dark else (14, 138, 138, 7)
     c2 = (242, 169, 59, 10) if dark else (242, 169, 59, 8)
     shift = int(24 * p)
-    d.ellipse((1780 + shift, -170, 2080 + shift, 130), fill=c2)
+    # top-right accent stays right of the module label (ends at x = W-64) and below it
+    d.ellipse((1876 + shift, -240, 2180 + shift, 70), fill=c2)
     d.ellipse((-190 - shift, 960, 110 - shift, 1260), fill=c)
     for i in range(2):
-        x = 1790 + i*44 - shift
-        d.line((x, 0, x - 90, 130), fill=c2, width=2)
+        x = 1976 + i*44 - shift
+        d.line((x, 0, x - 64, 118), fill=c2, width=2)
 
 def build_background(slide, p):
     kind = slide["kind"]
@@ -216,7 +217,11 @@ def draw_content(d, slide, p):
     bullets = slide.get("bullets", [])
     has_ex = bool(slide.get("example"))
     has_tk = bool(slide.get("takeaway"))
-    bottom = 1000 - (92 if has_tk else 0) - (190 if has_ex else 0)
+    ex_lines, ex_h = [], 0
+    if has_ex:
+        ex_lines = wrap(d, slide["example"], f(23), 1640)[:3]
+        ex_h = max(112, 74 + len(ex_lines)*31 + 18)
+    bottom = 1000 - (92 if has_tk else 0) - ((12 + ex_h + 18) if has_ex else 0)
     avail = bottom - (y + 20)
     n = max(1, len(bullets))
     row_h = min(104, avail / n)
@@ -233,11 +238,12 @@ def draw_content(d, slide, p):
     if has_ex:
         a = step(p, 0.72, 0.26)
         dx = int((1-a)*40)
-        D.box(d, 96+dx, 1000-(92 if has_tk else 0)-176, 1728, 164, a,
+        ex_top = 1000 - (92 if has_tk else 0) - 12 - ex_h
+        D.box(d, 96+dx, ex_top, 1728, ex_h, a,
               fill=AMBER_L, outline=(238, 206, 150), radius=14, accent=AMBER)
-        d.text((134+dx, 1000-(92 if has_tk else 0)-162), "EVERYDAY EXAMPLE", font=f(17, True), fill=rgba((168, 108, 20), a))
-        for j, ln in enumerate(wrap(d, slide["example"], f(23), 1640)[:3]):
-            d.text((134+dx, 1000-(92 if has_tk else 0)-128+j*31), ln, font=f(23), fill=rgba(INK, a))
+        d.text((134+dx, ex_top+16), "EVERYDAY EXAMPLE", font=f(17, True), fill=rgba((168, 108, 20), a))
+        for j, ln in enumerate(ex_lines):
+            d.text((134+dx, ex_top+50+j*31), ln, font=f(23), fill=rgba(INK, a))
     if has_tk:
         a = step(p, 0.84, 0.20)
         d.rounded_rectangle((96, 906, 1824, 986), radius=12, fill=rgba(TEAL, a))
@@ -260,15 +266,21 @@ def draw_example(d, slide, p):
     panels = [("EVERYDAY SITUATION", slide.get("situation",""), CORAL_L, CORAL),
               ("WHAT THE THEORY ASKS", slide.get("analysis",""), TEAL_L, TEAL),
               ("TRY THIS IN PRACTICE", slide.get("action",""), AMBER_L, AMBER)]
+    bodies = [wrap(d, b, f(28), 1620)[:3] for _, b, _, _ in panels]
+    heights = [max(132, 68 + len(bl)*38 + 28) for bl in bodies]
+    gap = 26
+    top = 340 + max(0, (600 - sum(heights) - gap*2) // 2)
+    yy = top
     for i, (t, body, bg, c) in enumerate(panels):
         a = step(p, 0.24 + i*0.18)
         dx = int((1-a)*44)
         x = 96 + dx
-        y = 340 + i*205
-        D.box(d, x, y, 1728, 178, a, fill=bg, outline=LINE, radius=14, accent=c)
-        d.text((x+36, y+22), t, font=f(19, True), fill=rgba(c, a))
-        for j, ln in enumerate(wrap(d, body, f(26), 1640)[:3]):
-            d.text((x+36, y+68+j*36), ln, font=f(26), fill=rgba(INK, a))
+        y = yy
+        D.box(d, x, y, 1728, heights[i], a, fill=bg, outline=LINE, radius=14, accent=c)
+        d.text((x+36, y+20), t, font=f(19, True), fill=rgba(c, a))
+        for j, ln in enumerate(bodies[i]):
+            d.text((x+36, y+62+j*38), ln, font=f(28), fill=rgba(INK, a))
+        yy += heights[i] + gap
 
 def draw_comparison(d, slide, p):
     draw_header(d, slide, p)
@@ -277,16 +289,20 @@ def draw_comparison(d, slide, p):
     gap = 22
     cw = (1728 - gap*(n-1)) // n
     colors = [NAVY, TEAL, AMBER, CORAL]
+    bodies = [wrap(d, body, f(23), cw-48)[:7] for _, body in cols]
+    need = max([110 + len(b)*38 + 28 for b in bodies] or [260])
+    card_h = max(240, min(470, need))
+    y0 = 340 + max(0, (520 - card_h) // 2)
     for i, (head, body) in enumerate(cols):
         a = step(p, 0.24 + i*0.14)
         dy = int((1-a)*26)
         x = 96 + i*(cw+gap)
-        y = 340 + dy
+        y = y0 + dy
         c = colors[i % len(colors)]
-        D.box(d, x, y, cw, 470, a, fill=WHITE, outline=LINE, radius=14)
+        D.box(d, x, y, cw, card_h, a, fill=WHITE, outline=LINE, radius=14)
         d.rounded_rectangle((x, y, x+cw, y+78), radius=14, fill=rgba(c, a))
         d.text((x+24, y+22), head, font=f(23, True), fill=rgba(INK if c==AMBER else WHITE, a))
-        for j, ln in enumerate(wrap(d, body, f(23), cw-48)[:7]):
+        for j, ln in enumerate(bodies[i]):
             d.text((x+24, y+110+j*38), ln, font=f(23), fill=rgba(INK, a))
     if slide.get("caption"):
         a = step(p, 0.82, 0.20)

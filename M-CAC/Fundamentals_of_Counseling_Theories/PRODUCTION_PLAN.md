@@ -97,4 +97,6 @@ Every module uses **simple English**, at least two **everyday examples** (e.g., 
 - ✅ Renderer verified end-to-end: Part 1 MP4 at 1920×1080, 30 fps, H.264 + AAC stereo, 11.76 min
 - ✅ Zero zoom / scale transforms; presentation-style entrances (wipe-reveal, staggered rise-and-fade, fly-in, cascade, stroke draw-on) + 4 transition types (push, wipe, dissolve, split)
 - ✅ Exact footer credit on every slide; encomium strictly on intro cover; zero faith-related content
-- ⏳ Remaining narration clips (`seg_010`–`seg_052`) — voice synthesis platform limits generation to 10 clips per conversation turn, so these are produced in batches on "Continue", then the full master is assembled.
+- ✅ All 53 narration clips synthesized (`seg_000`–`seg_052`), 8,525 words, single `voice-01` speaker, loudness-normalised to −16 LUFS
+- ✅ Layout QA pass: module label cleared of the corner accent, iceberg contrast raised, cards/panels now size to their content, closing slide re-checked
+- ⏳ Final 80-slide master render in progress (target ≥ 60 min, 1920×1080, 30 fps)
