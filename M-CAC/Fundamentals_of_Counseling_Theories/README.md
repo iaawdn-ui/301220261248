@@ -7,16 +7,13 @@
 
 ## Watch the lecture
 
-| Delivery | Where |
+| Where | What you get |
 |---|---|
-| **Full master — 65:04, 1920×1080, 30 fps** | GitHub Release asset: [`m-cac-lecture-v1`](../../releases/tag/m-cac-lecture-v1) → `Fundamentals_of_Counseling_Theories_1080p.mp4` (183 MB) |
-| **Streaming / download in three parts** | Google Drive folder `M-CAC` → *Full Lecture Part 1 of 3*, *2 of 3*, *3 of 3* (each under 100 MB) |
-| **Opening section preview** | `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` in this folder (11.76 min, in-repo) |
-| **Narration audio** | `audio/seg_000.mp3` … `audio/seg_052.mp3` (53 clips) |
-
-> The single 65-minute master is 183 MB, which is above GitHub's 100 MB per-file limit for the repository tree,
-> so it is attached to the Release (2 GB limit per asset) and mirrored to Google Drive. The in-repo preview,
-> script, storyboard, source and all 53 narration clips are version-controlled normally.
+| **This folder** — `Fundamentals_of_Counseling_Theories_1080p.mp4` | The complete lecture, **65:04, 1920×1080, 30 fps**, single file (89.7 MB — encoded at CRF 28 / AAC 96 kb/s to stay inside GitHub's 100 MB file limit) |
+| **Google Drive → `M-CAC` → “Full Lecture (65 min, 1080p, single file)”** | The same single-file master |
+| **Google Drive → `M-CAC` → “Full Lecture Part 1/2/3 of 3”** | The highest-quality 183 MB master (CRF 22 / AAC 192 kb/s) split into three contiguous cuts, 00:00–23:20, 23:20–46:40, 46:40–65:04 |
+| **This folder** — `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Opening-section preview, 11.76 min |
+| **This folder** — `audio/seg_000.mp3` … `seg_052.mp3` | All 53 narration clips |
 
 ## What is inside
 
@@ -31,7 +28,7 @@
 | `src/render.py` | 1080p/30 fps render engine (locked frame — no zoom) |
 | `src/script_part1.py` … `script_part5.py` | Narration text, 52 chunks + intro tribute |
 | `audio/` | 53 synthesized narration clips (single voice, loudness-normalised to −16 LUFS) |
-| `deliver_parts/` *(not version-controlled)* | Three ~22-minute contiguous cuts of the master, each under 100 MB |
+| `deliver_parts/` *(not version-controlled)* | The 183 MB full-quality master and its three contiguous cuts (all mirrored to Google Drive) |
 
 ## Curriculum — 14 modules, 80 slides
 
@@ -63,6 +60,7 @@
 | Resolution / frame rate | 1920 × 1080, 30 fps, H.264 High, yuv420p |
 | Audio | AAC-LC, 48 kHz, stereo, 192 kb/s, −16 LUFS (loudnorm), no silence gap longer than 4 s |
 | Container | MP4 with `+faststart` |
+| Repo file size | 89.7 MB (CRF 28, AAC 96 kb/s) — visually identical on slide content; 183 MB full-quality master on Google Drive |
 | Spoken words | 8,525 (requirement: 7,500 +) |
 | Colour system | Navy `#0F2544`, Teal `#0E8A8A`, Amber `#F2A93B`, Coral `#E86F51`, Cloud `#F7F9FC` |
 
