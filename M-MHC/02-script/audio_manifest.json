@@ -49,13 +49,65 @@
    "file": "01-assets/audio/narration/sc03_02.mp3",
    "scene": "03",
    "seconds": 86.31
+  },
+  {
+   "file": "01-assets/audio/narration/sc03_03.mp3",
+   "scene": "03",
+   "seconds": 79.57
+  },
+  {
+   "file": "01-assets/audio/narration/sc03_04.mp3",
+   "scene": "03",
+   "seconds": 78.47
+  },
+  {
+   "file": "01-assets/audio/narration/sc04_01.mp3",
+   "scene": "04",
+   "seconds": 81.76
+  },
+  {
+   "file": "01-assets/audio/narration/sc04_02.mp3",
+   "scene": "04",
+   "seconds": 87.61
+  },
+  {
+   "file": "01-assets/audio/narration/sc04_03.mp3",
+   "scene": "04",
+   "seconds": 88.19
+  },
+  {
+   "file": "01-assets/audio/narration/sc04_04.mp3",
+   "scene": "04",
+   "seconds": 75.18
+  },
+  {
+   "file": "01-assets/audio/narration/sc04_05.mp3",
+   "scene": "04",
+   "seconds": 60.26
+  },
+  {
+   "file": "01-assets/audio/narration/sc05_01.mp3",
+   "scene": "05",
+   "seconds": 91.01
+  },
+  {
+   "file": "01-assets/audio/narration/sc05_02.mp3",
+   "scene": "05",
+   "seconds": 89.84
+  },
+  {
+   "file": "01-assets/audio/narration/sc05_03.mp3",
+   "scene": "05",
+   "seconds": 79.75
   }
  ],
  "scenes": {
   "00": 25.76,
   "01": 178.76,
   "02": 321.48,
-  "03": 169.56
+  "03": 327.6,
+  "04": 393.0,
+  "05": 260.6
  },
- "narration_total_seconds": 695.56
+ "narration_total_seconds": 1507.2
 }
