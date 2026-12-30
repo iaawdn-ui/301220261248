@@ -397,7 +397,7 @@ def build_timeline(audio_dir=None):
 def encode_frames(frames, out_path, crf=20):
     cmd = [ffmpeg(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-c:v", "libx264", "-preset", "ultrafast", "-crf", str(crf),
+           "-c:v", "libx264", "-preset", "fast", "-crf", str(crf),
            "-pix_fmt", "yuv420p", "-video_track_timescale", "30000", out_path]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for fr in frames:
@@ -409,7 +409,7 @@ def encode_frames(frames, out_path, crf=20):
 def encode_hold(still_path, duration, out_path):
     cmd = [ffmpeg(), "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS),
            "-i", still_path, "-t", f"{duration:.3f}",
-           "-c:v", "libx264", "-preset", "ultrafast", "-crf", "20",
+           "-c:v", "libx264", "-preset", "slow", "-crf", "22",
            "-pix_fmt", "yuv420p", "-video_track_timescale", "30000", out_path]
     subprocess.run(cmd, check=True)
 
@@ -426,9 +426,13 @@ def render(timeline, seg_dir, max_slides=None, log=print):
         frames = [slide_frame(s, (k+1)/ANIM_FRAMES, len(SLIDES), prev) for k in range(ANIM_FRAMES)]
         final = frames[-1]
         final.save(still_path)
-        encode_frames(frames, anim_path)
-        hold_dur = max(0.2, item["duration"] - ANIM_FRAMES/FPS)
-        encode_hold(still_path, hold_dur, hold_path)
+        anim_dur = ANIM_FRAMES / FPS
+        hold_dur = max(0.2, item["duration"] - anim_dur)
+        # resumable: reuse already-finished segments from an interrupted run
+        if not (os.path.exists(anim_path) and abs(media_duration(anim_path) - anim_dur) < 0.25):
+            encode_frames(frames, anim_path)
+        if not (os.path.exists(hold_path) and abs(media_duration(hold_path) - hold_dur) < 0.30):
+            encode_hold(still_path, hold_dur, hold_path)
         parts.extend([anim_path, hold_path])
         prev = final
         if i % 10 == 0 or i == n-1:
@@ -488,7 +492,8 @@ if __name__ == "__main__":
     print(f"Slides in scope: {len(tl)}   Estimated full runtime: {total/60:.2f} min")
     audio_chunks = [c for c in sorted(set(i["chunk"] for i in tl)) if os.path.exists(os.path.join(ROOT, "audio", f"seg_{c:03d}.mp3"))]
     print(f"Audio clips available: {len(audio_chunks)}  (chunks {min(audio_chunks)}..{max(audio_chunks)})")
-    parts = render(tl, args.segments, max_slides=args.max_slides)
+    parts = render(tl, args.segments, max_slides=args.max_slides,
+                   log=lambda m: print(m, flush=True))
     n = len(parts)//2
     vid_dur = sum(i["duration"] for i in tl[:n])
     wav = os.path.join(ROOT, args.segments, "narration.wav")
