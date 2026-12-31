@@ -18,6 +18,8 @@
 | `audio/seg_000.mp3 … seg_052.mp3` — narration masters | MP3, 64 kb/s | 53 clips | — | see `audio/` |
 | `captions/…en.srt` / `…en.vtt` — English subtitles | SRT / WebVTT | 906 cues over 65:04 | 84,437 B / 81,024 B | `1486566227efc7b47c894f2ea0dccaf29ee52033409377e03e68ed3c82b3be07` (SRT) · `19c39dd9deb970cb87ce43ad5bbd5c974a527afb9f67b48750e8726ba6b6bd56` (VTT) |
 | `caption_preview_sample.mp4` — 30 s sample with captions burned in | MP4 (H.264/AAC) | 00:30, 1920×1080 | 727,486 B | `9f989e059148e2008d68b51495346ba411fdef87b72d2c5a8fa1e52a2a8315c0` |
+| `TRANSCRIPT.md` — timestamped transcript | Markdown | 8,525 words / 15 sections / 155 paragraphs | 56,252 B | `e3cfe26a745a65d84f9850df70777e7855b3caccad343b605c6f176850e8c564` |
+| `TRANSCRIPT.txt` — same transcript, plain text | Text | 8,525 words | 56,550 B | `bcd90970ccc045011331aab14185f7666939fabd46747f0c55c257444e0a106f` |
 | `assets/` — hyper-photorealistic cover + 3 section openers | PNG / JPG | — | — | see `assets/` |
 | `src/` — storyboard (80 slides), 32 diagrams, renderer | Python | — | — | see `src/` |
 
@@ -68,6 +70,7 @@ EOF
 | Visual layout | all 80 slides rendered and inspected as contact sheets | label clearance, card/panel sizing, diagram contrast all corrected |
 | Faith-content scan | regex scan of script, slides and chapter map | no faith-related teaching content |
 | Captions | generated from the script with the real segment starts; every cue ≤ 12 words / ≤ 88 characters / 2 lines, no cue ends on a function word, no cue on screen under 1.2 s | 906 cues, 0 overlaps, mean 3.59 s per cue, mean 15.8 characters/s, first cue 00:00.000, last ends 64:52.99 |
+| Transcript | derived from the caption cues, so the words are exactly what was narrated | 8,525 words, 155 paragraphs, word-for-word identical to `LECTURE_SCRIPT.md`, same 4,000 Hz sync anchors as the video |
 
 ## 5. Where the files live
 
