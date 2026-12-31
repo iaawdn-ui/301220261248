@@ -177,40 +177,39 @@ def render(base_fn, tracks, duration, out_path, audio=None, fps=T.FPS,
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE,
                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     n = int(round(duration * fps))
-    static = None
-    prev_base = None
     for f in range(n):
         t = f / fps
-        b = base_fn(t)
-        if prev_base is not None and b is prev_base[0]:
-            canvas = prev_base[1].copy()
-        else:
-            canvas = b.copy()
-            prev_base = (b, b)
-        for tr in tracks:
-            st = tr.state(t)
-            if st is None:
-                continue
-            x, y, a = st
-            layer = tr.img
-            cl = tr.clip(t) if callable(tr.clip) else tr.clip
-            if cl:
-                cx0, cy0, cx1, cy1 = cl
-                sx, sy = int(max(0, cx0 - x)), int(max(0, cy0 - y))
-                ex, ey = int(min(layer.width, cx1 - x)), int(min(layer.height, cy1 - y))
-                if ex <= sx or ey <= sy:
-                    continue
-                layer = layer.crop((sx, sy, ex, ey))
-                x, y = x + sx, y + sy
-            if a < 0.999:
-                layer = with_alpha(layer, a)
-            canvas.alpha_composite(layer, (int(round(x)), int(round(y))))
+        canvas = compose(base_fn, tracks, t)
         proc.stdin.write(canvas.convert("RGB").tobytes())
         if verbose and f % fps == 0 and progress:
             progress(f // fps, duration)
     proc.stdin.close()
     proc.wait()
     return out_path
+
+
+def compose(base_fn, tracks, t):
+    """Composite every visible track at time t into one RGBA frame."""
+    canvas = base_fn(t).copy()
+    for tr in tracks:
+        st = tr.state(t)
+        if st is None:
+            continue
+        x, y, a = st
+        layer = tr.img
+        cl = tr.clip(t) if callable(tr.clip) else tr.clip
+        if cl:
+            cx0, cy0, cx1, cy1 = cl
+            sx, sy = int(max(0, cx0 - x)), int(max(0, cy0 - y))
+            ex, ey = int(min(layer.width, cx1 - x)), int(min(layer.height, cy1 - y))
+            if ex <= sx or ey <= sy:
+                continue
+            layer = layer.crop((sx, sy, ex, ey))
+            x, y = x + sx, y + sy
+        if a < 0.999:
+            layer = with_alpha(layer, a)
+        canvas.alpha_composite(layer, (int(round(x)), int(round(y))))
+    return canvas
 
 
 # --------------------------------------------------------------------- measure
