@@ -9,3 +9,15 @@ M-MHC/01-assets/audio/*.m4a
 __pycache__/
 *.pyc
 .venv/
+.pylibs/
+
+# ---- M-CAC render scratch and transfers ----
+M-CAC/Fundamentals_of_Counseling_Theories/render/
+M-CAC/Fundamentals_of_Counseling_Theories/qa/
+M-CAC/Fundamentals_of_Counseling_Theories/qa_stills/
+M-CAC/Fundamentals_of_Counseling_Theories/test_copy.mp4
+*.zip
+# highest-quality 183 MB master + its three contiguous cuts live in deliver_parts/ (mirrored to Google Drive);
+# the repo ships the 90 MB GitHub-friendly encode of the same 65-minute lecture
+M-CAC/Fundamentals_of_Counseling_Theories/deliver_parts/
+M-CAC/Fundamentals_of_Counseling_Theories/render_full.log
