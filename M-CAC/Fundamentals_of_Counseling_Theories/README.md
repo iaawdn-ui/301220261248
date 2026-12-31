@@ -14,6 +14,7 @@
 | **Google Drive → `M-CAC` → "Full Lecture Part A / Part B"** | The lecture in two halves (00:00–32:48 and 32:48–65:04), split exactly on a block pause so no sentence is cut, for slower connections |
 | **This folder** — `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Opening-section preview, 11:46 |
 | **This folder** — `CHAPTERS.md` | Chapter timestamps + all 80 slides with start times |
+| **This folder** — `captions/` | English subtitles (`.srt` and `.vtt`, 923 cues) — load next to the video in VLC, QuickTime, Windows Media Player or a web player |
 | **This folder** — `audio/seg_000.mp3` … `seg_052.mp3` | All 53 narration clips |
 
 ## What is inside
@@ -22,6 +23,7 @@
 |---|---|
 | `LECTURE_SCRIPT.md` | Complete narration script — **8,525 spoken words**, 53 segments |
 | `CHAPTERS.md` | Module chapter timestamps + full 80-slide index (jump straight to any topic) |
+| `captions/` | Sidecar English captions — `Fundamentals_of_Counseling_Theories.en.srt` and `.vtt`, generated from the script by `src/make_captions.py` |
 | `PRODUCTION_PLAN.md` | Production blueprint and status log |
 | `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Rendered narrated opening section (11.76 min, 1080p) |
 | `assets/` | Hyper-photorealistic cover art + three section-opener illustrations |

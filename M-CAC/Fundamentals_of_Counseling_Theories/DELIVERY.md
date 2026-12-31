@@ -16,6 +16,7 @@
 | `LECTURE_SCRIPT.md` — full narration script | Markdown | 8,525 words / 53 segments | 54,798 B | `8d6f06cc243da827383ed5f97c24609cd5ee92e9b20195a7e4b1dd9c7326901e` |
 | `CHAPTERS.md` — chapter map + 80-slide index | Markdown | 15 chapters | 8,968 B | `2702f2df6226e31f2f8d828a39cbb8571ff4307f3d8b9e4080e99348dae4e261` |
 | `audio/seg_000.mp3 … seg_052.mp3` — narration masters | MP3, 64 kb/s | 53 clips | — | see `audio/` |
+| `captions/…en.srt` / `…en.vtt` — English subtitles | SRT / WebVTT | 923 cues over 65:04 | — | see `captions/` |
 | `assets/` — hyper-photorealistic cover + 3 section openers | PNG / JPG | — | — | see `assets/` |
 | `src/` — storyboard (80 slides), 32 diagrams, renderer | Python | — | — | see `src/` |
 
@@ -65,6 +66,7 @@ EOF
 | No zoom | frame differencing inside a static hold | mean difference 0.0, no scale change |
 | Visual layout | all 80 slides rendered and inspected as contact sheets | label clearance, card/panel sizing, diagram contrast all corrected |
 | Faith-content scan | regex scan of script, slides and chapter map | no faith-related teaching content |
+| Captions | generated from the script with the real segment starts; every cue ≤ 12 words / 2 lines | 923 cues, no gaps or overlaps, first cue 00:00.000, last ends 64:52.99 |
 
 ## 5. Where the files live
 
