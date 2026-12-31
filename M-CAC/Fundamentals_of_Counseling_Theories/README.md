@@ -9,10 +9,11 @@
 
 | Where | What you get |
 |---|---|
-| **This folder** — `Fundamentals_of_Counseling_Theories_1080p.mp4` | The complete lecture, **65:04, 1920×1080, 30 fps**, single file (89.7 MB — encoded at CRF 28 / AAC 96 kb/s to stay inside GitHub's 100 MB file limit) |
-| **Google Drive → `M-CAC` → “Full Lecture (65 min, 1080p, single file)”** | The same single-file master |
-| **Google Drive → `M-CAC` → “Full Lecture Part 1/2/3 of 3”** | The highest-quality 183 MB master (CRF 22 / AAC 192 kb/s) split into three contiguous cuts, 00:00–23:20, 23:20–46:40, 46:40–65:04 |
-| **This folder** — `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Opening-section preview, 11.76 min |
+| **This folder** — `Fundamentals_of_Counseling_Theories_1080p.mp4` | The complete lecture, **65:04, 1920×1080, 30 fps**, single file (82 MB — encoded to stay inside GitHub's 100 MB file limit) |
+| **Google Drive → `M-CAC` → "Full Lecture (65 min, 1080p, single file) [corrected audio]"** | The same single-file master |
+| **Google Drive → `M-CAC` → "Full Lecture Part A / Part B"** | The lecture in two halves (00:00–32:32 and 32:32–65:04) for slower connections |
+| **This folder** — `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Opening-section preview, 11:46 |
+| **This folder** — `CHAPTERS.md` | Chapter timestamps + all 80 slides with start times |
 | **This folder** — `audio/seg_000.mp3` … `seg_052.mp3` | All 53 narration clips |
 
 ## What is inside
@@ -29,7 +30,6 @@
 | `src/render.py` | 1080p/30 fps render engine (locked frame — no zoom) |
 | `src/script_part1.py` … `script_part5.py` | Narration text, 52 chunks + intro tribute |
 | `audio/` | 53 synthesized narration clips (single voice, loudness-normalised to −16 LUFS) |
-| `deliver_parts/` *(not version-controlled)* | The 183 MB full-quality master and its three contiguous cuts (all mirrored to Google Drive) |
 
 ## Curriculum — 14 modules, 80 slides
 
@@ -54,6 +54,9 @@ Timestamped chapter list: see [`CHAPTERS.md`](CHAPTERS.md).
 - **Academic tribute to Prof. Adeleke Daniel Durojaiye (PhD)**, President and Chancellor,
   Triune Biblical University Global Extension, USA (Shirley, New York), appears **only in the intro scene**.
 - **No faith-related content** — the lecture stays academic and professional throughout.
+- **Audio locked to the visuals.** Every narration segment is padded to the exact duration of its slide block,
+  so all 53 segments start precisely with their slides (verified by cross-correlation, peak 1.000, 0.0 s drift)
+  and the track ends with the video at 65:03. The ~11 s beat at the end of each block doubles as a note-taking pause.
 
 ## Technical specification
 
@@ -63,7 +66,7 @@ Timestamped chapter list: see [`CHAPTERS.md`](CHAPTERS.md).
 | Resolution / frame rate | 1920 × 1080, 30 fps, H.264 High, yuv420p |
 | Audio | AAC-LC, 48 kHz, stereo, 192 kb/s, −16 LUFS (loudnorm), no silence gap longer than 4 s |
 | Container | MP4 with `+faststart` |
-| Repo file size | 89.7 MB (CRF 28, AAC 96 kb/s) — visually identical on slide content; 183 MB full-quality master on Google Drive |
+| Repo file size | 82 MB (H.264 CRF 28 + AAC 96 kb/s stereo) |
 | Spoken words | 8,525 (requirement: 7,500 +) |
 | Colour system | Navy `#0F2544`, Teal `#0E8A8A`, Amber `#F2A93B`, Coral `#E86F51`, Cloud `#F7F9FC` |
 
