@@ -20,6 +20,7 @@
 | File | Description |
 |---|---|
 | `LECTURE_SCRIPT.md` | Complete narration script — **8,525 spoken words**, 53 segments |
+| `CHAPTERS.md` | Module chapter timestamps + full 80-slide index (jump straight to any topic) |
 | `PRODUCTION_PLAN.md` | Production blueprint and status log |
 | `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Rendered narrated opening section (11.76 min, 1080p) |
 | `assets/` | Hyper-photorealistic cover art + three section-opener illustrations |
@@ -31,6 +32,8 @@
 | `deliver_parts/` *(not version-controlled)* | The 183 MB full-quality master and its three contiguous cuts (all mirrored to Google Drive) |
 
 ## Curriculum — 14 modules, 80 slides
+
+Timestamped chapter list: see [`CHAPTERS.md`](CHAPTERS.md).
 
 00 Course orientation · 01 What a theory is · 02 History of the field · 03 Psychodynamic ·
 04 Behavioural · 05 Cognitive & CBT · 06 Humanistic & person-centred · 07 Developmental ·
