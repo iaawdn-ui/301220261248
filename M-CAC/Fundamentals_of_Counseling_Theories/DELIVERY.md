@@ -13,10 +13,11 @@
 |---|---|---|---|---|
 | `Fundamentals_of_Counseling_Theories_1080p.mp4` — full lecture | MP4, H.264 + AAC | **65 min 04 s** | 82,020,435 B | `b8df5e1b7c9db93c5cbf936a13e94838b50503c34c41ae02a44f9f49309ff1e1` |
 | `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` — opening section | MP4, H.264 + AAC | 11 min 46 s | 29,141,212 B | `646ccffb7320e3b25c97357a20c8ca0cc7887a2c0c4e77d1cb2076cc42c32881` |
-| `LECTURE_SCRIPT.md` — full narration script | Markdown | 8,525 words / 53 segments | 54,798 B | `8d6f06cc243da827383ed5f97c24609cd5ee92e9b20195a7e4b1dd9c7326901e` |
+| `LECTURE_SCRIPT.md` — full narration script | Markdown | 8,525 words / 53 segments | 54,798 B | `a658f030db954e5187aee36ae405732b5cfcbcccbf1f46848ccae0f5c55c9f33` |
 | `CHAPTERS.md` — chapter map + 80-slide index | Markdown | 15 chapters | 8,968 B | `2702f2df6226e31f2f8d828a39cbb8571ff4307f3d8b9e4080e99348dae4e261` |
 | `audio/seg_000.mp3 … seg_052.mp3` — narration masters | MP3, 64 kb/s | 53 clips | — | see `audio/` |
-| `captions/…en.srt` / `…en.vtt` — English subtitles | SRT / WebVTT | 923 cues over 65:04 | — | see `captions/` |
+| `captions/…en.srt` / `…en.vtt` — English subtitles | SRT / WebVTT | 906 cues over 65:04 | 84,437 B / 81,024 B | `1486566227efc7b47c894f2ea0dccaf29ee52033409377e03e68ed3c82b3be07` (SRT) · `19c39dd9deb970cb87ce43ad5bbd5c974a527afb9f67b48750e8726ba6b6bd56` (VTT) |
+| `caption_preview_sample.mp4` — 30 s sample with captions burned in | MP4 (H.264/AAC) | 00:30, 1920×1080 | 727,486 B | `9f989e059148e2008d68b51495346ba411fdef87b72d2c5a8fa1e52a2a8315c0` |
 | `assets/` — hyper-photorealistic cover + 3 section openers | PNG / JPG | — | — | see `assets/` |
 | `src/` — storyboard (80 slides), 32 diagrams, renderer | Python | — | — | see `src/` |
 
@@ -66,7 +67,7 @@ EOF
 | No zoom | frame differencing inside a static hold | mean difference 0.0, no scale change |
 | Visual layout | all 80 slides rendered and inspected as contact sheets | label clearance, card/panel sizing, diagram contrast all corrected |
 | Faith-content scan | regex scan of script, slides and chapter map | no faith-related teaching content |
-| Captions | generated from the script with the real segment starts; every cue ≤ 12 words / 2 lines | 923 cues, no gaps or overlaps, first cue 00:00.000, last ends 64:52.99 |
+| Captions | generated from the script with the real segment starts; every cue ≤ 12 words / ≤ 88 characters / 2 lines, no cue ends on a function word, no cue on screen under 1.2 s | 906 cues, 0 overlaps, mean 3.59 s per cue, mean 15.8 characters/s, first cue 00:00.000, last ends 64:52.99 |
 
 ## 5. Where the files live
 

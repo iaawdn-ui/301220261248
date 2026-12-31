@@ -9,6 +9,16 @@ timeline and its spoken length is the clip's real duration. Inside a segment the
 text is split into sentences and the clip's duration is shared out in proportion
 to the number of words, which tracks speech closely enough for captions.
 
+Cue quality rules
+-----------------
+* at most 12 words and 88 characters per cue (two lines of 42);
+* a cue never ends on a function word such as "of", "the" or "and", so no cue
+  dangles a preposition or article into the next one;
+* breaks are preferred after punctuation, and lines are balanced rather than
+  filled to the last character;
+* neighbouring cues inside one sentence are merged when a cue would otherwise
+  flash by (under 1.2 s or faster than 20 characters per second).
+
 Usage:
     PYTHONPATH=.pylibs python3 src/make_captions.py
 """
@@ -23,7 +33,22 @@ ROOT = render.ROOT
 SCRIPT = os.path.join(ROOT, "LECTURE_SCRIPT.md")
 OUT_DIR = os.path.join(ROOT, "captions")
 
+MAX_WORDS = 12
+MAX_CHARS = 88
+LINE_CHARS = 42
+MIN_DUR = 1.2
+MAX_CPS = 20.0
+
 ABBREV = {"mr", "mrs", "ms", "dr", "prof", "st", "vs", "etc", "e.g", "i.e", "no", "fig"}
+
+# Words a cue should not end on: articles, prepositions, conjunctions, auxiliaries.
+WEAK = set("""
+a an the of to in on at by for with from into onto over under about
+and or but nor so than then that which who whom whose as if because while when where
+is are was were be been being am do does did has have had having
+will would shall should can could may might must
+not no up out off down away back
+""".split())
 
 
 def load_segments():
@@ -88,46 +113,128 @@ def ts(t, vtt=False):
     return f"{h:02d}:{m:02d}:{s:06.3f}".replace(".", ",")
 
 
-def wrap(text, limit=42):
-    """Two-line caption wrapping at a word boundary."""
+def bare(word):
+    return word.lower().strip(".,!?;:\"'()")
+
+
+def is_weak(word):
+    return bare(word) in WEAK
+
+
+def wrap(text, limit=LINE_CHARS):
+    """Balance a caption over at most two lines instead of filling line one."""
     if len(text) <= limit:
         return text
-    words, lines, cur = text.split(), [], ""
-    for w in words:
-        if len(cur) + len(w) + 1 > limit and cur:
-            lines.append(cur)
-            cur = w
-        else:
-            cur = (cur + " " + w).strip()
-    lines.append(cur)
-    if len(lines) > 2:  # keep at most two lines, merging the tail
-        lines = [lines[0], " ".join(lines[1:])]
-    return "\n".join(lines)
-
-
-
-def pack_cues(text, max_words=12, max_chars=88):
-    """Pack narration into caption-sized cues: <=12 words and <=88 characters,
-    breaking after punctuation when the cue is at least 6 words long."""
     words = text.split()
-    cues, cur, chars = [], [], 0
-    for w in words:
-        add = len(w) + (1 if cur else 0)
-        if cur and (len(cur) >= max_words or chars + add > max_chars):
-            cues.append(" ".join(cur))
-            cur, chars = [w], len(w)
-            continue
-        cur.append(w)
-        chars += add
-        if len(cur) >= 6 and w[-1] in ",;:!?":
-            cues.append(" ".join(cur))
-            cur, chars = [], 0
-    if cur:
-        if cues and len(cur) < 4:
-            cues[-1] = cues[-1] + " " + " ".join(cur)
-        else:
-            cues.append(" ".join(cur))
+    best = None
+    for i in range(1, len(words)):
+        first, second = " ".join(words[:i]), " ".join(words[i:])
+        if len(first) <= limit and len(second) <= limit:
+            score = abs(len(first) - len(second))
+            if words[i - 1][-1] in ",;:!?":
+                score -= 8                      # a clause boundary reads well
+            if is_weak(words[i]):
+                score += 6                      # do not start a line on "of"
+            if best is None or score < best[0]:
+                best = (score, first, second)
+    if best:
+        return best[1] + "\n" + best[2]
+    half = (len(text) + 1) // 2
+    cut = min(range(1, len(words)), key=lambda i: abs(len(" ".join(words[:i])) - half))
+    return " ".join(words[:cut]) + "\n" + " ".join(words[cut:])
+
+
+def split_long(words, max_words=MAX_WORDS, max_chars=MAX_CHARS):
+    """Greedily cut one sentence into captions that never dangle a function word."""
+    cues, start, n = [], 0, len(words)
+    while start < n:
+        end, chars = start, 0
+        while end < n:
+            add = len(words[end]) + (1 if end > start else 0)
+            if end > start and (end - start + 1 > max_words or chars + add > max_chars):
+                break
+            chars += add
+            end += 1
+        if end >= n:
+            cues.append(" ".join(words[start:end]))
+            break
+        # Move the cut back so the cue ends on a content word, ideally after punctuation.
+        cut = end
+        for back in range(0, 4):
+            cand = end - back
+            if cand - start < 3:
+                break
+            last = words[cand - 1]
+            if last[-1] in ",;:!?" or not is_weak(last):
+                cut = cand
+                break
+        cues.append(" ".join(words[start:cut]))
+        start = cut
     return cues
+
+
+def joinable(a, b, max_words=MAX_WORDS, max_chars=MAX_CHARS):
+    return (len(a.split()) + len(b.split()) <= max_words
+            and len(a) + 1 + len(b) <= max_chars)
+
+
+def smooth(cues, max_words=MAX_WORDS, max_chars=MAX_CHARS):
+    """Merge cues that would read too fast with a neighbour in the same sentence."""
+    out = list(cues)
+    i = 0
+    while i < len(out):
+        dur = out[i][1] - out[i][0]
+        fast = dur < MIN_DUR or (dur > 0 and len(out[i][2]) / dur > MAX_CPS)
+        if fast and len(out) > 1:
+            merged = False
+            if i + 1 < len(out) and joinable(out[i][2], out[i + 1][2], max_words, max_chars):
+                a, b = out[i], out[i + 1]
+                out[i] = [a[0], b[1], a[2] + " " + b[2]]
+                del out[i + 1]
+                merged = True
+            elif i > 0 and joinable(out[i - 1][2], out[i][2], max_words, max_chars):
+                a, b = out[i - 1], out[i]
+                out[i - 1] = [a[0], b[1], a[2] + " " + b[2]]
+                del out[i]
+                i -= 1
+                merged = True
+            if merged:
+                continue
+        i += 1
+    return out
+
+
+def place(weights, start, end):
+    """Turn word weights into cue boundaries, then guarantee no cue flashes by for
+    less than MIN_DUR: fast cues borrow time from the roomier neighbour, and the
+    segment total is preserved so nothing drifts."""
+    n = len(weights)
+    wsum = sum(weights) or 1
+    span = end - start
+    b = [start]
+    t = start
+    for w in weights[:-1]:
+        t += span * w / wsum
+        b.append(t)
+    b.append(end)
+    for _ in range(200):
+        moved = False
+        for i in range(n):
+            d = b[i + 1] - b[i]
+            if d >= MIN_DUR - 1e-9:
+                continue
+            need = MIN_DUR - d
+            prev_slack = (b[i] - b[i - 1]) - MIN_DUR if i > 0 else -1.0
+            next_slack = (b[i + 2] - b[i + 1]) - MIN_DUR if i + 1 < n else -1.0
+            if next_slack > 0 and next_slack >= prev_slack:
+                b[i + 1] += min(need, next_slack)
+                moved = True
+            elif prev_slack > 0:
+                b[i] -= min(need, prev_slack)
+                moved = True
+        if not moved:
+            break
+    return b
 
 
 def build():
@@ -148,14 +255,21 @@ def build():
             continue
         pieces = []
         for sent in merge_short(split_sentences(segs[idx])):
-            pieces.extend(pack_cues(sent))
+            pieces.extend(split_long(sent.split()))
         weights = [max(1, len(p.split())) for p in pieces]
-        wsum = sum(weights)
-        t = start
-        for s, w in zip(pieces, weights):
-            dur = spoken * w / wsum
-            cues.append([t, min(t + dur, start + spoken), s])
-            t += dur
+        seg_end = start + spoken
+        local = []
+        cue_text = pieces
+        # two passes: merge flashes first, then space what is left evenly enough
+        for _ in range(2):
+            b = place([max(1, len(p.split())) for p in cue_text], start, seg_end)
+            local = [[b[i], b[i + 1], cue_text[i]] for i in range(len(cue_text))]
+            merged = smooth(local)
+            if len(merged) == len(local):
+                break
+            cue_text = [m[2] for m in merged]
+        cues.extend(local)
+
     # remove micro-gaps / overlaps introduced by rounding
     for i in range(len(cues) - 1):
         cues[i][1] = min(cues[i][1], cues[i + 1][0])

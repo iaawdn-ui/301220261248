@@ -14,7 +14,8 @@
 | **Google Drive → `M-CAC` → "Full Lecture Part A / Part B"** | The lecture in two halves (00:00–32:48 and 32:48–65:04), split exactly on a block pause so no sentence is cut, for slower connections |
 | **This folder** — `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Opening-section preview, 11:46 |
 | **This folder** — `CHAPTERS.md` | Chapter timestamps + all 80 slides with start times |
-| **This folder** — `captions/` | English subtitles (`.srt` and `.vtt`, 923 cues) — load next to the video in VLC, QuickTime, Windows Media Player or a web player |
+| **This folder** — `captions/` | English subtitles (`.srt` and `.vtt`, 906 cues) — load next to the video in VLC, QuickTime, Windows Media Player or a web player |
+| **This folder** — `caption_preview_sample.mp4` | 30-second sample (02:00–02:30) with the captions burned in, so you can see exactly how they look before you load the sidecar file |
 | **This folder** — `audio/seg_000.mp3` … `seg_052.mp3` | All 53 narration clips |
 
 ## What is inside

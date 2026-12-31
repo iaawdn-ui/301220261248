@@ -1,229 +1,229 @@
 1
-00:00:00,000 --> 00:00:02,408
-Welcome to Fundamentals of Counseling
-Theories,
+00:00:00,000 --> 00:00:04,816
+Welcome to Fundamentals of Counseling Theories,
+a graduate lecture prepared for students
 
 2
-00:00:02,408 --> 00:00:07,225
-a graduate lecture prepared for students
-enrolled in the Master in Children
+00:00:04,816 --> 00:00:08,830
+enrolled in the Master in Children and
+Adolescent Counseling programme.
 
 3
-00:00:07,225 --> 00:00:08,830
-and Adolescent Counseling programme.
+00:00:08,830 --> 00:00:13,245
+Before we begin, it is a privilege
+to acknowledge the leadership
 
 4
-00:00:08,830 --> 00:00:13,647
-Before we begin, it is a privilege to
-acknowledge the leadership of
+00:00:13,245 --> 00:00:17,660
+of Professor Adeleke Daniel Durojaiye, Doctor
+of Philosophy, President and Chancellor
 
 5
-00:00:13,647 --> 00:00:16,456
-Professor Adeleke Daniel Durojaiye, Doctor
-of Philosophy,
+00:00:17,660 --> 00:00:22,075
+of Triune Biblical University Global Extension,
+USA, a world-class online university
 
 6
-00:00:16,456 --> 00:00:20,069
-President and Chancellor of Triune
-Biblical University Global Extension,
+00:00:22,075 --> 00:00:24,082
+based in Shirley, New York.
 
 7
-00:00:20,069 --> 00:00:24,082
-USA, a world-class online university based
-in Shirley, New York.
+00:00:24,082 --> 00:00:28,096
+His commitment to accessible, rigorous,
+and globally relevant graduate education
 
 8
-00:00:24,082 --> 00:00:28,497
-His commitment to accessible, rigorous,
-and globally relevant graduate education has
+00:00:28,096 --> 00:00:32,912
+has created the platform on which
+this course is offered, and his
 
 9
-00:00:28,497 --> 00:00:32,110
-created the platform on which this course
-is offered,
+00:00:32,912 --> 00:00:37,729
+dedication to academic excellence and student
+achievement sets the standard we honour
 
 10
-00:00:32,110 --> 00:00:36,926
-and his dedication to academic excellence
-and student achievement sets the standard
+00:00:37,729 --> 00:00:38,933
+in this classroom.
 
 11
-00:00:36,926 --> 00:00:38,933
-we honour in this classroom.
-
-12
 00:00:38,933 --> 00:00:43,749
 We are grateful for a vision that makes
 advanced professional study available
 
-13
+12
 00:00:43,749 --> 00:00:46,158
 to serious learners wherever they live.
 
-14
+13
 00:00:46,158 --> 00:00:49,770
 Let us now turn to the subject before us.
 
+14
+00:00:58,106 --> 00:01:02,139
+Let us begin with the simplest
+question in this course: what
+
 15
-00:00:58,106 --> 00:01:01,772
-Let us begin with the simplest question in
-this course:
+00:01:02,139 --> 00:01:03,606
+is a counseling theory?
 
 16
-00:01:01,772 --> 00:01:03,606
-what is a counseling theory?
+00:01:03,606 --> 00:01:08,005
+A theory is a careful, organised
+map of how people grow, how
 
 17
-00:01:03,606 --> 00:01:07,639
-A theory is a careful, organised map of
-how people grow,
-
-18
-00:01:07,639 --> 00:01:09,839
-how they think, how they feel,
-
-19
-00:01:09,839 --> 00:01:11,305
+00:01:08,005 --> 00:01:11,305
+they think, how they feel,
 and how they behave.
 
-20
+18
 00:01:11,305 --> 00:01:15,338
-It is not a guess and it is not an
-opinion.
+It is not a guess and
+it is not an opinion.
 
-21
-00:01:15,338 --> 00:01:17,538
+19
+00:01:15,338 --> 00:01:19,738
 A good theory has been tested,
-
-22
-00:01:17,538 --> 00:01:21,571
 questioned, refined, and used by many
+
+20
+00:01:19,738 --> 00:01:21,571
 helping professionals across many years.
 
-23
-00:01:21,571 --> 00:01:23,771
+21
+00:01:21,571 --> 00:01:25,971
 In counseling with children and teenagers,
-
-24
-00:01:23,771 --> 00:01:25,971
 a theory does three important jobs.
 
-25
+22
 00:01:25,971 --> 00:01:30,004
-First, it helps us understand what is
-happening beneath the surface.
+First, it helps us understand what
+is happening beneath the surface.
+
+23
+00:01:30,004 --> 00:01:34,404
+Second, it helps us decide
+what to do next in the room.
+
+24
+00:01:34,404 --> 00:01:38,437
+Third, it helps us explain our choices
+to supervisors, colleagues, parents,
+
+25
+00:01:38,437 --> 00:01:40,271
+and the young person themselves.
 
 26
-00:01:30,004 --> 00:01:34,404
-Second, it helps us decide what to do next
-in the room.
+00:01:40,271 --> 00:01:44,304
+Without a theory, a counselor might
+rely only on warm intentions
 
 27
-00:01:34,404 --> 00:01:37,704
-Third, it helps us explain our choices to
-supervisors,
+00:01:44,304 --> 00:01:45,504
+or personal habits.
 
 28
-00:01:37,704 --> 00:01:40,271
-colleagues, parents, and the young person
-themselves.
+00:01:45,504 --> 00:01:49,803
+Warmth matters a great deal,
+but warmth alone does not tell us
 
 29
-00:01:40,271 --> 00:01:45,404
-Without a theory, a counselor might rely
-only on warm intentions or personal habits.
+00:01:49,803 --> 00:01:54,203
+why a seven-year-old hides under the
+table when a new baby arrives,
 
 30
-00:01:45,404 --> 00:01:49,803
-Warmth matters a great deal, but warmth
-alone does not tell us
+00:01:54,203 --> 00:01:58,603
+or why a fifteen-year-old stops
+speaking to a parent after one argument
 
 31
-00:01:49,803 --> 00:01:54,203
-why a seven-year-old hides under the table
-when a new baby arrives,
+00:01:58,603 --> 00:01:59,803
+about homework.
 
 32
-00:01:54,203 --> 00:01:59,336
-or why a fifteen-year-old stops speaking
-to a parent after one Argument about homework.
+00:01:59,803 --> 00:02:03,736
+A theory gives us a disciplined
+way to look, listen, and act.
 
 33
-00:01:59,336 --> 00:02:03,736
-A theory gives us a disciplined way to
-look, listen, and act.
+00:02:14,292 --> 00:02:17,965
+We should also separate three words that
+students often mix together: theory,
 
 34
-00:02:14,292 --> 00:02:17,866
-We should also separate three words that
-students often mix together:
+00:02:17,965 --> 00:02:19,165
+approach, and technique.
 
 35
-00:02:17,866 --> 00:02:19,165
-theory, approach, and technique.
+00:02:19,165 --> 00:02:22,414
+A theory is the big
+explanation of how change happens.
 
 36
-00:02:19,165 --> 00:02:22,414
-A theory is the big explanation of how
-change happens.
+00:02:22,414 --> 00:02:25,663
+An approach is the wider
+style of relationship that grows
 
 37
-00:02:22,414 --> 00:02:26,313
-An approach is the wider style of
-Relationship that grows out of
+00:02:25,663 --> 00:02:29,237
+out of that theory, including the
+counselor's posture and the goals
 
 38
-00:02:26,313 --> 00:02:30,211
-that theory, including the counselor's
-posture and the goals of the work.
+00:02:29,237 --> 00:02:30,437
+of the work.
 
 39
-00:02:30,211 --> 00:02:33,460
-A technique is a single, practical thing
-the counselor does,
+00:02:30,437 --> 00:02:33,785
+A technique is a single, practical
+thing the counselor does, such
 
 40
-00:02:33,460 --> 00:02:35,409
-such as asking a scaling question,
+00:02:33,785 --> 00:02:37,684
+as asking a scaling question, drawing a
+feeling chart, practising a calming
 
 41
-00:02:35,409 --> 00:02:38,009
-drawing a feeling chart, practising a
-calming breath,
+00:02:37,684 --> 00:02:41,257
+breath, or using a puppet
+to speak for a shy child.
 
 42
-00:02:38,009 --> 00:02:41,257
-or using a puppet to speak for a shy
-child.
+00:02:41,257 --> 00:02:44,831
+Think of building a house. The
+theory is the architectural plan,
 
 43
-00:02:41,257 --> 00:02:44,831
-Think of building a house. The theory is
-the architectural plan,
+00:02:44,831 --> 00:02:48,730
+the approach is the building method,
+and the techniques are the tools
 
 44
-00:02:44,831 --> 00:02:46,780
-the approach is the building method,
+00:02:48,730 --> 00:02:49,930
+in the toolbox.
 
 45
-00:02:46,780 --> 00:02:49,704
-and the techniques are the tools in the
-toolbox.
+00:02:49,930 --> 00:02:53,603
+A hammer is useful, but if
+you do not know what kind
 
 46
-00:02:49,704 --> 00:02:53,603
-A hammer is useful, but if you do not know
-what kind
+00:02:53,603 --> 00:02:56,852
+of house you are building,
+you may use the hammer
 
 47
-00:02:53,603 --> 00:02:58,151
-of house you are building, you may use the
-hammer on the wrong wall.
+00:02:56,852 --> 00:02:58,151
+on the wrong wall.
 
 48
 00:02:58,151 --> 00:03:01,400
-This is why we study theory before we
-collect techniques.
+This is why we study theory
+before we collect techniques.
 
 49
 00:03:01,400 --> 00:03:05,299
@@ -231,62 +231,61 @@ In your placements, you will meet many
 trained counselors who use similar
 
 50
-00:03:05,299 --> 00:03:10,172
-tools for very different reasons, and the
-difference is always the theory behind the tool.
+00:03:05,299 --> 00:03:08,972
+tools for very different reasons,
+and the difference is always the theory
 
 51
-00:03:23,353 --> 00:03:28,086
-Why does theory matter so especially when
-we work with children and adolescents?
+00:03:08,972 --> 00:03:10,172
+behind the tool.
 
 52
-00:03:28,086 --> 00:03:30,999
-Because young people are not simply small
-adults.
+00:03:23,353 --> 00:03:27,358
+Why does theory matter so
+especially when we work with children
 
 53
-00:03:30,999 --> 00:03:33,183
-A child's brain is still developing,
+00:03:27,358 --> 00:03:30,999
+and adolescents? Because young
+people are not simply small adults.
 
 54
-00:03:33,183 --> 00:03:37,552
+00:03:30,999 --> 00:03:35,368
+A child's brain is still developing,
 their language is still growing, their
-sense of self is still being
 
 55
-00:03:37,552 --> 00:03:40,829
-built, and their world is made up of
-family,
+00:03:35,368 --> 00:03:39,737
+sense of self is still being
+built, and their world is made
 
 56
-00:03:40,829 --> 00:03:42,285
-school, peers, and play.
+00:03:39,737 --> 00:03:42,285
+up of family, school, peers, and play.
 
 57
 00:03:42,285 --> 00:03:46,654
-An adult may say, 'I am anxious about my
-career.' A nine-year-old
+An adult may say, 'I am anxious
+about my career.' A nine-year-old
 
 58
-00:03:46,654 --> 00:03:50,659
-may show the same anxiety by refusing to
-enter the classroom,
+00:03:46,654 --> 00:03:51,023
+may show the same anxiety by refusing
+to enter the classroom, complaining
 
 59
-00:03:50,659 --> 00:03:53,572
-complaining of a stomach ache every Monday
-morning,
+00:03:51,023 --> 00:03:55,393
+of a stomach ache every Monday
+morning, or drawing very tight, dark
 
 60
-00:03:53,572 --> 00:03:56,849
-or drawing very tight, dark lines in every
-picture.
+00:03:55,393 --> 00:03:56,849
+lines in every picture.
 
 61
 00:03:56,849 --> 00:04:00,490
-The same inner distress looks completely
-different at different ages.
+The same inner distress looks
+completely different at different ages.
 
 62
 00:04:00,490 --> 00:04:04,859
@@ -303,28 +302,28 @@ It also protects the young person.
 
 65
 00:04:08,864 --> 00:04:12,869
-When a counselor can explain what they are
-doing and why,
+When a counselor can explain
+what they are doing and why,
 
 66
 00:04:12,869 --> 00:04:16,145
-the work becomes transparent, ethical, and
-open to review.
+the work becomes transparent,
+ethical, and open to review.
 
 67
-00:04:16,145 --> 00:04:19,058
-Professional practice is not just about
-being kind;
+00:04:16,145 --> 00:04:19,422
+Professional practice is not
+just about being kind; it
 
 68
-00:04:19,058 --> 00:04:23,063
-it is about being kind with a clear and
-defensible reason.
+00:04:19,422 --> 00:04:23,063
+is about being kind with a
+clear and defensible reason.
 
 69
 00:04:32,790 --> 00:04:37,905
-Let us place the major theories on a
-simple map before we
+Let us place the major
+theories on a simple map before we
 
 70
 00:04:37,905 --> 00:04:40,037
@@ -332,4067 +331,3994 @@ study them one by one.
 
 71
 00:04:40,037 --> 00:04:43,447
-Historically, counseling theory grew from
-several great lineages.
+Historically, counseling theory
+grew from several great lineages.
 
 72
-00:04:43,447 --> 00:04:49,415
+00:04:43,447 --> 00:04:48,215
 The psychodynamic lineage asks how early
-relationships and hidden inner conflicts shape later life.
+relationships and hidden inner conflicts shape
 
 73
-00:04:49,415 --> 00:04:53,678
-The behavioral and learning lineage asks
-how behavior is learned,
+00:04:48,215 --> 00:04:49,415
+later life.
 
 74
-00:04:53,678 --> 00:04:56,236
-rewarded, and changed by the environment.
+00:04:49,415 --> 00:04:54,105
+The behavioral and learning lineage
+asks how behavior is learned, rewarded,
 
 75
+00:04:54,105 --> 00:04:56,236
+and changed by the environment.
+
+76
 00:04:56,236 --> 00:05:01,352
 The cognitive lineage asks how thoughts
 and beliefs shape feelings and actions.
 
-76
-00:05:01,352 --> 00:05:07,320
-The humanistic and existential lineage
-asks how people move toward growth, meaning, and self-acceptance.
-
 77
-00:05:07,320 --> 00:05:12,435
+00:05:01,352 --> 00:05:06,467
+The humanistic and existential lineage asks
+how people move toward growth, meaning,
+
+78
+00:05:06,467 --> 00:05:07,667
+and self-acceptance.
+
+79
+00:05:07,667 --> 00:05:12,435
 The developmental and ecological lineage
 asks how a person changes across age
 
-78
+80
 00:05:12,435 --> 00:05:14,993
 and how surrounding systems affect them.
 
-79
-00:05:14,993 --> 00:05:21,387
-The family systems lineage says the
-individual cannot be fully understood apart from the family.
-
-80
-00:05:21,387 --> 00:05:23,945
-And the newer brief, narrative,
-strengths-based,
-
 81
-00:05:23,945 --> 00:05:26,503
-and trauma-informed approaches focus on
-solutions,
+00:05:14,993 --> 00:05:20,108
+The family systems lineage says the
+individual cannot be fully understood apart
 
 82
-00:05:26,503 --> 00:05:28,634
-personal stories, resilience, and safety.
+00:05:20,108 --> 00:05:21,387
+from the family.
 
 83
+00:05:21,387 --> 00:05:25,650
+And the newer brief, narrative, strengths-based,
+and trauma-informed approaches focus
+
+84
+00:05:25,650 --> 00:05:28,634
+on solutions, personal stories,
+resilience, and safety.
+
+85
 00:05:28,634 --> 00:05:31,618
 No single lineage holds the whole truth.
 
-84
-00:05:31,618 --> 00:05:37,160
-Each is a lamp shining on a different part
-of the same room.
-
-85
-00:05:51,529 --> 00:05:56,396
-Now let us walk back in time and watch how
-these ideas grew.
-
 86
-00:05:56,396 --> 00:05:59,391
-In the late nineteenth and early twentieth
-centuries,
+00:05:31,618 --> 00:05:35,960
+Each is a lamp shining on a
+different part of the same
 
 87
-00:05:59,391 --> 00:06:03,884
-Sigmund Freud in Vienna proposed that much
-of human trouble comes from
+00:05:35,960 --> 00:05:37,160
+room.
 
 88
-00:06:03,884 --> 00:06:06,130
-inner conflicts and early childhood
-experience.
+00:05:51,529 --> 00:05:56,022
+Now let us walk back in
+time and watch how these ideas
 
 89
-00:06:06,130 --> 00:06:10,623
-At the same time, Ivan Pavlov in Russia
-was showing how animals
+00:05:56,022 --> 00:05:57,222
+grew.
 
 90
+00:05:57,222 --> 00:06:00,889
+In the late nineteenth and early twentieth
+centuries, Sigmund Freud in Vienna
+
+91
+00:06:00,889 --> 00:06:05,382
+proposed that much of human trouble
+comes from inner conflicts and early
+
+92
+00:06:05,382 --> 00:06:06,582
+childhood experience.
+
+93
+00:06:06,582 --> 00:06:10,623
+At the same time, Ivan Pavlov in
+Russia was showing how animals
+
+94
 00:06:10,623 --> 00:06:15,116
 learn through association, and John Watson
 in America was arguing that psychology
 
-91
+95
 00:06:15,116 --> 00:06:16,614
 should study observable behavior.
 
-92
-00:06:16,614 --> 00:06:21,106
+96
+00:06:16,614 --> 00:06:20,732
 In the 1930s and 1940s, Carl Rogers
-developed a person-centered way of
+developed a person-centered way
 
-93
-00:06:21,106 --> 00:06:26,348
-helping that placed empathy and the
-client's own capacity for growth at the centre.
+97
+00:06:20,732 --> 00:06:25,225
+of helping that placed empathy and the
+client's own capacity for growth
 
-94
-00:06:26,348 --> 00:06:30,841
+98
+00:06:25,225 --> 00:06:26,425
+at the centre.
+
+99
+00:06:26,425 --> 00:06:30,841
 Also in this period, Jean Piaget in
 Switzerland was carefully observing how
 
-95
-00:06:30,841 --> 00:06:36,457
-children think at different ages, while
-Erik Erikson described the lifetime sequence of psychosocial challenges.
+100
+00:06:30,841 --> 00:06:35,257
+children think at different ages, while Erik
+Erikson described the lifetime sequence
 
-96
-00:06:36,457 --> 00:06:40,949
+101
+00:06:35,257 --> 00:06:36,457
+of psychosocial challenges.
+
+102
+00:06:36,457 --> 00:06:40,575
 Meanwhile, systems thinkers such as
-Gregory Bateson began looking at families as
+Gregory Bateson began looking at families
 
-97
-00:06:40,949 --> 00:06:44,319
-living networks rather than as collections
-of separate individuals.
+103
+00:06:40,575 --> 00:06:44,319
+as living networks rather than as
+collections of separate individuals.
 
-98
+104
 00:06:57,068 --> 00:07:00,193
 The story continues from the 1950s onward.
 
-99
+105
 00:07:00,193 --> 00:07:05,549
-B. F. Skinner formalised operant
-conditioning and the powerful role of consequences.
+B. F. Skinner formalised operant conditioning
+and the powerful role of consequences.
 
-100
+106
 00:07:05,549 --> 00:07:10,459
 Albert Ellis and Aaron Beck independently
 developed cognitive approaches that linked
 
-101
+107
 00:07:10,459 --> 00:07:12,691
 disturbed feelings to distorted thoughts.
 
-102
-00:07:12,691 --> 00:07:16,708
-John Bowlby and Mary Ainsworth gave us
-attachment theory,
-
-103
-00:07:16,708 --> 00:07:23,403
-showing how the early bond with a
-caregiver becomes a working model for later relationships.
-
-104
-00:07:23,403 --> 00:07:27,421
-Virginia Axline brought play therapy into
-clear professional focus,
-
-105
-00:07:27,421 --> 00:07:30,545
-and Virginia Satir, Murray Bowen, Salvador
-Minuchin,
-
-106
-00:07:30,545 --> 00:07:33,223
-and Jay Haley shaped family therapy.
-
-107
-00:07:33,223 --> 00:07:38,580
-In the 1980s and 1990s, Steven de Shazer
-and Insoo Kim Berg
-
 108
-00:07:38,580 --> 00:07:44,383
-developed solution-focused brief therapy,
-while Michael White and David Epston developed narrative therapy.
+00:07:12,691 --> 00:07:17,601
+John Bowlby and Mary Ainsworth gave
+us attachment theory, showing how
 
 109
-00:07:44,383 --> 00:07:47,507
-More recently, trauma-informed care,
-positive youth development,
+00:07:17,601 --> 00:07:22,957
+the early bond with a caregiver
+becomes a working model for later
 
 110
-00:07:47,507 --> 00:07:52,417
-and evidence-based practice have reshaped
-how agencies and schools deliver counseling.
+00:07:22,957 --> 00:07:24,157
+relationships.
 
 111
+00:07:24,157 --> 00:07:28,760
+Virginia Axline brought play therapy into
+clear professional focus, and Virginia Satir,
+
+112
+00:07:28,760 --> 00:07:33,223
+Murray Bowen, Salvador Minuchin,
+and Jay Haley shaped family therapy.
+
+113
+00:07:33,223 --> 00:07:38,580
+In the 1980s and 1990s, Steven
+de Shazer and Insoo Kim Berg
+
+114
+00:07:38,580 --> 00:07:43,183
+developed solution-focused brief therapy,
+while Michael White and David Epston developed
+
+115
+00:07:43,183 --> 00:07:44,383
+narrative therapy.
+
+116
+00:07:44,383 --> 00:07:48,400
+More recently, trauma-informed care, positive
+youth development, and evidence-based
+
+117
+00:07:48,400 --> 00:07:52,417
+practice have reshaped how agencies
+and schools deliver counseling.
+
+118
 00:07:52,417 --> 00:07:57,773
 Notice the pattern: each generation
 corrected the blind spots of the one
 
-112
+119
 00:07:57,773 --> 00:08:00,898
 before it, while keeping what was useful.
 
-113
+120
 00:08:15,192 --> 00:08:19,657
 We begin our detailed study with the
 psychodynamic and psychoanalytic perspective.
 
-114
-00:08:19,657 --> 00:08:22,903
-The word psychodynamic simply means 'mind
-in motion':
-
-115
-00:08:22,903 --> 00:08:25,339
-the idea that inner forces, wishes,
-
-116
-00:08:25,339 --> 00:08:28,180
-fears, memories, and defences are
-constantly interacting,
-
-117
-00:08:28,180 --> 00:08:29,803
-often outside our awareness.
-
-118
-00:08:29,803 --> 00:08:35,079
-Sigmund Freud gave us the well-known image
-of the mind as an iceberg.
-
-119
-00:08:35,079 --> 00:08:38,732
-The small tip above the water is conscious
-awareness:
-
-120
-00:08:38,732 --> 00:08:42,791
-what we know we are thinking and feeling
-right now.
-
 121
-00:08:42,791 --> 00:08:45,632
-Just below the surface is the
-preconscious:
+00:08:19,657 --> 00:08:24,527
+The word psychodynamic simply means
+'mind in motion': the idea that inner
 
 122
-00:08:45,632 --> 00:08:48,879
-material we could recall with a little
-effort,
+00:08:24,527 --> 00:08:28,991
+forces, wishes, fears, memories, and defences
+are constantly interacting, often outside
 
 123
-00:08:48,879 --> 00:08:52,126
-like a memory of last year's school trip.
+00:08:28,991 --> 00:08:33,862
+our awareness. Sigmund Freud gave
+us the well-known image of the mind
 
 124
-00:08:52,126 --> 00:08:55,373
-Far beneath, out of sight, is the
-unconscious:
+00:08:33,862 --> 00:08:35,079
+as an iceberg.
 
 125
-00:08:55,373 --> 00:09:00,243
-feelings, memories, and wishes that are
-too uncomfortable or too old to
+00:08:35,079 --> 00:08:39,950
+The small tip above the water is
+conscious awareness: what we know
 
 126
-00:09:00,243 --> 00:09:03,084
-face directly, yet still influence our
-choices.
+00:08:39,950 --> 00:08:42,791
+we are thinking and feeling right now.
 
 127
-00:09:03,084 --> 00:09:07,955
-A useful everyday picture is a driver who
-feels suddenly irritated in
+00:08:42,791 --> 00:08:47,255
+Just below the surface is the
+preconscious: material we could recall
 
 128
-00:09:07,955 --> 00:09:10,390
-traffic and snaps at a passenger,
+00:08:47,255 --> 00:08:52,126
+with a little effort, like a
+memory of last year's school trip.
 
 129
-00:09:10,390 --> 00:09:16,072
-without realising that the day's earlier
-humiliation at work is really driving the anger.
+00:08:52,126 --> 00:08:56,996
+Far beneath, out of sight, is the
+unconscious: feelings, memories, and wishes
 
 130
+00:08:56,996 --> 00:09:01,867
+that are too uncomfortable or too
+old to face directly, yet still
+
+131
+00:09:01,867 --> 00:09:03,084
+influence our choices.
+
+132
+00:09:03,084 --> 00:09:07,549
+A useful everyday picture is a
+driver who feels suddenly irritated
+
+133
+00:09:07,549 --> 00:09:12,419
+in traffic and snaps at a passenger,
+without realising that the day's
+
+134
+00:09:12,419 --> 00:09:16,072
+earlier humiliation at work is
+really driving the anger.
+
+135
 00:09:29,953 --> 00:09:33,730
 For children, the psychodynamic view is
 most helpful when we pay attention
 
-131
-00:09:33,730 --> 00:09:36,563
-to meaning and to the hidden message
-inside behaviour.
-
-132
-00:09:36,563 --> 00:09:40,340
-Consider a six-year-old who begins wetting
-the bed two weeks after a
-
-133
-00:09:40,340 --> 00:09:41,914
-new baby joins the family.
-
-134
-00:09:41,914 --> 00:09:44,746
-On the surface this looks like a habit
-problem.
-
-135
-00:09:44,746 --> 00:09:46,635
-A psychodynamic counselor asks something
-deeper:
-
 136
-00:09:46,635 --> 00:09:50,727
-what might this child be feeling that they
-cannot yet put into words?
+00:09:33,730 --> 00:09:36,563
+to meaning and to the hidden
+message inside behaviour.
 
 137
-00:09:50,727 --> 00:09:53,245
-Perhaps they are afraid of losing their
-place,
+00:09:36,563 --> 00:09:40,025
+Consider a six-year-old who begins
+wetting the bed two weeks after
 
 138
-00:09:53,245 --> 00:09:57,022
-or they notice that the baby gets held and
-fed while they
+00:09:40,025 --> 00:09:41,914
+a new baby joins the family.
 
 139
-00:09:57,022 --> 00:09:59,854
-are told to be a big boy or girl.
+00:09:41,914 --> 00:09:44,746
+On the surface this looks
+like a habit problem.
 
 140
-00:09:59,854 --> 00:10:03,317
-The symptom may be a silent communication
-of jealousy and fear.
+00:09:44,746 --> 00:09:48,523
+A psychodynamic counselor asks something
+deeper: what might this child be feeling
 
 141
-00:10:03,317 --> 00:10:06,149
-The counselor does not jump to shame or
-punishment.
+00:09:48,523 --> 00:09:50,727
+that they cannot yet put into words?
 
 142
-00:10:06,149 --> 00:10:08,353
-Instead, they make space for the feeling,
+00:09:50,727 --> 00:09:54,189
+Perhaps they are afraid of losing
+their place, or they notice
 
 143
-00:10:08,353 --> 00:10:12,130
-help the parents understand it, and
-support the child in finding words
+00:09:54,189 --> 00:09:57,651
+that the baby gets held and
+fed while they are told
 
 144
-00:10:12,130 --> 00:10:14,333
-and a safe place in the family.
+00:09:57,651 --> 00:09:59,854
+to be a big boy or girl.
 
 145
-00:10:14,333 --> 00:10:17,166
-The goal is not to scold the behaviour
-away,
+00:09:59,854 --> 00:10:03,317
+The symptom may be a silent
+communication of jealousy and fear.
 
 146
-00:10:17,166 --> 00:10:20,313
-but to understand what the behaviour is
-trying to say.
+00:10:03,317 --> 00:10:06,149
+The counselor does not
+jump to shame or punishment.
 
 147
-00:10:28,731 --> 00:10:33,227
-Erik Erikson expanded the psychodynamic
-tradition by describing eight stages of
+00:10:06,149 --> 00:10:09,926
+Instead, they make space for the feeling,
+help the parents understand it,
 
 148
-00:10:33,227 --> 00:10:35,680
-psychosocial development across the whole
-lifespan,
+00:10:09,926 --> 00:10:13,389
+and support the child in
+finding words and a safe place
 
 149
-00:10:35,680 --> 00:10:37,724
-each with a central question.
+00:10:13,389 --> 00:10:14,589
+in the family.
 
 150
-00:10:37,724 --> 00:10:40,994
-In infancy the question is trust versus
-mistrust:
+00:10:14,589 --> 00:10:18,110
+The goal is not to scold the
+behaviour away, but to understand
 
 151
-00:10:40,994 --> 00:10:45,082
-can I count on the people who care for me?
+00:10:18,110 --> 00:10:20,313
+what the behaviour is trying to say.
 
 152
-00:10:45,082 --> 00:10:49,169
-In early childhood it is autonomy versus
-shame and doubt:
+00:10:28,731 --> 00:10:32,819
+Erik Erikson expanded the psychodynamic
+tradition by describing eight stages
 
 153
-00:10:49,169 --> 00:10:53,257
-can I do things for myself without being
-constantly criticised?
+00:10:32,819 --> 00:10:37,724
+of psychosocial development across the whole
+lifespan, each with a central question.
 
 154
-00:10:53,257 --> 00:10:56,936
-In the preschool years it is initiative
-versus guilt:
+00:10:37,724 --> 00:10:42,220
+In infancy the question is trust
+versus mistrust: can I count
 
 155
-00:10:56,936 --> 00:11:00,206
-am I allowed to explore, ask, and imagine?
+00:10:42,220 --> 00:10:45,082
+on the people who care for me?
 
 156
-00:11:00,206 --> 00:11:03,476
-In school age it is industry versus
-inferiority:
+00:10:45,082 --> 00:10:49,987
+In early childhood it is autonomy
+versus shame and doubt: can I
 
 157
-00:11:03,476 --> 00:11:06,337
-can I learn skills and feel competent?
+00:10:49,987 --> 00:10:53,257
+do things for myself without
+being constantly criticised?
 
 158
-00:11:06,337 --> 00:11:10,016
-And in adolescence it is identity versus
-role confusion:
+00:10:53,257 --> 00:10:58,162
+In the preschool years it is
+initiative versus guilt: am I allowed
 
 159
-00:11:10,016 --> 00:11:14,513
-who am I, and what kind of person am I
-becoming?
+00:10:58,162 --> 00:11:00,206
+to explore, ask, and imagine?
 
 160
-00:11:14,513 --> 00:11:17,783
-These stages give a counselor a
-developmental lens.
+00:11:00,206 --> 00:11:05,111
+In school age it is industry versus
+inferiority: can I learn skills
 
 161
-00:11:17,783 --> 00:11:21,462
-When a teenager argues about every rule at
-home,
+00:11:05,111 --> 00:11:06,337
+and feel competent?
 
 162
-00:11:21,462 --> 00:11:25,141
-Erikson would say we may be watching the
-normal,
+00:11:06,337 --> 00:11:11,243
+And in adolescence it is identity
+versus role confusion: who am I,
 
 163
-00:11:25,141 --> 00:11:28,411
-necessary work of identity formation, not
-simply naughtiness.
+00:11:11,243 --> 00:11:14,513
+and what kind of person am I becoming?
 
 164
-00:11:28,411 --> 00:11:31,681
-Understanding the stage changes the way we
-respond.
+00:11:14,513 --> 00:11:17,783
+These stages give a
+counselor a developmental lens.
 
 165
-00:11:45,852 --> 00:11:50,596
-Perhaps the most influential psychodynamic
-contribution to child and adolescent work is
+00:11:17,783 --> 00:11:22,688
+When a teenager argues about every
+rule at home, Erikson would say
 
 166
-00:11:50,596 --> 00:11:55,341
-attachment theory, developed by John
-Bowlby and tested by Mary Ainsworth through
+00:11:22,688 --> 00:11:27,185
+we may be watching the normal,
+necessary work of identity formation,
 
 167
-00:11:55,341 --> 00:11:57,318
-her famous Strange Situation studies.
+00:11:27,185 --> 00:11:28,411
+not simply naughtiness.
 
 168
-00:11:57,318 --> 00:12:02,062
-Bowlby proposed that a baby is born with a
-built-in need to
+00:11:28,411 --> 00:11:31,681
+Understanding the stage
+changes the way we respond.
 
 169
-00:12:02,062 --> 00:12:04,434
-stay close to a protective caregiver,
+00:11:45,852 --> 00:11:50,201
+Perhaps the most influential psychodynamic
+contribution to child and adolescent work
 
 170
-00:12:04,434 --> 00:12:06,411
-because closeness historically meant
-survival.
+00:11:50,201 --> 00:11:54,946
+is attachment theory, developed by John
+Bowlby and tested by Mary Ainsworth
 
 171
-00:12:06,411 --> 00:12:08,783
-When a caregiver is consistently
-responsive,
+00:11:54,946 --> 00:11:57,318
+through her famous
+Strange Situation studies.
 
 172
-00:12:08,783 --> 00:12:11,156
-the child builds a secure base:
+00:11:57,318 --> 00:12:01,667
+Bowlby proposed that a baby is
+born with a built-in need
 
 173
-00:12:11,156 --> 00:12:15,900
-'I can explore the world, because someone
-reliable is behind me.' Ainsworth
+00:12:01,667 --> 00:12:06,411
+to stay close to a protective caregiver,
+because closeness historically meant survival.
 
 174
+00:12:06,411 --> 00:12:11,156
+When a caregiver is consistently
+responsive, the child builds a secure base:
+
+175
+00:12:11,156 --> 00:12:15,900
+'I can explore the world, because
+someone reliable is behind me.' Ainsworth
+
+176
 00:12:15,900 --> 00:12:20,249
 observed that securely attached children
 show distress when the caregiver leaves,
 
-175
-00:12:20,249 --> 00:12:24,598
-but are quickly comforted on return and go
-back to playing.
-
-176
-00:12:24,598 --> 00:12:27,366
-Insecure patterns develop when care is
-frightening,
-
 177
-00:12:27,366 --> 00:12:28,947
-rejecting, or unpredictably available.
+00:12:20,249 --> 00:12:24,598
+but are quickly comforted on
+return and go back to playing.
 
 178
-00:12:28,947 --> 00:12:32,506
-An avoidant child may turn away and hide
-distress;
+00:12:24,598 --> 00:12:28,552
+Insecure patterns develop when care is
+frightening, rejecting, or unpredictably
 
 179
-00:12:32,506 --> 00:12:36,855
-an ambivalent child may cling and be very
-hard to soothe;
+00:12:28,552 --> 00:12:29,752
+available.
 
 180
-00:12:36,855 --> 00:12:39,227
-a disorganised child may show
-contradictory,
+00:12:29,752 --> 00:12:33,692
+An avoidant child may turn away and
+hide distress; an ambivalent child
 
 181
-00:12:39,227 --> 00:12:43,971
-frozen behaviour when the very person who
-should comfort them is also
+00:12:33,692 --> 00:12:38,041
+may cling and be very hard to
+soothe; a disorganised child
 
 182
-00:12:43,971 --> 00:12:45,553
-the source of fear.
+00:12:38,041 --> 00:12:42,785
+may show contradictory, frozen behaviour
+when the very person who should comfort
 
 183
-00:12:45,553 --> 00:12:49,902
-These patterns are not destiny, but they
-are powerful starting points.
+00:12:42,785 --> 00:12:45,553
+them is also the source of fear.
 
 184
-00:13:04,227 --> 00:13:07,413
-Let us follow attachment into the actual
-counseling room,
+00:12:45,553 --> 00:12:49,902
+These patterns are not destiny, but
+they are powerful starting points.
 
 185
-00:13:07,413 --> 00:13:12,015
-because theory only becomes real when we
-can see it in ordinary moments.
+00:13:04,227 --> 00:13:08,475
+Let us follow attachment into the actual
+counseling room, because theory only
 
 186
-00:13:12,015 --> 00:13:15,555
-Imagine a four-year-old who starts school
-and cries every morning,
+00:13:08,475 --> 00:13:12,015
+becomes real when we can
+see it in ordinary moments.
 
 187
-00:13:15,555 --> 00:13:18,741
-clinging to her mother's leg at the
-classroom door.
+00:13:12,015 --> 00:13:15,909
+Imagine a four-year-old who starts
+school and cries every morning, clinging
 
 188
-00:13:18,741 --> 00:13:23,343
-A behavioral counselor might focus on the
-separation routine and reward brave steps.
+00:13:15,909 --> 00:13:18,741
+to her mother's leg at the classroom door.
 
 189
+00:13:18,741 --> 00:13:22,143
+A behavioral counselor might focus on the
+separation routine and reward brave
+
+190
+00:13:22,143 --> 00:13:23,343
+steps.
+
+191
 00:13:23,343 --> 00:13:27,237
 A psychodynamic and attachment-informed
 counselor asks a different set of questions.
 
-190
-00:13:27,237 --> 00:13:31,485
-What happened the last time this child was
-separated from someone important?
-
-191
-00:13:31,485 --> 00:13:35,379
-How does the mother say goodbye — does she
-linger anxiously,
-
 192
-00:13:35,379 --> 00:13:38,565
-disappear suddenly, or reassure calmly and
-leave on time?
+00:13:27,237 --> 00:13:31,485
+What happened the last time this child
+was separated from someone important?
 
 193
-00:13:38,565 --> 00:13:42,459
-How does the child behave when mother
-returns at three o'clock:
+00:13:31,485 --> 00:13:35,733
+How does the mother say goodbye
+— does she linger anxiously, disappear
 
 194
-00:13:42,459 --> 00:13:45,999
-does she run to her, pull away, or hit
-her?
+00:13:35,733 --> 00:13:38,565
+suddenly, or reassure
+calmly and leave on time?
 
 195
-00:13:45,999 --> 00:13:50,601
-Each answer tells us something about the
-child's inner working model of relationships.
+00:13:38,565 --> 00:13:42,459
+How does the child behave when
+mother returns at three o'clock:
 
 196
-00:13:50,601 --> 00:13:53,079
-The counseling plan then includes the
-caregiver,
+00:13:42,459 --> 00:13:45,999
+does she run to her,
+pull away, or hit her?
 
 197
-00:13:53,079 --> 00:13:58,035
-not just the child, because the
-relationship itself is the main vehicle of change.
+00:13:45,999 --> 00:13:49,893
+Each answer tells us something about
+the child's inner working model
 
 198
-00:13:58,035 --> 00:14:00,159
-Helping a parent become predictable, warm,
+00:13:49,893 --> 00:13:51,093
+of relationships.
 
 199
-00:14:00,159 --> 00:14:04,407
-and steady is often the most powerful
-clinical intervention we can make.
+00:13:51,093 --> 00:13:54,495
+The counseling plan then includes
+the caregiver, not just the child,
 
 200
-00:14:14,200 --> 00:14:16,769
-Two more psychodynamic ideas deserve your
-attention.
+00:13:54,495 --> 00:13:58,035
+because the relationship itself
+is the main vehicle of change.
 
 201
-00:14:16,769 --> 00:14:19,704
-The first is the concept of defence
-mechanisms.
+00:13:58,035 --> 00:14:02,283
+Helping a parent become predictable,
+warm, and steady is often the most
 
 202
+00:14:02,283 --> 00:14:04,407
+powerful clinical
+intervention we can make.
+
+203
+00:14:14,200 --> 00:14:16,769
+Two more psychodynamic ideas
+deserve your attention.
+
+204
+00:14:16,769 --> 00:14:19,704
+The first is the concept
+of defence mechanisms.
+
+205
 00:14:19,704 --> 00:14:23,741
 These are unconscious mental habits that
 protect us from painful feelings.
 
-203
+206
 00:14:23,741 --> 00:14:28,144
-A child who is devastated by a parent's
-departure may deny it
+A child who is devastated by a
+parent's departure may deny it
 
-204
+207
 00:14:28,144 --> 00:14:32,547
 completely and say, 'I don't care.'
 Another may project their own anger
 
-205
-00:14:32,547 --> 00:14:36,951
-onto a classmate and insist, 'He hates
-me.' A teenager who feels
-
-206
-00:14:36,951 --> 00:14:42,455
-ashamed about a mistake may rationalise
-for ten minutes about why the rule was unfair.
-
-207
-00:14:42,455 --> 00:14:45,023
-Defences are not signs of bad character;
-
 208
-00:14:45,023 --> 00:14:48,326
-they are ordinary ways a young mind
-protects itself.
+00:14:32,547 --> 00:14:36,951
+onto a classmate and insist,
+'He hates me.' A teenager who feels
 
 209
-00:14:48,326 --> 00:14:52,362
-The counselor's job is not to tear down a
-defence abruptly,
+00:14:36,951 --> 00:14:40,987
+ashamed about a mistake may
+rationalise for ten minutes about why
 
 210
+00:14:40,987 --> 00:14:42,455
+the rule was unfair.
+
+211
+00:14:42,455 --> 00:14:46,491
+Defences are not signs of bad
+character; they are ordinary ways
+
+212
+00:14:46,491 --> 00:14:48,326
+a young mind protects itself.
+
+213
+00:14:48,326 --> 00:14:52,362
+The counselor's job is not to
+tear down a defence abruptly,
+
+214
 00:14:52,362 --> 00:14:54,931
 because that can feel like an attack.
 
-211
-00:14:54,931 --> 00:14:59,334
-Instead, we gently name what we notice and
-make the room safe
-
-212
-00:14:59,334 --> 00:15:03,004
-enough that a less painful truth can
-eventually be tolerated.
-
-213
-00:15:03,004 --> 00:15:07,407
-The second idea is transference: the young
-person may bring feelings from
-
-214
-00:15:07,407 --> 00:15:10,342
-an earlier important relationship into the
-counseling relationship.
-
 215
-00:15:10,342 --> 00:15:13,278
-If a child expects every adult to leave,
+00:14:54,931 --> 00:14:59,334
+Instead, we gently name what we
+notice and make the room safe
 
 216
-00:15:13,278 --> 00:15:16,581
-they may test the counselor by pushing
-them away.
+00:14:59,334 --> 00:15:03,004
+enough that a less painful
+truth can eventually be tolerated.
 
 217
+00:15:03,004 --> 00:15:07,040
+The second idea is transference:
+the young person may bring feelings
+
+218
+00:15:07,040 --> 00:15:10,342
+from an earlier important relationship
+into the counseling relationship.
+
+219
+00:15:10,342 --> 00:15:14,379
+If a child expects every
+adult to leave, they may test
+
+220
+00:15:14,379 --> 00:15:16,581
+the counselor by pushing them away.
+
+221
 00:15:16,581 --> 00:15:20,250
 Recognising this prevents the counselor
 from taking the behaviour personally.
 
-218
-00:15:30,865 --> 00:15:33,586
+222
+00:15:30,865 --> 00:15:34,946
 We are ready for our second great lineage:
-
-219
-00:15:33,586 --> 00:15:34,946
 behavioral and learning theories.
 
-220
-00:15:34,946 --> 00:15:37,667
-Where the psychodynamic view looks beneath
-the surface,
-
-221
-00:15:37,667 --> 00:15:41,409
-the behavioral view looks at what can be
-observed and measured.
-
-222
-00:15:41,409 --> 00:15:43,790
-Its central claim is simple and powerful:
-
 223
-00:15:43,790 --> 00:15:48,211
-behavior is shaped by what happens before
-it and what happens after it.
+00:15:34,946 --> 00:15:39,028
+Where the psychodynamic view looks beneath
+the surface, the behavioral view looks
 
 224
-00:15:48,211 --> 00:15:50,932
-Ivan Pavlov showed classical conditioning
-with his dogs.
+00:15:39,028 --> 00:15:41,409
+at what can be observed and measured.
 
 225
-00:15:50,932 --> 00:15:53,313
-The dogs salivated not only at food,
+00:15:41,409 --> 00:15:45,490
+Its central claim is simple and
+powerful: behavior is shaped by what
 
 226
-00:15:53,313 --> 00:15:57,394
-which is a natural stimulus, but
-eventually at the sound of a
+00:15:45,490 --> 00:15:48,211
+happens before it and
+what happens after it.
 
 227
-00:15:57,394 --> 00:15:59,775
-bell that reliably came before the food.
+00:15:48,211 --> 00:15:50,932
+Ivan Pavlov showed classical
+conditioning with his dogs.
 
 228
-00:15:59,775 --> 00:16:02,836
-The neutral sound had become linked with
-something meaningful.
+00:15:50,932 --> 00:15:55,014
+The dogs salivated not only at
+food, which is a natural stimulus,
 
 229
+00:15:55,014 --> 00:15:59,095
+but eventually at the sound of a
+bell that reliably came before
+
+230
+00:15:59,095 --> 00:16:02,836
+the food. The neutral sound had become
+linked with something meaningful.
+
+231
 00:16:02,836 --> 00:16:05,217
 Human beings learn in this way too.
 
-230
+232
 00:16:05,217 --> 00:16:09,299
 A child who once had a frightening
 experience in a school assembly
 
-231
+233
 00:16:09,299 --> 00:16:13,380
-may feel their stomach tighten the moment
-they hear the school bell,
+may feel their stomach tighten the
+moment they hear the school bell,
 
-232
+234
 00:16:13,380 --> 00:16:15,421
 long before they reach the hall.
 
-233
+235
 00:16:15,421 --> 00:16:17,802
 The bell itself now carries the fear.
 
-234
-00:16:17,802 --> 00:16:21,883
-This explains why some fears appear to
-have no obvious logical cause,
-
-235
-00:16:21,883 --> 00:16:25,965
-and it also shows us how safety can be
-rebuilt gradually through
-
 236
+00:16:17,802 --> 00:16:21,883
+This explains why some fears appear
+to have no obvious logical cause,
+
+237
+00:16:21,883 --> 00:16:25,965
+and it also shows us how safety
+can be rebuilt gradually through
+
+238
 00:16:25,965 --> 00:16:27,325
 new, calm, repeated experiences.
 
-237
-00:16:40,588 --> 00:16:44,634
-John Watson extended learning theory to
-human emotions, and B.
-
-238
-00:16:44,634 --> 00:16:47,062
-F. Skinner gave us operant conditioning,
-
 239
-00:16:47,062 --> 00:16:48,681
-which is about consequences.
+00:16:40,588 --> 00:16:44,634
+John Watson extended learning
+theory to human emotions, and B.
 
 240
-00:16:48,681 --> 00:16:53,536
-Skinner noticed that behavior followed by
-a pleasant consequence tends to happen
+00:16:44,634 --> 00:16:48,681
+F. Skinner gave us operant conditioning,
+which is about consequences.
 
 241
-00:16:53,536 --> 00:16:58,392
-more often, while behavior followed by an
-unpleasant consequence or by no
+00:16:48,681 --> 00:16:53,536
+Skinner noticed that behavior followed
+by a pleasant consequence tends to happen
 
 242
-00:16:58,392 --> 00:17:00,010
-consequence tends to decrease.
+00:16:53,536 --> 00:16:57,178
+more often, while behavior
+followed by an unpleasant consequence
 
 243
-00:17:00,010 --> 00:17:04,866
-Four terms are essential. Positive
-reinforcement means adding something wanted after a
+00:16:57,178 --> 00:17:00,010
+or by no consequence tends to decrease.
 
 244
-00:17:04,866 --> 00:17:07,698
-behavior, such as praise or a sticker,
+00:17:00,010 --> 00:17:04,461
+Four terms are essential. Positive reinforcement
+means adding something wanted after
 
 245
-00:17:07,698 --> 00:17:09,317
-so the behavior grows.
+00:17:04,461 --> 00:17:09,317
+a behavior, such as praise or a
+sticker, so the behavior grows.
 
 246
-00:17:09,317 --> 00:17:12,959
+00:17:09,317 --> 00:17:13,363
 Negative reinforcement means removing
-something unpleasant after a behavior,
+something unpleasant after a behavior, such
 
 247
-00:17:12,959 --> 00:17:17,814
-such as turning off an annoying alarm when
-you get out of
+00:17:13,363 --> 00:17:18,219
+as turning off an annoying
+alarm when you get out of bed,
 
 248
-00:17:17,814 --> 00:17:19,838
-bed, so getting up grows.
+00:17:18,219 --> 00:17:19,838
+so getting up grows.
 
 249
-00:17:19,838 --> 00:17:25,098
-Punishment means adding something
-unpleasant or removing something wanted to reduce a behavior.
+00:17:19,838 --> 00:17:23,898
+Punishment means adding something unpleasant
+or removing something wanted to reduce
 
 250
-00:17:25,098 --> 00:17:29,144
-Extinction means stopping the reward so
-the behavior gradually fades.
+00:17:23,898 --> 00:17:25,098
+a behavior.
 
 251
-00:17:29,144 --> 00:17:31,572
-Notice that reinforcement is about
-strengthening,
+00:17:25,098 --> 00:17:29,144
+Extinction means stopping the
+reward so the behavior gradually fades.
 
 252
-00:17:31,572 --> 00:17:34,809
-whether the word 'positive' means adding
-or subtracting.
+00:17:29,144 --> 00:17:33,595
+Notice that reinforcement is about strengthening,
+whether the word 'positive' means
 
 253
-00:17:34,809 --> 00:17:37,641
-Students often confuse negative
-reinforcement with punishment;
+00:17:33,595 --> 00:17:34,809
+adding or subtracting.
 
 254
-00:17:37,641 --> 00:17:39,665
-they are opposites in effect.
+00:17:34,809 --> 00:17:38,855
+Students often confuse negative reinforcement
+with punishment; they are opposites
 
 255
-00:17:39,665 --> 00:17:44,520
-In work with children, we almost always
-want to build wanted behavior
+00:17:38,855 --> 00:17:40,055
+in effect.
 
 256
-00:17:44,520 --> 00:17:46,948
-rather than merely suppress unwanted
-behavior.
+00:17:40,055 --> 00:17:44,520
+In work with children, we almost
+always want to build wanted behavior
 
 257
-00:18:01,596 --> 00:18:04,749
-Everyday family life is full of accidental
-reinforcement,
+00:17:44,520 --> 00:17:46,948
+rather than merely
+suppress unwanted behavior.
 
 258
-00:18:04,749 --> 00:18:08,297
-and once you see it, you cannot unsee it.
+00:18:01,596 --> 00:18:06,326
+Everyday family life is full of
+accidental reinforcement, and once you see
 
 259
-00:18:08,297 --> 00:18:12,633
-Consider a seven-year-old who calls out
-'Mum!' ten times after bedtime.
+00:18:06,326 --> 00:18:08,297
+it, you cannot unsee it.
 
 260
-00:18:12,633 --> 00:18:15,787
-Each time, the parent walks in to say,
+00:18:08,297 --> 00:18:12,633
+Consider a seven-year-old who calls
+out 'Mum!' ten times after bedtime.
 
 261
-00:18:15,787 --> 00:18:20,517
-'Go to sleep, I already told you.' From
-the parent's point of
+00:18:12,633 --> 00:18:17,364
+Each time, the parent walks
+in to say, 'Go to sleep, I
 
 262
-00:18:20,517 --> 00:18:22,488
-view this is a correction.
+00:18:17,364 --> 00:18:21,305
+already told you.' From the
+parent's point of view this
 
 263
-00:18:22,488 --> 00:18:24,853
-From the child's point of view,
+00:18:21,305 --> 00:18:22,505
+is a correction.
 
 264
-00:18:24,853 --> 00:18:29,189
+00:18:22,505 --> 00:18:26,824
+From the child's point of view,
 calling out reliably produces attention,
-and attention is a powerful reward.
 
 265
-00:18:29,189 --> 00:18:32,343
-The behavior is being paid every single
-time.
+00:18:26,824 --> 00:18:29,189
+and attention is a powerful reward.
 
 266
-00:18:32,343 --> 00:18:36,679
-Or consider a teenager who argues fiercely
-whenever homework is mentioned,
+00:18:29,189 --> 00:18:32,343
+The behavior is being
+paid every single time.
 
 267
-00:18:36,679 --> 00:18:39,832
-and the parent eventually gives up and
-says,
+00:18:32,343 --> 00:18:36,679
+Or consider a teenager who argues
+fiercely whenever homework is mentioned,
 
 268
-00:18:39,832 --> 00:18:44,562
-'Fine, do it later.' The argument has been
-reinforced by removing the
+00:18:36,679 --> 00:18:41,409
+and the parent eventually gives
+up and says, 'Fine, do it later.'
 
 269
-00:18:44,562 --> 00:18:47,716
-demand, which is negative reinforcement
-for the teenager.
+00:18:41,409 --> 00:18:46,139
+The argument has been reinforced by
+removing the demand, which is negative
 
 270
-00:18:47,716 --> 00:18:50,081
-Behavioral counseling does not blame
-anyone.
+00:18:46,139 --> 00:18:47,716
+reinforcement for the teenager.
 
 271
-00:18:50,081 --> 00:18:55,205
-It simply maps the pattern and helps the
-family change the consequences consistently.
+00:18:47,716 --> 00:18:50,081
+Behavioral counseling
+does not blame anyone.
 
 272
-00:18:55,205 --> 00:18:57,571
-A better plan might be: brief,
+00:18:50,081 --> 00:18:54,006
+It simply maps the pattern and helps
+the family change the consequences
 
 273
-00:18:57,571 --> 00:19:00,724
-calm goodnight check once, then no further
-conversation;
+00:18:54,006 --> 00:18:55,206
+consistently.
 
 274
-00:19:00,724 --> 00:19:04,666
-or a clear homework routine with a
-predictable, agreed outcome.
+00:18:55,206 --> 00:18:59,147
+A better plan might be: brief,
+calm goodnight check once,
 
 275
-00:19:14,864 --> 00:19:18,558
-Schedules of reinforcement matter as much
-as the reward itself.
+00:18:59,147 --> 00:19:03,466
+then no further conversation; or a clear
+homework routine with a predictable,
 
 276
-00:19:18,558 --> 00:19:21,145
-When a new skill is being taught,
+00:19:03,466 --> 00:19:04,666
+agreed outcome.
 
 277
-00:19:21,145 --> 00:19:24,839
-continuous reinforcement — rewarding every
-correct attempt — works fastest.
+00:19:14,864 --> 00:19:18,558
+Schedules of reinforcement
+matter as much as the reward itself.
 
 278
-00:19:24,839 --> 00:19:29,272
-A parent teaching a young child to tie
-shoelaces might offer warm
+00:19:18,558 --> 00:19:22,992
+When a new skill is being taught,
+continuous reinforcement — rewarding every
 
 279
+00:19:22,992 --> 00:19:24,839
+correct attempt — works fastest.
+
+280
+00:19:24,839 --> 00:19:29,272
+A parent teaching a young child to
+tie shoelaces might offer warm
+
+281
 00:19:29,272 --> 00:19:31,120
 encouragement for every single try.
 
-280
-00:19:31,120 --> 00:19:36,661
-Once the skill is established, moving to
-intermittent reinforcement makes it stronger and more lasting.
-
-281
-00:19:36,661 --> 00:19:41,095
-Imagine a child who receives a star every
-time they read for
-
 282
-00:19:41,095 --> 00:19:44,789
-ten minutes, and later the stars come only
-some days.
+00:19:31,120 --> 00:19:35,461
+Once the skill is established, moving to
+intermittent reinforcement makes it stronger
 
 283
-00:19:44,789 --> 00:19:48,484
-Because the child cannot predict exactly
-when the reward arrives,
+00:19:35,461 --> 00:19:36,661
+and more lasting.
 
 284
-00:19:48,484 --> 00:19:51,070
-the habit is more resistant to fading.
+00:19:36,661 --> 00:19:40,725
+Imagine a child who receives a
+star every time they read
 
 285
-00:19:51,070 --> 00:19:54,764
-This is also why gambling is so hard to
-stop,
+00:19:40,725 --> 00:19:44,789
+for ten minutes, and later the
+stars come only some days.
 
 286
-00:19:54,764 --> 00:19:58,828
-and why unpredictable parental attention
-can create very persistent attention-seeking behavior.
+00:19:44,789 --> 00:19:49,223
+Because the child cannot predict
+exactly when the reward arrives, the habit
 
 287
-00:19:58,828 --> 00:20:04,001
-Behavior analysts also use shaping:
-reinforcing small steps that move closer to the goal.
+00:19:49,223 --> 00:19:51,070
+is more resistant to fading.
 
 288
-00:20:04,001 --> 00:20:08,434
-If a child cannot sit still for twenty
-minutes during a meal,
+00:19:51,070 --> 00:19:55,503
+This is also why gambling
+is so hard to stop, and why
 
 289
-00:20:08,434 --> 00:20:10,651
-we might first reward five minutes,
+00:19:55,503 --> 00:19:58,828
+unpredictable parental attention can create
+very persistent attention-seeking behavior.
 
 290
-00:20:10,651 --> 00:20:15,084
-then seven, then ten, building success one
-reachable step at a time.
+00:19:58,828 --> 00:20:02,892
+Behavior analysts also use shaping:
+reinforcing small steps that move closer
 
 291
-00:20:24,883 --> 00:20:30,474
-Albert Bandura added a vital bridge
-between behaviorism and cognitive theory with social learning theory.
+00:20:02,892 --> 00:20:04,092
+to the goal.
 
 292
-00:20:30,474 --> 00:20:33,455
-Bandura showed, through his famous Bobo
-doll experiments,
+00:20:04,092 --> 00:20:08,434
+If a child cannot sit still for
+twenty minutes during a meal,
 
 293
-00:20:33,455 --> 00:20:36,810
-that children learn a great deal by
-watching others.
+00:20:08,434 --> 00:20:12,867
+we might first reward five minutes,
+then seven, then ten, building success
 
 294
-00:20:36,810 --> 00:20:41,282
-A child who sees an adult hit a toy doll
-and is
+00:20:12,867 --> 00:20:15,084
+one reachable step at a time.
 
 295
-00:20:41,282 --> 00:20:45,755
-praised for it is much more likely to do
-the same than
+00:20:24,883 --> 00:20:28,983
+Albert Bandura added a vital bridge
+between behaviorism and cognitive theory
 
 296
-00:20:45,755 --> 00:20:48,364
-a child who sees the adult corrected.
+00:20:28,983 --> 00:20:30,474
+with social learning theory.
 
 297
-00:20:48,364 --> 00:20:50,973
-We call this observational learning or
-modelling.
+00:20:30,474 --> 00:20:34,573
+Bandura showed, through his famous Bobo
+doll experiments, that children learn
 
 298
-00:20:50,973 --> 00:20:55,445
-Modelling explains why a teenager who has
-never been taught to swear
+00:20:34,573 --> 00:20:36,810
+a great deal by watching others.
 
 299
-00:20:55,445 --> 00:20:59,917
-may still use the exact phrases heard in a
-video or on
+00:20:36,810 --> 00:20:40,537
+A child who sees an adult hit a toy doll
 
 300
-00:20:59,917 --> 00:21:02,899
-the street, and why a child of patient,
+00:20:40,537 --> 00:20:43,891
+and is praised for it is much more likely
 
 301
-00:21:02,899 --> 00:21:06,253
-empathetic parents often grows into a
-patient, empathetic friend.
+00:20:43,891 --> 00:20:48,364
+to do the same than a child who
+sees the adult corrected.
 
 302
-00:21:06,253 --> 00:21:10,726
-Bandura also introduced self-efficacy: the
-belief that 'I can do this.' Two
+00:20:48,364 --> 00:20:50,973
+We call this observational
+learning or modelling.
 
 303
-00:21:10,726 --> 00:21:12,962
-children may have the same ability,
+00:20:50,973 --> 00:20:55,445
+Modelling explains why a teenager
+who has never been taught to swear
 
 304
-00:21:12,962 --> 00:21:18,553
-but the one who believes effort works will
-practise longer and recover faster from mistakes.
+00:20:55,445 --> 00:20:59,172
+may still use the exact
+phrases heard in a video
 
 305
-00:21:18,553 --> 00:21:21,534
-In counseling, we build self-efficacy by
-arranging small,
+00:20:59,172 --> 00:21:03,645
+or on the street, and why a
+child of patient, empathetic parents
 
 306
-00:21:21,534 --> 00:21:25,634
-genuine successes and by pointing out
-effort rather than only talent.
+00:21:03,645 --> 00:21:06,253
+often grows into a patient,
+empathetic friend.
 
 307
-00:21:25,634 --> 00:21:30,107
-'You kept trying even when it was hard' is
-a far better
+00:21:06,253 --> 00:21:10,726
+Bandura also introduced self-efficacy:
+the belief that 'I can do this.' Two
 
 308
+00:21:10,726 --> 00:21:15,198
+children may have the same ability,
+but the one who believes effort
+
+309
+00:21:15,198 --> 00:21:18,553
+works will practise longer and
+recover faster from mistakes.
+
+310
+00:21:18,553 --> 00:21:22,280
+In counseling, we build self-efficacy
+by arranging small, genuine successes
+
+311
+00:21:22,280 --> 00:21:25,634
+and by pointing out effort
+rather than only talent.
+
+312
+00:21:25,634 --> 00:21:30,107
+'You kept trying even when
+it was hard' is a far better
+
+313
 00:21:30,107 --> 00:21:32,343
 sentence than 'You are so clever.'
 
-309
-00:21:47,145 --> 00:21:49,644
-Now we arrive at the cognitive lineage,
-
-310
-00:21:49,644 --> 00:21:54,642
-which asks: what goes on between what
-happens to us and how we respond?
-
-311
-00:21:54,642 --> 00:21:58,927
-Aaron Beck and Albert Ellis both taught
-that we are not upset
-
-312
-00:21:58,927 --> 00:22:02,854
-simply by events, but by the meanings we
-attach to them.
-
-313
-00:22:02,854 --> 00:22:04,996
-Beck called these automatic thoughts:
-quick,
-
 314
-00:22:04,996 --> 00:22:08,923
-unexamined ideas that pop into the mind in
-a difficult moment.
+00:21:47,145 --> 00:21:51,072
+Now we arrive at the cognitive
+lineage, which asks: what goes
 
 315
-00:22:08,923 --> 00:22:12,136
-Ellis called the deeper rules behind them
-irrational beliefs,
+00:21:51,072 --> 00:21:54,642
+on between what happens to
+us and how we respond?
 
 316
-00:22:12,136 --> 00:22:16,421
-often expressed as rigid demands such as
-'I must be liked by
+00:21:54,642 --> 00:21:58,927
+Aaron Beck and Albert Ellis both
+taught that we are not upset
 
 317
-00:22:16,421 --> 00:22:21,419
-everyone' or 'Things should always go
-smoothly.' Let us use a common adolescent example.
+00:21:58,927 --> 00:22:02,854
+simply by events, but by the
+meanings we attach to them.
 
 318
-00:22:21,419 --> 00:22:26,774
-A sixteen-year-old sends a message to a
-friend and gets no reply for two hours.
+00:22:02,854 --> 00:22:06,424
+Beck called these automatic thoughts:
+quick, unexamined ideas that pop
 
 319
+00:22:06,424 --> 00:22:08,923
+into the mind in a difficult moment.
+
+320
+00:22:08,923 --> 00:22:12,851
+Ellis called the deeper rules behind
+them irrational beliefs, often expressed
+
+321
+00:22:12,851 --> 00:22:16,778
+as rigid demands such as
+'I must be liked by everyone'
+
+322
+00:22:16,778 --> 00:22:21,062
+or 'Things should always go smoothly.'
+Let us use a common adolescent
+
+323
+00:22:21,062 --> 00:22:22,262
+example.
+
+324
+00:22:22,262 --> 00:22:25,574
+A sixteen-year-old sends a
+message to a friend and gets no reply
+
+325
+00:22:25,574 --> 00:22:26,774
+for two hours.
+
+326
 00:22:26,774 --> 00:22:28,916
 The event is simply: no reply.
 
-320
-00:22:28,916 --> 00:22:32,130
-The automatic thought is: 'She is angry
-with me,
-
-321
-00:22:32,130 --> 00:22:36,057
-and nobody really likes me.' The feeling
-is shame and sadness.
-
-322
-00:22:36,057 --> 00:22:39,270
-The behavior is to withdraw, snap at a
-sibling,
-
-323
-00:22:39,270 --> 00:22:40,698
-or delete the message.
-
-324
-00:22:40,698 --> 00:22:44,625
-Cognitive theory says we help the young
-person notice the thought,
-
-325
-00:22:44,625 --> 00:22:48,196
-test it against evidence, and build a more
-balanced alternative:
-
-326
-00:22:48,196 --> 00:22:51,766
-'She might be busy, or her phone might be
-off;
-
 327
-00:22:51,766 --> 00:22:54,265
-last week we had a lovely conversation.'
+00:22:28,916 --> 00:22:33,201
+The automatic thought is: 'She is
+angry with me, and nobody really
 
 328
-00:23:09,020 --> 00:23:12,753
-This is the heart of Cognitive Behavioral
-Therapy, or CBT.
+00:22:33,201 --> 00:22:36,057
+likes me.' The feeling
+is shame and sadness.
 
 329
-00:23:12,753 --> 00:23:14,993
-It is usually brief, structured,
-collaborative,
+00:22:36,057 --> 00:22:39,984
+The behavior is to withdraw,
+snap at a sibling, or delete
 
 330
-00:23:14,993 --> 00:23:17,606
-and focused on the here and now.
+00:22:39,984 --> 00:22:41,184
+the message.
 
 331
-00:23:17,606 --> 00:23:22,085
+00:22:41,184 --> 00:22:44,982
+Cognitive theory says we help the
+young person notice the thought, test
+
+332
+00:22:44,982 --> 00:22:48,553
+it against evidence, and build a
+more balanced alternative: 'She
+
+333
+00:22:48,553 --> 00:22:52,837
+might be busy, or her phone
+might be off; last week we
+
+334
+00:22:52,837 --> 00:22:54,265
+had a lovely conversation.'
+
+335
+00:23:09,020 --> 00:23:12,753
+This is the heart of Cognitive
+Behavioral Therapy, or CBT.
+
+336
+00:23:12,753 --> 00:23:16,859
+It is usually brief, structured,
+collaborative, and focused on the here
+
+337
+00:23:16,859 --> 00:23:18,059
+and now.
+
+338
+00:23:18,059 --> 00:23:22,085
 Counselor and client work together like
 two detectives examining a thought rather
 
-332
+339
 00:23:22,085 --> 00:23:24,325
 than a judge and a prisoner.
 
-333
-00:23:24,325 --> 00:23:27,311
-A typical CBT sequence has five clear
-steps.
-
-334
-00:23:27,311 --> 00:23:29,924
-First, identify the situation and the
-emotion.
-
-335
-00:23:29,924 --> 00:23:33,657
-Second, catch the automatic thought that
-appeared in that moment.
-
-336
-00:23:33,657 --> 00:23:37,017
-Third, look for evidence for and against
-the thought,
-
-337
-00:23:37,017 --> 00:23:38,883
-as a fair lawyer would.
-
-338
-00:23:38,883 --> 00:23:42,616
-Fourth, create a more balanced thought
-that fits the facts.
-
-339
-00:23:42,616 --> 00:23:45,976
-Fifth, notice how the feeling and the
-behavior change,
-
 340
-00:23:45,976 --> 00:23:49,709
-and practise the new response in real life
-between sessions.
+00:23:24,325 --> 00:23:27,311
+A typical CBT sequence
+has five clear steps.
 
 341
-00:23:49,709 --> 00:23:52,322
-With younger children, we make this
-concrete:
+00:23:27,311 --> 00:23:29,924
+First, identify the
+situation and the emotion.
 
 342
-00:23:52,322 --> 00:23:55,681
-we draw a thought bubble, a heart for
-feelings,
+00:23:29,924 --> 00:23:33,657
+Second, catch the automatic
+thought that appeared in that moment.
 
 343
-00:23:55,681 --> 00:23:57,175
-and feet for actions.
+00:23:33,657 --> 00:23:37,683
+Third, look for evidence for and
+against the thought, as a fair
 
 344
-00:23:57,175 --> 00:24:01,654
-We might use a 'detective notebook' or a
-cartoon character who jumps
+00:23:37,683 --> 00:23:38,883
+lawyer would.
 
 345
-00:24:01,654 --> 00:24:06,134
-to conclusions, so the child can laugh at
-the mistake rather than
+00:23:38,883 --> 00:23:42,616
+Fourth, create a more balanced
+thought that fits the facts.
 
 346
-00:24:06,134 --> 00:24:08,000
-feel accused of making it.
+00:23:42,616 --> 00:23:46,722
+Fifth, notice how the feeling and
+the behavior change, and practise
 
 347
-00:24:21,616 --> 00:24:26,110
-Jean Piaget gave cognitive counseling a
-developmental foundation by showing that
+00:23:46,722 --> 00:23:49,709
+the new response in real
+life between sessions.
 
 348
-00:24:26,110 --> 00:24:29,786
-children think in qualitatively different
-ways at different ages.
+00:23:49,709 --> 00:23:54,188
+With younger children, we make this
+concrete: we draw a thought bubble,
 
 349
-00:24:29,786 --> 00:24:33,871
-In the sensorimotor stage, from birth to
-about two years,
+00:23:54,188 --> 00:23:57,175
+a heart for feelings,
+and feet for actions.
 
 350
-00:24:33,871 --> 00:24:36,731
-understanding comes through the senses and
-movement.
+00:23:57,175 --> 00:24:01,654
+We might use a 'detective notebook'
+or a cartoon character who jumps
 
 351
-00:24:36,731 --> 00:24:40,407
-In the preoperational stage, roughly two
-to seven years,
+00:24:01,654 --> 00:24:05,760
+to conclusions, so the child can
+laugh at the mistake rather
 
 352
-00:24:40,407 --> 00:24:45,309
-children use symbols and words, but their
-thinking is egocentric and magical;
+00:24:05,760 --> 00:24:08,000
+than feel accused of making it.
 
 353
-00:24:45,309 --> 00:24:49,803
-a child may believe that wishing hard
-caused a parent's illness,
+00:24:21,616 --> 00:24:25,701
+Jean Piaget gave cognitive counseling a
+developmental foundation by showing
 
 354
-00:24:49,803 --> 00:24:51,845
-and therefore feel secretly guilty.
+00:24:25,701 --> 00:24:29,786
+that children think in qualitatively
+different ways at different ages.
 
 355
-00:24:51,845 --> 00:24:55,522
-In the concrete operational stage, about
-seven to eleven,
+00:24:29,786 --> 00:24:34,688
+In the sensorimotor stage, from birth
+to about two years, understanding comes
 
 356
-00:24:55,522 --> 00:24:59,607
-children can reason logically about
-concrete objects and understand rules,
+00:24:34,688 --> 00:24:36,731
+through the senses and movement.
 
 357
-00:24:59,607 --> 00:25:02,875
-but abstract 'what if' questions are still
-difficult.
+00:24:36,731 --> 00:24:41,633
+In the preoperational stage, roughly
+two to seven years, children use symbols
 
 358
-00:25:02,875 --> 00:25:05,326
-From about eleven or twelve onward,
+00:24:41,633 --> 00:24:46,126
+and words, but their thinking is
+egocentric and magical; a child
 
 359
-00:25:05,326 --> 00:25:07,777
-formal operational thinking allows
-hypothetical reasoning,
+00:24:46,126 --> 00:24:51,028
+may believe that wishing hard caused a
+parent's illness, and therefore feel
 
 360
-00:25:07,777 --> 00:25:11,045
-abstract ideas, and thinking about one's
-own thinking.
+00:24:51,028 --> 00:24:52,228
+secretly guilty.
 
 361
+00:24:52,228 --> 00:24:56,747
+In the concrete operational stage, about
+seven to eleven, children can reason
+
+362
+00:24:56,747 --> 00:25:01,649
+logically about concrete objects and understand
+rules, but abstract 'what if' questions
+
+363
+00:25:01,649 --> 00:25:02,875
+are still difficult.
+
+364
+00:25:02,875 --> 00:25:07,368
+From about eleven or twelve onward, formal
+operational thinking allows hypothetical
+
+365
+00:25:07,368 --> 00:25:11,045
+reasoning, abstract ideas, and
+thinking about one's own thinking.
+
+366
 00:25:11,045 --> 00:25:15,947
 This is why you would never ask a
 five-year-old to list evidence
 
-362
+367
 00:25:15,947 --> 00:25:20,849
 for and against a belief, and why an
 adolescent can genuinely wrestle
 
-363
+368
 00:25:20,849 --> 00:25:24,117
-with questions of identity, fairness, and
-future plans.
+with questions of identity,
+fairness, and future plans.
 
-364
-00:25:24,117 --> 00:25:27,793
+369
+00:25:24,117 --> 00:25:28,636
 Good counseling fits the method to the
-developmental stage,
+developmental stage, never the other
 
-365
-00:25:27,793 --> 00:25:29,836
-never the other way around.
+370
+00:25:28,636 --> 00:25:29,836
+way around.
 
-366
+371
 00:25:44,745 --> 00:25:49,024
 Within the cognitive family there are
 several common thinking traps that children
 
-367
-00:25:49,024 --> 00:25:53,303
-and teenagers fall into, and naming them
-makes them easier to manage.
-
-368
-00:25:53,303 --> 00:25:55,442
-All-or-nothing thinking sees everything in
-extremes:
-
-369
-00:25:55,442 --> 00:25:57,938
-'If I do not get an A,
-
-370
-00:25:57,938 --> 00:26:02,217
-I am a failure.' Mind reading assumes we
-know what another person
-
-371
-00:26:02,217 --> 00:26:06,496
-thinks: 'Everyone in class thinks I am
-stupid.' Catastrophising turns a small
-
 372
-00:26:06,496 --> 00:26:09,705
-problem into a disaster: 'If I miss one
-test,
+00:25:49,024 --> 00:25:53,303
+and teenagers fall into, and naming
+them makes them easier to manage.
 
 373
-00:26:09,705 --> 00:26:12,914
-I will never get into university.'
-Emotional reasoning says,
+00:25:53,303 --> 00:25:57,225
+All-or-nothing thinking sees
+everything in extremes: 'If I do not get
 
 374
-00:26:12,914 --> 00:26:17,193
-'I feel guilty, so I must have done
-something wrong.' Overgeneralisation takes
+00:25:57,225 --> 00:26:01,504
+an A, I am a failure.' Mind
+reading assumes we know what
 
 375
-00:26:17,193 --> 00:26:19,689
-one event and makes a permanent rule:
+00:26:01,504 --> 00:26:05,783
+another person thinks: 'Everyone in class
+thinks I am stupid.' Catastrophising turns
 
 376
-00:26:19,689 --> 00:26:23,967
-'She said no once, so nobody will ever
-like me.' Should statements
+00:26:05,783 --> 00:26:10,061
+a small problem into a disaster:
+'If I miss one test, I
 
 377
-00:26:23,967 --> 00:26:28,959
-create rigid pressure: 'I should never
-make a mistake.' Notice how ordinary these are.
+00:26:10,061 --> 00:26:13,984
+will never get into university.'
+Emotional reasoning says, 'I feel guilty,
 
 378
-00:26:28,959 --> 00:26:33,238
-We all use them sometimes. The purpose of
-teaching these names is
+00:26:13,984 --> 00:26:17,906
+so I must have done something wrong.'
+Overgeneralisation takes one event
 
 379
-00:26:33,238 --> 00:26:35,378
-not to label the young person,
+00:26:17,906 --> 00:26:21,828
+and makes a permanent rule:
+'She said no once, so nobody
 
 380
-00:26:35,378 --> 00:26:37,874
-but to give them a shared language.
+00:26:21,828 --> 00:26:26,107
+will ever like me.' Should statements
+create rigid pressure: 'I should never
 
 381
-00:26:37,874 --> 00:26:40,013
-Once a teenager can say, 'Oh,
+00:26:26,107 --> 00:26:28,959
+make a mistake.' Notice
+how ordinary these are.
 
 382
-00:26:40,013 --> 00:26:45,005
-that is mind reading again,' the thought
-has already become a little less powerful.
+00:26:28,959 --> 00:26:32,882
+We all use them sometimes. The
+purpose of teaching these names
 
 383
-00:26:54,809 --> 00:26:57,463
-Albert Ellis developed Rational Emotive
-Behavior Therapy,
+00:26:32,882 --> 00:26:36,804
+is not to label the young
+person, but to give them
 
 384
-00:26:57,463 --> 00:27:02,013
-often shortened to REBT, and his model is
-captured in a simple
+00:26:36,804 --> 00:26:38,004
+a shared language.
 
 385
-00:27:02,013 --> 00:27:04,667
-five-letter sequence: A, B, C, D, E.
+00:26:38,004 --> 00:26:41,796
+Once a teenager can say, 'Oh,
+that is mind reading again,'
 
 386
-00:27:04,667 --> 00:27:06,942
-A stands for the Activating event:
+00:26:41,796 --> 00:26:45,005
+the thought has already
+become a little less powerful.
 
 387
-00:27:06,942 --> 00:27:08,459
-a friend cancels plans.
+00:26:54,809 --> 00:26:58,980
+Albert Ellis developed Rational Emotive
+Behavior Therapy, often shortened to REBT,
 
 388
-00:27:08,459 --> 00:27:12,630
-B stands for the Belief: 'He must always
-keep his promises,
+00:26:58,980 --> 00:27:03,467
+and his model is captured in a
+simple five-letter sequence: A, B,
 
 389
-00:27:12,630 --> 00:27:17,180
-and if he does not, it is unbearable.' C
-stands for the
+00:27:03,467 --> 00:27:04,667
+C, D, E.
 
 390
-00:27:17,180 --> 00:27:21,729
-Consequence: the young person feels
-furious and closes the friendship in anger.
+00:27:04,667 --> 00:27:08,459
+A stands for the Activating
+event: a friend cancels plans.
 
 391
-00:27:21,729 --> 00:27:26,279
-D is Disputing the belief: 'Is it truly a
-law of the
+00:27:08,459 --> 00:27:12,630
+B stands for the Belief:
+'He must always keep his promises,
 
 392
-00:27:26,279 --> 00:27:28,175
-universe that friends never cancel?
+00:27:12,630 --> 00:27:16,421
+and if he does not,
+it is unbearable.' C stands
 
 393
-00:27:28,175 --> 00:27:31,967
-Is my reaction helping me?' E is the new
-Effect:
+00:27:16,421 --> 00:27:20,529
+for the Consequence: the young person
+feels furious and closes the friendship
 
 394
-00:27:31,967 --> 00:27:34,621
-a more flexible belief, 'I am
-disappointed,
+00:27:20,529 --> 00:27:21,729
+in anger.
 
 395
-00:27:34,621 --> 00:27:39,171
-but I can handle this, and I can talk to
-him calmly.'
+00:27:21,729 --> 00:27:25,521
+D is Disputing the belief:
+'Is it truly a law
 
 396
-00:27:39,171 --> 00:27:43,721
-Ellis called rigid 'musts' and 'shoulds'
-the main source of unnecessary suffering.
+00:27:25,521 --> 00:27:28,175
+of the universe that friends never cancel?
 
 397
+00:27:28,175 --> 00:27:32,725
+Is my reaction helping me?'
+E is the new Effect: a more
+
+398
+00:27:32,725 --> 00:27:37,275
+flexible belief, 'I am disappointed,
+but I can handle this, and I
+
+399
+00:27:37,275 --> 00:27:41,446
+can talk to him calmly.' Ellis
+called rigid 'musts' and 'shoulds'
+
+400
+00:27:41,446 --> 00:27:43,721
+the main source of unnecessary suffering.
+
+401
 00:27:43,721 --> 00:27:48,271
 With adolescents, this model is very
 practical because it respects their growing
 
-398
+402
 00:27:48,271 --> 00:27:50,167
 ability to reason and argue.
 
-399
-00:27:50,167 --> 00:27:53,200
-We do not tell them what to think;
+403
+00:27:50,167 --> 00:27:54,337
+We do not tell them what
+to think; we invite them
 
-400
-00:27:53,200 --> 00:27:58,129
-we invite them to examine whether their
-rule is fair, realistic, and useful.
+404
+00:27:54,337 --> 00:27:58,129
+to examine whether their rule is
+fair, realistic, and useful.
 
-401
+405
 00:28:12,352 --> 00:28:15,876
 Donald Meichenbaum added an important
 developmental adaptation with self-instructional
 
-402
-00:28:15,876 --> 00:28:17,834
-training, sometimes called cognitive
-self-guidance.
-
-403
-00:28:17,834 --> 00:28:22,533
-Young children often act impulsively
-because they have not yet learned to
-
-404
-00:28:22,533 --> 00:28:24,490
-talk themselves through a task.
-
-405
-00:28:24,490 --> 00:28:29,189
-Meichenbaum showed that we can teach a
-child a short set of
-
 406
-00:28:29,189 --> 00:28:30,755
-spoken or whispered steps.
+00:28:15,876 --> 00:28:17,834
+training, sometimes called
+cognitive self-guidance.
 
 407
+00:28:17,834 --> 00:28:22,141
+Young children often act impulsively
+because they have not yet learned
+
+408
+00:28:22,141 --> 00:28:24,490
+to talk themselves through a task.
+
+409
+00:28:24,490 --> 00:28:28,798
+Meichenbaum showed that we can
+teach a child a short set
+
+410
+00:28:28,798 --> 00:28:30,755
+of spoken or whispered steps.
+
+411
 00:28:30,755 --> 00:28:35,454
 For example, an eight-year-old who rushes
 into mistakes during arithmetic might learn:
 
-408
+412
 00:28:35,454 --> 00:28:37,412
 'First, what is the question?
 
-409
-00:28:37,412 --> 00:28:39,761
+413
+00:28:37,412 --> 00:28:42,111
 Next, take a slow breath. Then,
-
-410
-00:28:39,761 --> 00:28:42,111
 write one step at a time.
 
-411
+414
 00:28:42,111 --> 00:28:46,810
-Check my answer. Good job, I stayed calm.'
-At first the counselor
+Check my answer. Good job,
+I stayed calm.' At first the counselor
 
-412
+415
 00:28:46,810 --> 00:28:50,334
-or teacher says the steps aloud with the
-child.
+or teacher says the steps
+aloud with the child.
 
-413
+416
 00:28:50,334 --> 00:28:53,075
 Then the child says them aloud alone.
 
-414
-00:28:53,075 --> 00:28:56,990
-Then in a whisper. Finally they become an
-internal voice.
-
-415
-00:28:56,990 --> 00:29:01,689
-You can see the same principle in a
-teenager preparing for a
-
-416
-00:29:01,689 --> 00:29:04,038
-difficult conversation with a parent:
-'Pause.
-
 417
+00:28:53,075 --> 00:28:56,990
+Then in a whisper. Finally
+they become an internal voice.
+
+418
+00:28:56,990 --> 00:29:00,906
+You can see the same
+principle in a teenager preparing
+
+419
+00:29:00,906 --> 00:29:04,038
+for a difficult conversation
+with a parent: 'Pause.
+
+420
 00:29:04,038 --> 00:29:06,779
 What do I actually want to say?
 
-418
-00:29:06,779 --> 00:29:11,086
-Use an I-statement. Listen to their side.'
-This approach is simple,
-
-419
-00:29:11,086 --> 00:29:15,002
-concrete, and deeply useful for children
-who struggle with self-control.
-
-420
-00:29:25,141 --> 00:29:29,511
-We must also be honest about the limits of
-the cognitive approach.
-
 421
-00:29:29,511 --> 00:29:32,424
-CBT is strongly supported by research for
-anxiety,
+00:29:06,779 --> 00:29:11,478
+Use an I-statement. Listen to their
+side.' This approach is simple, concrete,
 
 422
-00:29:32,424 --> 00:29:35,337
-depression, and many behavioral
-difficulties in young people.
+00:29:11,478 --> 00:29:15,002
+and deeply useful for children
+who struggle with self-control.
 
 423
-00:29:35,337 --> 00:29:38,978
-But it works best when the client has
-enough language,
+00:29:25,141 --> 00:29:29,511
+We must also be honest about the
+limits of the cognitive approach.
 
 424
-00:29:38,978 --> 00:29:42,619
-attention, and developmental capacity to
-notice thoughts and test them.
+00:29:29,511 --> 00:29:33,880
+CBT is strongly supported by research for
+anxiety, depression, and many behavioral
 
 425
-00:29:42,619 --> 00:29:46,989
-With a very young child, or with a child
-who is overwhelmed,
+00:29:33,880 --> 00:29:35,337
+difficulties in young people.
 
 426
-00:29:46,989 --> 00:29:51,359
-hungry, unsafe, or deeply distressed,
-asking for a logical evidence list can
+00:29:35,337 --> 00:29:39,342
+But it works best when the client
+has enough language, attention,
 
 427
-00:29:51,359 --> 00:29:53,179
-feel cold and may fail.
+00:29:39,342 --> 00:29:42,619
+and developmental capacity to
+notice thoughts and test them.
 
 428
-00:29:53,179 --> 00:29:55,364
-A thoughtful counselor adapts: fewer
-words,
+00:29:42,619 --> 00:29:46,989
+With a very young child,
+or with a child who is overwhelmed,
 
 429
-00:29:55,364 --> 00:29:59,370
-more play, more body-based calming, more
-involvement of a trusted adult.
+00:29:46,989 --> 00:29:50,994
+hungry, unsafe, or deeply distressed,
+asking for a logical evidence list
 
 430
-00:29:59,370 --> 00:30:03,739
-There is also a risk of sending the
-message that 'if you
+00:29:50,994 --> 00:29:53,179
+can feel cold and may fail.
 
 431
-00:30:03,739 --> 00:30:09,201
-just thought correctly, you would not feel
-bad.' That is not what good CBT teaches.
+00:29:53,179 --> 00:29:57,549
+A thoughtful counselor adapts: fewer words,
+more play, more body-based calming, more
 
 432
-00:30:09,201 --> 00:30:13,207
-Feelings are real and valid; we are simply
-learning how thoughts,
+00:29:57,549 --> 00:29:59,370
+involvement of a trusted adult.
 
 433
-00:30:13,207 --> 00:30:15,391
-feelings, and actions influence one
-another,
+00:29:59,370 --> 00:30:03,739
+There is also a risk of
+sending the message that 'if you
 
 434
-00:30:15,391 --> 00:30:19,761
-so that the young person gains a little
-more freedom of movement.
+00:30:03,739 --> 00:30:08,109
+just thought correctly, you would
+not feel bad.' That is not what
 
 435
-00:30:28,776 --> 00:30:31,288
-Now we turn to the humanistic lineage,
+00:30:08,109 --> 00:30:09,309
+good CBT teaches.
 
 436
-00:30:31,288 --> 00:30:33,442
-which offers a very different question.
+00:30:09,309 --> 00:30:13,571
+Feelings are real and valid; we are
+simply learning how thoughts, feelings,
 
 437
-00:30:33,442 --> 00:30:37,749
-Instead of asking 'What is wrong and how
-do we fix it?',
+00:30:13,571 --> 00:30:17,576
+and actions influence one another,
+so that the young person gains
 
 438
-00:30:37,749 --> 00:30:40,979
-humanistic theory asks 'What is this
-person reaching for,
+00:30:17,576 --> 00:30:19,761
+a little more freedom of movement.
 
 439
-00:30:40,979 --> 00:30:45,287
-and what blocks their growth?' Carl Rogers
-built person-centered therapy on three
+00:30:28,776 --> 00:30:33,083
+Now we turn to the humanistic lineage,
+which offers a very different
 
 440
-00:30:45,287 --> 00:30:47,799
-core conditions that the counselor offers
-consistently.
+00:30:33,083 --> 00:30:34,283
+question.
 
 441
-00:30:47,799 --> 00:30:49,953
-The first is congruence, or genuineness:
+00:30:34,283 --> 00:30:37,749
+Instead of asking 'What is
+wrong and how do we fix it?',
 
 442
-00:30:49,953 --> 00:30:53,183
-the counselor is real and honest in the
-relationship,
+00:30:37,749 --> 00:30:42,056
+humanistic theory asks 'What is this
+person reaching for, and what blocks
 
 443
-00:30:53,183 --> 00:30:55,336
-not hiding behind a professional mask.
+00:30:42,056 --> 00:30:46,004
+their growth?' Carl Rogers built person-centered
+therapy on three core conditions
 
 444
-00:30:55,336 --> 00:30:57,490
-The second is unconditional positive
-regard:
+00:30:46,004 --> 00:30:47,799
+that the counselor offers consistently.
 
 445
-00:30:57,490 --> 00:31:00,720
-the counselor values the young person as a
-person,
+00:30:47,799 --> 00:30:52,106
+The first is congruence, or genuineness:
+the counselor is real and honest
 
 446
-00:31:00,720 --> 00:31:03,233
-even while not approving of every
-behavior.
+00:30:52,106 --> 00:30:55,336
+in the relationship, not hiding
+behind a professional mask.
 
 447
+00:30:55,336 --> 00:30:59,643
+The second is unconditional positive regard:
+the counselor values the young person
+
+448
+00:30:59,643 --> 00:31:03,233
+as a person, even while not
+approving of every behavior.
+
+449
 00:31:03,233 --> 00:31:07,540
 The third is accurate empathy: the
 counselor tries to understand the child's
 
-448
-00:31:07,540 --> 00:31:10,052
-inner world as the child experiences it,
-
-449
-00:31:10,052 --> 00:31:12,924
-and checks that understanding gently
-rather than assuming.
-
 450
-00:31:12,924 --> 00:31:17,231
-'It sounds like when your friends went to
-the cinema without you,
+00:31:07,540 --> 00:31:11,847
+inner world as the child experiences it,
+and checks that understanding gently
 
 451
+00:31:11,847 --> 00:31:13,047
+rather than assuming.
+
+452
+00:31:13,047 --> 00:31:17,231
+'It sounds like when your friends
+went to the cinema without you,
+
+453
 00:31:17,231 --> 00:31:19,384
 you felt invisible, not just annoyed.
 
-452
-00:31:19,384 --> 00:31:23,691
-Did I get that right?' That single
-sentence can do more than
-
-453
-00:31:23,691 --> 00:31:25,486
-a whole lecture on anger.
-
 454
-00:31:38,783 --> 00:31:42,271
-Rogers had a bold trust in people's
-tendency toward actualisation:
+00:31:19,384 --> 00:31:23,332
+Did I get that right?' That
+single sentence can do more
 
 455
-00:31:42,271 --> 00:31:44,363
-the natural movement toward growth,
-health,
+00:31:23,332 --> 00:31:25,486
+than a whole lecture on anger.
 
 456
-00:31:44,363 --> 00:31:47,154
-and fuller functioning when the
-environment is supportive.
+00:31:38,783 --> 00:31:42,968
+Rogers had a bold trust in people's
+tendency toward actualisation: the natural
 
 457
-00:31:47,154 --> 00:31:51,339
-In work with children, this means the
-counselor does not rush to
+00:31:42,968 --> 00:31:46,456
+movement toward growth, health, and
+fuller functioning when the environment
 
 458
-00:31:51,339 --> 00:31:53,083
-advise, diagnose, or take over.
+00:31:46,456 --> 00:31:47,656
+is supportive.
 
 459
-00:31:53,083 --> 00:31:57,268
-Consider a twelve-year-old who says, 'I
-hate my new school.' An advice-giving
+00:31:47,656 --> 00:31:50,990
+In work with children, this
+means the counselor does not rush
 
 460
-00:31:57,268 --> 00:32:00,756
-adult might immediately say, 'You will get
-used to it,
+00:31:50,990 --> 00:31:53,083
+to advise, diagnose, or take over.
 
 461
-00:32:00,756 --> 00:32:03,198
-just be friendly.' A person-centered
-counselor says,
+00:31:53,083 --> 00:31:57,268
+Consider a twelve-year-old who says,
+'I hate my new school.' An advice-giving
 
 462
-00:32:03,198 --> 00:32:07,034
-'Tell me what it is like there.' As the
-child speaks,
+00:31:57,268 --> 00:32:01,105
+adult might immediately say,
+'You will get used to it, just
 
 463
-00:32:07,034 --> 00:32:11,219
-they may reveal that they are laughed at
-in the dining hall,
+00:32:01,105 --> 00:32:05,290
+be friendly.' A person-centered
+counselor says, 'Tell me what it is like
 
 464
-00:32:11,219 --> 00:32:13,312
-that they miss their old friends,
+00:32:05,290 --> 00:32:09,476
+there.' As the child speaks,
+they may reveal that they are laughed
 
 465
-00:32:13,312 --> 00:32:17,497
-and that they feel they cannot tell their
-parents because the parents
+00:32:09,476 --> 00:32:13,312
+at in the dining hall, that
+they miss their old friends,
 
 466
+00:32:13,312 --> 00:32:17,497
+and that they feel they cannot tell
+their parents because the parents
+
+467
 00:32:17,497 --> 00:32:20,288
 worked so hard to pay for this school.
 
-467
-00:32:20,288 --> 00:32:25,519
-By listening without judgement, the
-counselor helps the child hear their own truth more clearly.
-
 468
-00:32:25,519 --> 00:32:29,007
-Often the young person then discovers
-their own next step,
+00:32:20,288 --> 00:32:24,319
+By listening without judgement, the
+counselor helps the child hear their own
 
 469
-00:32:29,007 --> 00:32:33,890
-such as telling a trusted teacher or
-inviting one classmate to sit with them.
+00:32:24,319 --> 00:32:25,519
+truth more clearly.
 
 470
-00:32:33,890 --> 00:32:36,680
-The counselor's role is to clear the path,
+00:32:25,519 --> 00:32:29,356
+Often the young person then
+discovers their own next step, such
 
 471
-00:32:36,680 --> 00:32:38,773
-not to walk it for them.
+00:32:29,356 --> 00:32:33,193
+as telling a trusted teacher or
+inviting one classmate to sit
 
 472
-00:32:48,540 --> 00:32:51,301
-Abraham Maslow contributed the hierarchy
-of needs,
+00:32:33,193 --> 00:32:34,393
+with them.
 
 473
-00:32:51,301 --> 00:32:56,429
-a useful reminder that growth cannot be
-demanded when basic needs are unmet.
+00:32:34,393 --> 00:32:37,573
+The counselor's role is to
+clear the path, not to walk it
 
 474
-00:32:56,429 --> 00:32:58,796
-At the base are physiological needs:
+00:32:37,573 --> 00:32:38,773
+for them.
 
 475
-00:32:58,796 --> 00:33:00,374
-food, sleep, shelter, safety.
+00:32:48,540 --> 00:32:53,273
+Abraham Maslow contributed the hierarchy
+of needs, a useful reminder that growth
 
 476
-00:33:00,374 --> 00:33:03,135
-Next are needs for safety and
-predictability.
+00:32:53,273 --> 00:32:56,429
+cannot be demanded when
+basic needs are unmet.
 
 477
-00:33:03,135 --> 00:33:06,290
-Then belonging and connection, then esteem
-and competence,
+00:32:56,429 --> 00:33:00,374
+At the base are physiological needs:
+food, sleep, shelter, safety.
 
 478
-00:33:06,290 --> 00:33:09,840
-and finally self-actualisation: becoming
-the fullest version of oneself.
+00:33:00,374 --> 00:33:03,135
+Next are needs for
+safety and predictability.
 
 479
-00:33:09,840 --> 00:33:12,996
-For a school counselor this ordering is
-essential.
+00:33:03,135 --> 00:33:07,079
+Then belonging and connection, then
+esteem and competence, and finally
 
 480
-00:33:12,996 --> 00:33:15,757
-A child who comes to school hungry,
+00:33:07,079 --> 00:33:09,840
+self-actualisation: becoming the
+fullest version of oneself.
 
 481
-00:33:15,757 --> 00:33:19,307
-or who is frightened because of violence
-at home,
+00:33:09,840 --> 00:33:12,996
+For a school counselor
+this ordering is essential.
 
 482
-00:33:19,307 --> 00:33:22,857
-is not ready to discuss self-confidence or
-life goals.
+00:33:12,996 --> 00:33:17,335
+A child who comes to school
+hungry, or who is frightened
 
 483
-00:33:22,857 --> 00:33:25,224
-Meeting the basic need comes first,
+00:33:17,335 --> 00:33:21,674
+because of violence at home, is not
+ready to discuss self-confidence
 
 484
-00:33:25,224 --> 00:33:27,985
-through a meal programme, a safe adult,
+00:33:21,674 --> 00:33:22,874
+or life goals.
 
 485
-00:33:27,985 --> 00:33:29,563
-or a calm classroom.
+00:33:22,874 --> 00:33:27,591
+Meeting the basic need comes first,
+through a meal programme, a safe
 
 486
-00:33:29,563 --> 00:33:32,719
-The same logic applies in the counseling
-room:
+00:33:27,591 --> 00:33:29,563
+adult, or a calm classroom.
 
 487
-00:33:32,719 --> 00:33:37,452
-we do not push a young person to explore
-deep personal pain
+00:33:29,563 --> 00:33:34,296
+The same logic applies in the
+counseling room: we do not push
 
 488
-00:33:37,452 --> 00:33:41,002
-until they feel physically and emotionally
-safe with us.
+00:33:34,296 --> 00:33:39,030
+a young person to explore deep personal
+pain until they feel physically
 
 489
-00:33:41,002 --> 00:33:46,130
-Maslow's ladder is not rigid, but it keeps
-our priorities humane and realistic.
+00:33:39,030 --> 00:33:41,002
+and emotionally safe with us.
 
 490
-00:33:59,551 --> 00:34:04,410
-Alfred Adler, another humanistic pioneer,
-emphasised social interest and the need to belong.
+00:33:41,002 --> 00:33:44,930
+Maslow's ladder is not rigid,
+but it keeps our priorities humane
 
 491
-00:34:04,410 --> 00:34:08,895
-Adler suggested that people are motivated
-not only by inner drives but
+00:33:44,930 --> 00:33:46,130
+and realistic.
 
 492
-00:34:08,895 --> 00:34:13,006
-by a striving to feel significant and
-connected within their community.
+00:33:59,551 --> 00:34:03,662
+Alfred Adler, another humanistic pioneer,
+emphasised social interest and the need
 
 493
-00:34:13,006 --> 00:34:15,996
-When a child cannot find a positive place,
+00:34:03,662 --> 00:34:04,862
+to belong.
 
 494
-00:34:15,996 --> 00:34:18,238
-they may seek significance through
-misbehavior:
+00:34:04,862 --> 00:34:08,521
+Adler suggested that people are
+motivated not only by inner drives
 
 495
-00:34:18,238 --> 00:34:22,350
-the class clown gets noticed even when the
-attention is negative,
+00:34:08,521 --> 00:34:13,006
+but by a striving to feel significant
+and connected within their community.
 
 496
-00:34:22,350 --> 00:34:26,461
-and the bully feels powerful even though
-he is frightened inside.
+00:34:13,006 --> 00:34:17,491
+When a child cannot find a positive
+place, they may seek significance
 
 497
-00:34:26,461 --> 00:34:28,703
-Adlerian counseling invites us to ask,
+00:34:17,491 --> 00:34:21,602
+through misbehavior: the class clown
+gets noticed even when the attention
 
 498
-00:34:28,703 --> 00:34:31,320
-'What is this behaviour trying to achieve,
+00:34:21,602 --> 00:34:26,087
+is negative, and the bully feels
+powerful even though he is frightened
 
 499
-00:34:31,320 --> 00:34:35,805
-and what is the child hoping to feel?' It
-also asks about
+00:34:26,087 --> 00:34:30,572
+inside. Adlerian counseling invites
+us to ask, 'What is this behaviour trying
 
 500
-00:34:35,805 --> 00:34:38,047
-the family atmosphere and birth order,
+00:34:30,572 --> 00:34:35,057
+to achieve, and what is the
+child hoping to feel?' It also
 
 501
-00:34:38,047 --> 00:34:41,411
-not as fixed labels, but as patterns of
-relating.
+00:34:35,057 --> 00:34:39,542
+asks about the family atmosphere and
+birth order, not as fixed labels,
 
 502
-00:34:41,411 --> 00:34:43,653
-Encouragement is a central Adlerian tool.
+00:34:39,542 --> 00:34:41,411
+but as patterns of relating.
 
 503
-00:34:43,653 --> 00:34:46,643
-Instead of praising only the child who
-wins,
+00:34:41,411 --> 00:34:43,654
+Encouragement is a central Adlerian tool.
 
 504
-00:34:46,643 --> 00:34:48,886
-we notice effort, cooperation, and
-courage,
+00:34:43,654 --> 00:34:48,139
+Instead of praising only the child who
+wins, we notice effort, cooperation,
 
 505
-00:34:48,886 --> 00:34:53,371
-so that belonging does not have to depend
-on being the best.
+00:34:48,139 --> 00:34:51,876
+and courage, so that
+belonging does not have to depend
 
 506
-00:35:02,274 --> 00:35:07,116
-Virginia Axline brought humanistic ideas
-into the world of children through non-directive play therapy.
+00:34:51,876 --> 00:34:53,371
+on being the best.
 
 507
-00:35:07,116 --> 00:35:10,229
-She believed that play is the child's
-natural language,
+00:35:02,274 --> 00:35:06,079
+Virginia Axline brought humanistic
+ideas into the world of children through
 
 508
-00:35:10,229 --> 00:35:12,304
-just as conversation is the adult's.
+00:35:06,079 --> 00:35:07,279
+non-directive play therapy.
 
 509
-00:35:12,304 --> 00:35:15,071
-A child may not be able to say,
+00:35:07,279 --> 00:35:11,104
+She believed that play is the child's
+natural language, just as conversation
 
 510
-00:35:15,071 --> 00:35:19,222
-'I feel displaced by my sister and afraid
-that my mother no
+00:35:11,104 --> 00:35:12,304
+is the adult's.
 
 511
-00:35:19,222 --> 00:35:23,372
-longer loves me,' but they can show it in
-a doll family
+00:35:12,304 --> 00:35:16,109
+A child may not be able to
+say, 'I feel displaced
 
 512
-00:35:23,372 --> 00:35:27,523
-where the baby gets all the attention and
-the older child is
+00:35:16,109 --> 00:35:20,260
+by my sister and afraid that
+my mother no longer loves me,'
 
 513
-00:35:27,523 --> 00:35:28,906
-sent to a corner.
+00:35:20,260 --> 00:35:24,410
+but they can show it in a
+doll family where the baby
 
 514
-00:35:28,906 --> 00:35:32,019
-In Axline's approach, the counselor
-follows the child's lead,
+00:35:24,410 --> 00:35:27,869
+gets all the attention and
+the older child is sent
 
 515
-00:35:32,019 --> 00:35:34,786
-reflects feelings, sets only the necessary
-safety limits,
+00:35:27,869 --> 00:35:29,069
+to a corner.
 
 516
-00:35:34,786 --> 00:35:37,899
-and allows the child to direct the
-symbolic story.
+00:35:29,069 --> 00:35:33,057
+In Axline's approach, the counselor follows
+the child's lead, reflects feelings, sets
 
 517
-00:35:37,899 --> 00:35:41,012
-Limits are still important: 'You may hit
-the clay,
+00:35:33,057 --> 00:35:36,862
+only the necessary safety limits,
+and allows the child to direct
 
 518
-00:35:41,012 --> 00:35:43,779
-but I will not let you hit me,
+00:35:36,862 --> 00:35:38,062
+the symbolic story.
 
 519
-00:35:43,779 --> 00:35:47,929
-and I will keep us both safe.' That calm
-boundary gives the
+00:35:38,062 --> 00:35:41,704
+Limits are still important:
+'You may hit the clay, but I
 
 520
-00:35:47,929 --> 00:35:50,005
-child freedom inside a reliable frame.
+00:35:41,704 --> 00:35:45,854
+will not let you hit me,
+and I will keep us both
 
 521
+00:35:45,854 --> 00:35:50,005
+safe.' That calm boundary gives the
+child freedom inside a reliable frame.
+
+522
 00:35:50,005 --> 00:35:54,155
 Over time, the play often moves from
 chaotic or repetitive scenes toward
 
-522
-00:35:54,155 --> 00:35:56,230
-more flexible, hopeful, and organised
-stories,
-
 523
-00:35:56,230 --> 00:35:57,614
-reflecting growing inner control.
+00:35:54,155 --> 00:35:57,614
+more flexible, hopeful, and organised
+stories, reflecting growing inner control.
 
 524
 00:36:10,720 --> 00:36:14,927
-Let us pause and compare what we have
-learned so far through
+Let us pause and compare what
+we have learned so far through
 
 525
 00:36:14,927 --> 00:36:18,784
-one everyday example: a ten-year-old who
-has started lying about homework.
+one everyday example: a ten-year-old
+who has started lying about homework.
 
 526
-00:36:18,784 --> 00:36:22,991
-A psychodynamic counselor wonders whether
-the lying protects the child from a
+00:36:18,784 --> 00:36:22,290
+A psychodynamic counselor wonders
+whether the lying protects the child
 
 527
-00:36:22,991 --> 00:36:26,497
-harsh parent's anger and what fear or
-shame sits underneath.
+00:36:22,290 --> 00:36:26,497
+from a harsh parent's anger and
+what fear or shame sits underneath.
 
 528
-00:36:26,497 --> 00:36:28,601
-A behavioral counselor maps the
-consequences:
-
-529
-00:36:28,601 --> 00:36:30,705
+00:36:26,497 --> 00:36:30,705
+A behavioral counselor maps the consequences:
 did the lie successfully avoid punishment,
 
-530
+529
 00:36:30,705 --> 00:36:32,458
 and is honesty ever rewarded?
 
-531
+530
 00:36:32,458 --> 00:36:36,665
-A cognitive counselor listens for thoughts
-such as 'If I admit I
+A cognitive counselor listens for
+thoughts such as 'If I admit I
+
+531
+00:36:36,665 --> 00:36:40,872
+could not do it, they will
+think I am dumb.' A humanistic
 
 532
-00:36:36,665 --> 00:36:40,872
-could not do it, they will think I am
-dumb.' A humanistic
+00:36:40,872 --> 00:36:45,080
+counselor offers acceptance and asks
+gently what is hard at school, trusting
 
 533
-00:36:40,872 --> 00:36:44,729
-counselor offers acceptance and asks
-gently what is hard at school,
-
-534
-00:36:44,729 --> 00:36:48,586
-trusting that the child wants to be
+00:36:45,080 --> 00:36:48,586
+that the child wants to be
 understood rather than exposed.
 
+534
+00:36:48,586 --> 00:36:52,793
+Notice that all four are thoughtful
+and caring, yet each one lights
+
 535
-00:36:48,586 --> 00:36:51,391
-Notice that all four are thoughtful and
-caring,
+00:36:52,793 --> 00:36:55,247
+up a different part of the problem.
 
 536
-00:36:51,391 --> 00:36:55,247
-yet each one lights up a different part of
-the problem.
+00:36:55,247 --> 00:36:59,455
+This is why beginning counselors are
+often taught to understand every major
 
 537
-00:36:55,247 --> 00:36:59,455
-This is why beginning counselors are often
-taught to understand every major
-
-538
 00:36:59,455 --> 00:37:00,857
 theory before they specialise.
 
+538
+00:37:00,857 --> 00:37:05,065
+You do not have to choose a
+single lens forever, but you
+
 539
-00:37:00,857 --> 00:37:04,363
-You do not have to choose a single lens
-forever,
+00:37:05,065 --> 00:37:08,220
+must know which lens
+you are using and why.
 
 540
-00:37:04,363 --> 00:37:08,220
-but you must know which lens you are using
-and why.
+00:37:17,638 --> 00:37:21,846
+We have already met Jean Piaget on the
+cognitive side, but developmental
 
 541
-00:37:17,638 --> 00:37:21,145
-We have already met Jean Piaget on the
-cognitive side,
+00:37:21,846 --> 00:37:26,054
+theory is a full lineage of
+its own because it tells us
 
 542
-00:37:21,145 --> 00:37:25,353
-but developmental theory is a full lineage
-of its own because it
+00:37:26,054 --> 00:37:30,262
+what is typical, what is concerning,
+and what we can reasonably expect
 
 543
-00:37:25,353 --> 00:37:28,158
-tells us what is typical, what is
-concerning,
+00:37:30,262 --> 00:37:34,119
+at each age. Lawrence Kohlberg extended
+Piaget's work to moral reasoning.
 
 544
-00:37:28,158 --> 00:37:31,314
-and what we can reasonably expect at each
-age.
+00:37:34,119 --> 00:37:38,327
+In his model, younger children often
+judge an act by its consequences:
 
 545
-00:37:31,314 --> 00:37:34,119
-Lawrence Kohlberg extended Piaget's work
-to moral reasoning.
-
-546
-00:37:34,119 --> 00:37:38,327
-In his model, younger children often judge
-an act by its consequences:
-
-547
 00:37:38,327 --> 00:37:42,535
 'Stealing is bad because you get
 punished.' Older children judge by rules
 
+546
+00:37:42,535 --> 00:37:46,393
+and social approval: 'Stealing is
+wrong because it breaks the law
+
+547
+00:37:46,393 --> 00:37:50,601
+and people would disapprove.' adolescents
+and adults may reason from a social
+
 548
-00:37:42,535 --> 00:37:46,743
-and social approval: 'Stealing is wrong
-because it breaks the law and
+00:37:50,601 --> 00:37:54,458
+contract, asking what a fair society
+needs, or from universal principles
 
 549
-00:37:46,743 --> 00:37:50,951
-people would disapprove.' adolescents and
-adults may reason from a social contract,
+00:37:54,458 --> 00:37:55,861
+of justice and respect.
 
 550
-00:37:50,951 --> 00:37:53,055
-asking what a fair society needs,
-
-551
-00:37:53,055 --> 00:37:55,861
-or from universal principles of justice
-and respect.
-
-552
 00:37:55,861 --> 00:38:00,069
 A crucial point for counselors is that
 moral reasoning and moral behaviour
 
-553
+551
 00:38:00,069 --> 00:38:01,822
 are not the same thing.
 
-554
+552
 00:38:01,822 --> 00:38:06,030
 A teenager can explain fairness
 beautifully and still make a cruel choice
 
-555
+553
 00:38:06,030 --> 00:38:07,783
 in a moment of anger.
 
-556
+554
 00:38:07,783 --> 00:38:11,991
-Kohlberg's work reminds us to match our
-conversations to the child's stage,
+Kohlberg's work reminds us to match
+our conversations to the child's stage,
+
+555
+00:38:11,991 --> 00:38:15,498
+and to use everyday dilemmas to
+gently stretch their thinking.
+
+556
+00:38:28,956 --> 00:38:32,651
+Lev Vygotsky offered a complementary insight:
+learning and development happen first
 
 557
-00:38:11,991 --> 00:38:15,498
-and to use everyday dilemmas to gently
-stretch their thinking.
+00:38:32,651 --> 00:38:35,339
+between people, and only then
+inside the individual.
 
 558
-00:38:28,956 --> 00:38:30,972
-Lev Vygotsky offered a complementary
-insight:
+00:38:35,339 --> 00:38:39,035
+He called the gap between
+what a child can do alone
 
 559
-00:38:30,972 --> 00:38:33,323
-learning and development happen first
-between people,
+00:38:39,035 --> 00:38:43,066
+and what they can do with help the
+Zone of Proximal Development.
 
 560
-00:38:33,323 --> 00:38:35,339
-and only then inside the individual.
+00:38:43,066 --> 00:38:45,754
+Picture a child
+learning to ride a bicycle.
 
 561
-00:38:35,339 --> 00:38:39,370
-He called the gap between what a child can
-do alone and
+00:38:45,754 --> 00:38:49,449
+Alone, they wobble and stop.
+With a parent holding the seat
 
 562
-00:38:39,370 --> 00:38:43,066
-what they can do with help the Zone of
-Proximal Development.
+00:38:49,449 --> 00:38:52,473
+and giving short tips,
+they pedal for twenty metres.
 
 563
-00:38:43,066 --> 00:38:45,754
-Picture a child learning to ride a
-bicycle.
+00:38:52,473 --> 00:38:55,832
+That space, where support makes
+success possible, is the zone.
 
 564
-00:38:45,754 --> 00:38:49,785
-Alone, they wobble and stop. With a parent
-holding the seat and
+00:38:55,832 --> 00:38:59,192
+The helper is a scaffold, and
+good scaffolding is temporary:
 
 565
-00:38:49,785 --> 00:38:52,473
-giving short tips, they pedal for twenty
-metres.
+00:38:59,192 --> 00:39:02,551
+as the child grows stronger,
+the support is slowly withdrawn.
 
 566
-00:38:52,473 --> 00:38:55,832
-That space, where support makes success
-possible, is the zone.
+00:39:02,551 --> 00:39:04,567
+In counseling, this
+shape appears constantly.
 
 567
-00:38:55,832 --> 00:38:59,192
-The helper is a scaffold, and good
-scaffolding is temporary:
+00:39:04,567 --> 00:39:08,598
+We co-regulate with an upset child
+until they can calm themselves; we
 
 568
-00:38:59,192 --> 00:39:02,551
-as the child grows stronger, the support
-is slowly withdrawn.
+00:39:08,598 --> 00:39:12,630
+help a teenager draft the first
+message to a friend, then let
 
 569
-00:39:02,551 --> 00:39:04,567
-In counseling, this shape appears
-constantly.
+00:39:12,630 --> 00:39:14,645
+them send the second one alone.
 
 570
-00:39:04,567 --> 00:39:08,262
-We co-regulate with an upset child until
-they can calm themselves;
+00:39:14,645 --> 00:39:18,677
+We do not do for the young
+person what they are nearly
 
 571
-00:39:08,262 --> 00:39:11,958
-we help a teenager draft the first message
-to a friend,
+00:39:18,677 --> 00:39:22,516
+able to do for themselves, and
+we do not abandon them before
 
 572
-00:39:11,958 --> 00:39:14,645
-then let them send the second one alone.
+00:39:22,516 --> 00:39:23,716
+they are ready.
 
 573
-00:39:14,645 --> 00:39:18,677
-We do not do for the young person what
-they are nearly
+00:39:36,740 --> 00:39:41,327
+Urie Bronfenbrenner gave us the ecological
+systems model, and it is perhaps
 
 574
-00:39:18,677 --> 00:39:23,716
-able to do for themselves, and we do not
-abandon them before they are ready.
+00:39:41,327 --> 00:39:45,149
+the most useful single diagram in
+child and adolescent counseling.
 
 575
-00:39:36,740 --> 00:39:39,798
-Urie Bronfenbrenner gave us the ecological
-systems model,
+00:39:45,149 --> 00:39:49,353
+He pictured the young person at
+the centre of nested circles.
 
 576
-00:39:39,798 --> 00:39:45,149
-and it is perhaps the most useful single
-diagram in child and adolescent counseling.
+00:39:49,353 --> 00:39:53,175
+The microsystem is the immediate world:
+family, school, friends, neighbours,
 
 577
-00:39:45,149 --> 00:39:49,353
-He pictured the young person at the centre
-of nested circles.
+00:39:53,175 --> 00:39:55,086
+and the counseling room itself.
 
 578
-00:39:49,353 --> 00:39:51,646
-The microsystem is the immediate world:
+00:39:55,086 --> 00:39:59,673
+The mesosystem is the connection between
+those settings: how parents and teachers
 
 579
-00:39:51,646 --> 00:39:55,086
-family, school, friends, neighbours, and
-the counseling room itself.
+00:39:59,673 --> 00:40:04,260
+communicate, whether a child's experience at
+home matches their experience at school.
 
 580
-00:39:55,086 --> 00:39:58,144
-The mesosystem is the connection between
-those settings:
+00:40:04,260 --> 00:40:08,464
+The exosystem includes wider structures
+that affect the child indirectly, such
 
 581
-00:39:58,144 --> 00:40:02,731
-how parents and teachers communicate,
-whether a child's experience at home matches
+00:40:08,464 --> 00:40:13,050
+as a parent's working hours, transport,
+housing costs, or a school's funding.
 
 582
-00:40:02,731 --> 00:40:04,260
-their experience at school.
+00:40:13,050 --> 00:40:17,637
+The macrosystem is the wider culture,
+laws, and values that shape all
 
 583
-00:40:04,260 --> 00:40:08,082
-The exosystem includes wider structures
-that affect the child indirectly,
+00:40:17,637 --> 00:40:18,837
+of the above.
 
 584
-00:40:08,082 --> 00:40:10,375
-such as a parent's working hours,
+00:40:18,837 --> 00:40:23,370
+And the chronosystem reminds us that
+everything changes over time: a move,
 
 585
-00:40:10,375 --> 00:40:13,050
-transport, housing costs, or a school's
-funding.
+00:40:23,370 --> 00:40:27,192
+a divorce, a pandemic, a
+new baby, or a promotion.
 
 586
-00:40:13,050 --> 00:40:15,344
-The macrosystem is the wider culture,
+00:40:27,192 --> 00:40:31,779
+When a child struggles, Bronfenbrenner
+tells us not to look only inside
 
 587
-00:40:15,344 --> 00:40:18,784
-laws, and values that shape all of the
-above.
+00:40:31,779 --> 00:40:32,979
+the child.
 
 588
-00:40:18,784 --> 00:40:22,606
-And the chronosystem reminds us that
-everything changes over time:
+00:40:32,979 --> 00:40:37,130
+We look at the whole ecology,
+because a flower may be wilting
 
 589
-00:40:22,606 --> 00:40:24,899
-a move, a divorce, a pandemic,
-
-590
-00:40:24,899 --> 00:40:27,192
-a new baby, or a promotion.
-
-591
-00:40:27,192 --> 00:40:32,543
-When a child struggles, Bronfenbrenner
-tells us not to look only inside the child.
-
-592
-00:40:32,543 --> 00:40:34,837
-We look at the whole ecology,
-
-593
-00:40:34,837 --> 00:40:38,659
-because a flower may be wilting because of
-the soil,
-
-594
-00:40:38,659 --> 00:40:40,570
+00:40:37,130 --> 00:40:40,570
+because of the soil,
 not because of the seed.
 
-595
-00:40:54,864 --> 00:40:56,869
+590
+00:40:54,864 --> 00:40:58,540
 Now we enter family systems theory,
+which makes a bold declaration:
+
+591
+00:40:58,540 --> 00:41:01,882
+the individual is not an
+isolated unit, but a member
+
+592
+00:41:01,882 --> 00:41:05,892
+of a living system in which every
+person's behavior affects everyone else.
+
+593
+00:41:05,892 --> 00:41:09,902
+If one family member changes, the
+whole system must adjust, and often
+
+594
+00:41:09,902 --> 00:41:11,239
+it resists at first.
+
+595
+00:41:11,239 --> 00:41:15,249
+Imagine a family where a teenager's
+panic attacks have led the parents
 
 596
-00:40:56,869 --> 00:41:00,879
-which makes a bold declaration: the
-individual is not an isolated unit,
+00:41:15,249 --> 00:41:18,925
+to stop arguing in front of
+the children and to drive
 
 597
-00:41:00,879 --> 00:41:05,892
-but a member of a living system in which
-every person's behavior affects everyone else.
+00:41:18,925 --> 00:41:20,930
+the teen to school every morning.
 
 598
-00:41:05,892 --> 00:41:09,234
-If one family member changes, the whole
-system must adjust,
+00:41:20,930 --> 00:41:24,606
+The symptom is painful, of course,
+but it also accidentally holds
 
 599
-00:41:09,234 --> 00:41:11,239
-and often it resists at first.
+00:41:24,606 --> 00:41:26,945
+the family together in a fragile peace.
 
 600
-00:41:11,239 --> 00:41:15,249
-Imagine a family where a teenager's panic
-attacks have led the parents
+00:41:26,945 --> 00:41:30,955
+When the teenager begins to recover
+and needs less escort, the parents
 
 601
-00:41:15,249 --> 00:41:19,259
-to stop arguing in front of the children
-and to drive the
-
-602
-00:41:19,259 --> 00:41:20,930
-teen to school every morning.
-
-603
-00:41:20,930 --> 00:41:22,935
-The symptom is painful, of course,
-
-604
-00:41:22,935 --> 00:41:26,945
-but it also accidentally holds the family
-together in a fragile peace.
-
-605
-00:41:26,945 --> 00:41:30,287
-When the teenager begins to recover and
-needs less escort,
-
-606
-00:41:30,287 --> 00:41:34,631
-the parents may find themselves facing the
+00:41:30,955 --> 00:41:34,631
+may find themselves facing the
 conflict they have avoided for years.
 
-607
+602
 00:41:34,631 --> 00:41:37,973
-A systems counselor does not say the
-teenager is faking.
+A systems counselor does not
+say the teenager is faking.
 
-608
+603
 00:41:37,973 --> 00:41:41,983
 They understand that symptoms can serve a
 function in the relational pattern,
 
-609
-00:41:41,983 --> 00:41:45,993
-and they work with the whole family to
-build healthier ways of
+604
+00:41:41,983 --> 00:41:45,659
+and they work with the whole
+family to build healthier ways
 
-610
-00:41:45,993 --> 00:41:47,664
-expressing needs and managing differences.
+605
+00:41:45,659 --> 00:41:47,664
+of expressing needs and
+managing differences.
 
-611
-00:42:00,414 --> 00:42:02,910
+606
+00:42:00,414 --> 00:42:04,574
 Murray Bowen introduced several lasting
-ideas,
+ideas, including differentiation of self
 
-612
-00:42:02,910 --> 00:42:05,406
-including differentiation of self and
-triangulation.
+607
+00:42:04,574 --> 00:42:05,774
+and triangulation.
 
-613
-00:42:05,406 --> 00:42:10,398
+608
+00:42:05,774 --> 00:42:10,398
 Differentiation means the ability to stay
 emotionally connected to others while still
 
-614
+609
 00:42:10,398 --> 00:42:13,310
-holding your own thoughts, values, and
-feelings.
+holding your own thoughts,
+values, and feelings.
+
+610
+00:42:13,310 --> 00:42:18,301
+In a poorly differentiated family, everyone
+feels responsible for everyone else's mood:
+
+611
+00:42:18,301 --> 00:42:22,877
+if mother is upset, the whole
+house must become upset too.
+
+612
+00:42:22,877 --> 00:42:27,869
+Triangulation happens when tension between
+two people is redirected toward a third
+
+613
+00:42:27,869 --> 00:42:32,861
+person. A parent who cannot speak
+directly to a partner may confide
+
+614
+00:42:32,861 --> 00:42:37,437
+in a child, or two arguing
+parents may unite around criticising
 
 615
-00:42:13,310 --> 00:42:18,301
-In a poorly differentiated family,
-everyone feels responsible for everyone else's mood:
+00:42:37,437 --> 00:42:42,429
+a teenager. The child then
+carries a burden that is not theirs.
 
 616
-00:42:18,301 --> 00:42:22,877
-if mother is upset, the whole house must
-become upset too.
+00:42:42,429 --> 00:42:47,004
+Bowen also used the genogram, a
+visual family tree across generations,
 
 617
-00:42:22,877 --> 00:42:28,285
-Triangulation happens when tension between
-two people is redirected toward a third person.
+00:42:47,004 --> 00:42:49,916
+to map relationships,
+patterns, losses, and repeats.
 
 618
-00:42:28,285 --> 00:42:33,277
-A parent who cannot speak directly to a
-partner may confide in
+00:42:49,916 --> 00:42:54,908
+In training, students often discover
+that a pattern they thought was new,
 
 619
-00:42:33,277 --> 00:42:38,269
-a child, or two arguing parents may unite
-around criticising a teenager.
-
-620
-00:42:38,269 --> 00:42:42,429
-The child then carries a burden that is
-not theirs.
-
-621
-00:42:42,429 --> 00:42:47,004
-Bowen also used the genogram, a visual
-family tree across generations,
-
-622
-00:42:47,004 --> 00:42:49,916
-to map relationships, patterns, losses,
-and repeats.
-
-623
-00:42:49,916 --> 00:42:54,908
-In training, students often discover that
-a pattern they thought was new,
-
-624
 00:42:54,908 --> 00:42:59,484
 such as silence after conflict, has
 travelled quietly through three generations.
 
-625
-00:43:13,112 --> 00:43:15,514
+620
+00:43:13,112 --> 00:43:16,716
 Salvador Minuchin developed structural
-family therapy,
+family therapy, focusing on boundaries
 
-626
-00:43:15,514 --> 00:43:17,517
-focusing on boundaries and subsystems.
+621
+00:43:16,716 --> 00:43:17,916
+and subsystems.
 
-627
-00:43:17,517 --> 00:43:20,720
+622
+00:43:17,916 --> 00:43:22,321
 A healthy family has clear but flexible
-boundaries:
+boundaries: parents form a parental
 
-628
-00:43:20,720 --> 00:43:23,923
-parents form a parental subsystem with
-shared responsibility,
+623
+00:43:22,321 --> 00:43:26,726
+subsystem with shared responsibility,
+children have a sibling subsystem where they
 
-629
-00:43:23,923 --> 00:43:28,728
-children have a sibling subsystem where
-they can play and argue without
+624
+00:43:26,726 --> 00:43:31,531
+can play and argue without taking
+adult roles, and the whole family
 
-630
-00:43:28,728 --> 00:43:33,933
-taking adult roles, and the whole family
+625
+00:43:31,531 --> 00:43:33,933
 is open to the outside world.
 
-631
-00:43:33,933 --> 00:43:38,738
-Boundaries can become too rigid, leaving
-family members emotionally cut off and
+626
+00:43:33,933 --> 00:43:37,937
+Boundaries can become too rigid,
+leaving family members emotionally cut
 
-632
-00:43:38,738 --> 00:43:43,143
-unsupported, or too diffuse, where
-everyone is inside everyone else's business.
+627
+00:43:37,937 --> 00:43:42,742
+off and unsupported, or too diffuse,
+where everyone is inside everyone else's
 
-633
-00:43:43,143 --> 00:43:47,948
-Consider a nine-year-old who is regularly
-asked to calm down her angry
+628
+00:43:42,742 --> 00:43:43,942
+business.
 
-634
+629
+00:43:43,942 --> 00:43:47,948
+Consider a nine-year-old who is
+regularly asked to calm down her angry
+
+630
 00:43:47,948 --> 00:43:50,751
 father and explain things to her mother.
 
-635
+631
 00:43:50,751 --> 00:43:55,556
 That child has been pulled into the
 parental subsystem and is parentified,
 
-636
+632
 00:43:55,556 --> 00:43:57,958
 carrying an adult job too early.
 
+633
+00:43:57,958 --> 00:44:02,363
+Structural work uses gentle enactment
+in the room: the counselor invites
+
+634
+00:44:02,363 --> 00:44:06,767
+the family to practise a real
+conversation while observing who speaks,
+
+635
+00:44:06,767 --> 00:44:11,572
+who interrupts, who withdraws, and
+where the boundaries need to be redrawn.
+
+636
+00:44:25,114 --> 00:44:29,734
+Jay Haley and Virginia Satir added strategic
+and experiential dimensions to family
+
 637
-00:43:57,958 --> 00:44:01,161
-Structural work uses gentle enactment in
-the room:
+00:44:29,734 --> 00:44:30,934
+work.
 
 638
-00:44:01,161 --> 00:44:05,966
-the counselor invites the family to
-practise a real conversation while observing
-
-639
-00:44:05,966 --> 00:44:08,369
-who speaks, who interrupts, who withdraws,
-
-640
-00:44:08,369 --> 00:44:11,572
-and where the boundaries need to be
-redrawn.
-
-641
-00:44:25,114 --> 00:44:30,119
-Jay Haley and Virginia Satir added
-strategic and experiential dimensions to family work.
-
-642
-00:44:30,119 --> 00:44:34,740
+00:44:30,934 --> 00:44:34,740
 Haley was interested in how problems are
 maintained by sequences of interaction
 
-643
+639
 00:44:34,740 --> 00:44:38,590
 and sometimes used carefully designed
 tasks to interrupt stuck patterns.
 
-644
-00:44:38,590 --> 00:44:42,825
+640
+00:44:38,590 --> 00:44:41,670
 Satir, meanwhile, brought warmth,
-clarification, and honest communication to the foreground.
+clarification, and honest communication
+
+641
+00:44:41,670 --> 00:44:42,870
+to the foreground.
+
+642
+00:44:42,870 --> 00:44:47,446
+She noticed how families manage difference:
+some minimise feelings, some blame, some
+
+643
+00:44:47,446 --> 00:44:52,066
+make intellectual excuses, and some are
+genuinely congruent, able to say what
+
+644
+00:44:52,066 --> 00:44:55,146
+they feel and ask for what they need.
 
 645
-00:44:42,825 --> 00:44:45,136
-She noticed how families manage
-difference:
+00:44:55,146 --> 00:44:59,767
+Satir's famous stance was that the
+problem is often not the problem;
 
 646
-00:44:45,136 --> 00:44:48,601
-some minimise feelings, some blame, some
-make intellectual excuses,
+00:44:59,767 --> 00:45:04,002
+the way the family talks about
+the problem is the problem.
 
 647
-00:44:48,601 --> 00:44:53,221
-and some are genuinely congruent, able to
-say what they feel and
-
-648
-00:44:53,221 --> 00:44:55,146
-ask for what they need.
-
-649
-00:44:55,146 --> 00:44:59,767
-Satir's famous stance was that the problem
-is often not the problem;
-
-650
-00:44:59,767 --> 00:45:04,002
-the way the family talks about the problem
-is the problem.
-
-651
-00:45:04,002 --> 00:45:06,312
+00:45:04,002 --> 00:45:08,622
 A simple example: a father says,
-
-652
-00:45:06,312 --> 00:45:08,622
 'He is lazy,' the mother says,
 
-653
-00:45:08,622 --> 00:45:12,473
-'She is too hard on him,' and the teenager
-says,
+648
+00:45:08,622 --> 00:45:13,243
+'She is too hard on him,' and
+the teenager says, 'I don't
 
-654
-00:45:12,473 --> 00:45:17,093
-'I don't care.' Every person is defending
-a position rather than sharing
+649
+00:45:13,243 --> 00:45:17,863
+care.' Every person is defending a
+position rather than sharing what they
 
-655
-00:45:17,093 --> 00:45:20,173
-what they actually need, which might be
-rest,
-
-656
-00:45:20,173 --> 00:45:22,484
+650
+00:45:17,863 --> 00:45:22,484
+actually need, which might be rest,
 fairness, or simply to be heard.
 
-657
-00:45:22,484 --> 00:45:27,874
-Helping a family move from blame to honest
-requests can change the atmosphere quickly.
+651
+00:45:22,484 --> 00:45:26,674
+Helping a family move from
+blame to honest requests can change
 
-658
+652
+00:45:26,674 --> 00:45:27,874
+the atmosphere quickly.
+
+653
 00:45:38,028 --> 00:45:42,646
 Let us now study two influential brief
 approaches that are especially friendly
 
-659
+654
 00:45:42,646 --> 00:45:44,570
 to schools and busy families.
 
-660
+655
 00:45:44,570 --> 00:45:49,188
 Solution-Focused Brief Therapy, developed
 by Steven de Shazer and Insoo Kim Berg,
 
+656
+00:45:49,188 --> 00:45:53,421
+deliberately spends less time
+digging into the origin of the problem
+
+657
+00:45:53,421 --> 00:45:57,654
+and more time building a clear
+picture of the preferred future.
+
+658
+00:45:57,654 --> 00:46:02,272
+Its famous miracle question asks: 'Suppose
+tonight, while you sleep, a miracle
+
+659
+00:46:02,272 --> 00:46:04,581
+happens and the problem is solved.
+
+660
+00:46:04,581 --> 00:46:08,814
+When you wake up tomorrow,
+what is the first small sign
+
 661
-00:45:49,188 --> 00:45:53,806
-deliberately spends less time digging into
-the origin of the problem and
+00:46:08,814 --> 00:46:13,432
+that things are different?' A
+child might say, 'Mum would not shout
 
 662
-00:45:53,806 --> 00:45:57,654
-more time building a clear picture of the
-preferred future.
+00:46:13,432 --> 00:46:17,665
+in the morning, and I would
+eat breakfast at the table.'
 
 663
-00:45:57,654 --> 00:46:00,348
-Its famous miracle question asks: 'Suppose
-tonight,
+00:46:17,665 --> 00:46:22,283
+The counselor then looks for exceptions:
+times when that small sign already
 
 664
-00:46:00,348 --> 00:46:04,581
-while you sleep, a miracle happens and the
-problem is solved.
+00:46:22,283 --> 00:46:24,207
+happened, even for five minutes.
 
 665
-00:46:04,581 --> 00:46:09,199
-When you wake up tomorrow, what is the
-first small sign that
+00:46:24,207 --> 00:46:28,440
+What was different? Who noticed?
+Those exceptions are the building blocks
 
 666
-00:46:09,199 --> 00:46:11,893
-things are different?' A child might say,
+00:46:28,440 --> 00:46:29,640
+of change.
 
 667
-00:46:11,893 --> 00:46:14,587
-'Mum would not shout in the morning,
+00:46:29,640 --> 00:46:33,828
+The scaling question is another
+signature tool: 'On a scale from zero
 
 668
-00:46:14,587 --> 00:46:19,205
-and I would eat breakfast at the table.'
-The counselor then looks
+00:46:33,828 --> 00:46:38,061
+to ten, where ten means you
+feel ready to handle this,
 
 669
-00:46:19,205 --> 00:46:22,668
-for exceptions: times when that small sign
-already happened,
-
-670
-00:46:22,668 --> 00:46:24,207
-even for five minutes.
-
-671
-00:46:24,207 --> 00:46:29,210
-What was different? Who noticed? Those
-exceptions are the building blocks of change.
-
-672
-00:46:29,210 --> 00:46:31,904
-The scaling question is another signature
-tool:
-
-673
-00:46:31,904 --> 00:46:34,598
-'On a scale from zero to ten,
-
-674
-00:46:34,598 --> 00:46:38,061
-where ten means you feel ready to handle
-this,
-
-675
 00:46:38,061 --> 00:46:39,600
 where are you today?
 
-676
-00:46:39,600 --> 00:46:43,449
-And what would move you up just one
-point?' Small,
+670
+00:46:39,600 --> 00:46:43,788
+And what would move you up just
+one point?' Small, concrete steps
 
-677
-00:46:43,449 --> 00:46:44,988
-concrete steps feel achievable.
+671
+00:46:43,788 --> 00:46:44,988
+feel achievable.
 
-678
-00:46:59,721 --> 00:47:03,173
-Narrative therapy, developed by Michael
-White and David Epston,
+672
+00:46:59,721 --> 00:47:03,556
+Narrative therapy, developed by
+Michael White and David Epston, works
 
-679
-00:47:03,173 --> 00:47:06,624
-works with the stories people hold about
-their lives.
+673
+00:47:03,556 --> 00:47:06,624
+with the stories people
+hold about their lives.
 
-680
+674
 00:47:06,624 --> 00:47:11,226
 Its central practice is externalisation,
 and the shift it creates is remarkable.
 
-681
+675
 00:47:11,226 --> 00:47:15,829
-Instead of saying, 'I am a bad student,'
-we help the young
+Instead of saying, 'I am a bad
+student,' we help the young
+
+676
+00:47:15,829 --> 00:47:20,431
+person say, 'The Worry Monster
+shows up when I open my maths
+
+677
+00:47:20,431 --> 00:47:25,033
+book.' The problem is no longer
+their identity; it is a separate
+
+678
+00:47:25,033 --> 00:47:28,485
+visitor whose tricks can be
+noticed, named, and resisted.
+
+679
+00:47:28,485 --> 00:47:33,087
+Narrative counselors also look for unique
+outcomes: moments when the person pushed
+
+680
+00:47:33,087 --> 00:47:35,771
+back against the problem
+story, however briefly.
+
+681
+00:47:35,771 --> 00:47:40,374
+Then they invite 're-authoring,' gathering
+those moments into a stronger, more accurate
 
 682
-00:47:15,829 --> 00:47:20,431
-person say, 'The Worry Monster shows up
-when I open my maths
+00:47:40,374 --> 00:47:43,058
+story of the person's
+values and strengths.
 
 683
-00:47:20,431 --> 00:47:23,499
-book.' The problem is no longer their
-identity;
+00:47:43,058 --> 00:47:47,277
+Imagine a boy labelled 'aggressive' who
+once stopped himself from hitting
 
 684
-00:47:23,499 --> 00:47:28,485
-it is a separate visitor whose tricks can
-be noticed, named, and resisted.
+00:47:47,277 --> 00:47:50,345
+a teammate and walked away to drink water.
 
 685
-00:47:28,485 --> 00:47:31,169
-Narrative counselors also look for unique
-outcomes:
+00:47:50,345 --> 00:47:53,797
+That single act is evidence
+of self-control and care.
 
 686
-00:47:31,169 --> 00:47:35,771
-moments when the person pushed back
-against the problem story, however briefly.
+00:47:53,797 --> 00:47:58,399
+Externalising the label and thickening that
+alternative story helps him see himself
 
 687
-00:47:35,771 --> 00:47:39,607
-Then they invite 're-authoring,' gathering
-those moments into a stronger,
+00:47:58,399 --> 00:48:03,001
+differently, and when a young person's
+story changes, their choices often follow.
 
 688
-00:47:39,607 --> 00:47:43,058
-more accurate story of the person's values
-and strengths.
+00:48:17,218 --> 00:48:20,867
+Both solution-focused and narrative approaches
+share a respectful, non-blaming posture
 
 689
-00:47:43,058 --> 00:47:47,660
-Imagine a boy labelled 'aggressive' who
-once stopped himself from hitting a
+00:48:20,867 --> 00:48:23,057
+that suits children and teenagers well.
 
 690
-00:47:47,660 --> 00:47:50,345
-teammate and walked away to drink water.
+00:48:23,057 --> 00:48:27,071
+They do not argue with a young
+person about their experience,
 
 691
-00:47:50,345 --> 00:47:53,797
-That single act is evidence of
-self-control and care.
+00:48:27,071 --> 00:48:31,085
+and they do not treat the
+adult as the only expert.
 
 692
-00:47:53,797 --> 00:47:58,399
-Externalising the label and thickening
-that alternative story helps him see himself
+00:48:31,085 --> 00:48:35,464
+They are also naturally brief, which
+makes them practical in schools, clinics,
 
 693
-00:47:58,399 --> 00:48:01,467
-differently, and when a young person's
-story changes,
-
-694
-00:48:01,467 --> 00:48:03,001
-their choices often follow.
-
-695
-00:48:17,218 --> 00:48:20,137
-Both solution-focused and narrative
-approaches share a respectful,
-
-696
-00:48:20,137 --> 00:48:23,057
-non-blaming posture that suits children
-and teenagers well.
-
-697
-00:48:23,057 --> 00:48:27,071
-They do not argue with a young person
-about their experience,
-
-698
-00:48:27,071 --> 00:48:31,085
-and they do not treat the adult as the
-only expert.
-
-699
-00:48:31,085 --> 00:48:35,099
-They are also naturally brief, which makes
-them practical in schools,
-
-700
-00:48:35,099 --> 00:48:38,384
-clinics, and community settings where
+00:48:35,464 --> 00:48:38,384
+and community settings where
 sessions may be limited.
 
-701
+694
 00:48:38,384 --> 00:48:41,303
-But brevity is not the same as
-shallowness.
+But brevity is not the
+same as shallowness.
 
-702
+695
 00:48:41,303 --> 00:48:45,682
 A well-asked scaling question or a
 carefully tracked exception can reveal more
 
-703
+696
 00:48:45,682 --> 00:48:50,061
-genuine change in ten minutes than a long
-session spent cataloguing deficits.
+genuine change in ten minutes than a
+long session spent cataloguing deficits.
+
+697
+00:48:50,061 --> 00:48:54,076
+The important caution is that
+solution-focused work should never be used
+
+698
+00:48:54,076 --> 00:48:56,995
+to rush past grief,
+trauma, or real danger.
+
+699
+00:48:56,995 --> 00:49:00,644
+Sometimes a young person
+needs us simply to sit steady
+
+700
+00:49:00,644 --> 00:49:05,024
+with the pain before we invite
+them to look toward a preferred
+
+701
+00:49:05,024 --> 00:49:07,578
+future. Timing is part
+of clinical judgement.
+
+702
+00:49:15,996 --> 00:49:19,914
+Some children cannot sit
+still and talk for fifty minutes,
+
+703
+00:49:19,914 --> 00:49:24,615
+and for them, expressive and creative
+methods open a door that words
 
 704
-00:48:50,061 --> 00:48:54,441
-The important caution is that
-solution-focused work should never be used to
+00:49:24,615 --> 00:49:25,815
+alone cannot.
 
 705
-00:48:54,441 --> 00:48:56,995
-rush past grief, trauma, or real danger.
+00:49:25,815 --> 00:49:30,100
+Play, drawing, sand tray, music, movement,
+and storytelling all allow a young
 
 706
-00:48:56,995 --> 00:49:01,374
-Sometimes a young person needs us simply
-to sit steady with the
+00:49:30,100 --> 00:49:34,409
+person to represent an inner
+world that is still taking shape.
 
 707
-00:49:01,374 --> 00:49:05,388
-pain before we invite them to look toward
-a preferred future.
+00:49:34,409 --> 00:49:38,718
+In sand tray work, for instance,
+a child chooses miniature figures
 
 708
-00:49:05,388 --> 00:49:07,578
-Timing is part of clinical judgement.
+00:49:38,718 --> 00:49:41,852
+and arranges them in a tray of sand.
 
 709
-00:49:15,996 --> 00:49:19,914
-Some children cannot sit still and talk
-for fifty minutes,
+00:49:41,852 --> 00:49:46,554
+A figure placed far away behind a
+wall may speak more clearly
 
 710
-00:49:19,914 --> 00:49:25,398
-and for them, expressive and creative
-methods open a door that words alone cannot.
+00:49:46,554 --> 00:49:49,296
+than a direct sentence
+about feeling alone.
 
 711
-00:49:25,398 --> 00:49:27,749
-Play, drawing, sand tray, music, movement,
+00:49:49,296 --> 00:49:53,605
+In art work, the counselor does
+not interpret the picture like
 
 712
-00:49:27,749 --> 00:49:32,450
-and storytelling all allow a young person
-to represent an inner world
+00:49:53,605 --> 00:49:58,307
+a secret code; instead, they
+ask the child to tell the story
 
 713
-00:49:32,450 --> 00:49:34,409
-that is still taking shape.
+00:49:58,307 --> 00:50:02,224
+of the drawing, because the
+meaning belongs to the child.
 
 714
-00:49:34,409 --> 00:49:36,760
-In sand tray work, for instance,
+00:50:02,224 --> 00:50:06,534
+Gestalt-informed techniques invite awareness
+of the present moment: noticing where you
 
 715
-00:49:36,760 --> 00:49:41,852
-a child chooses miniature figures and
-arranges them in a tray of sand.
+00:50:06,534 --> 00:50:11,235
+feel tension in your body, or
+completing a sentence such as 'Right
 
 716
-00:49:41,852 --> 00:49:46,554
-A figure placed far away behind a wall may
-speak more clearly
+00:50:11,235 --> 00:50:15,544
+now, I notice...' Existential approaches,
+adapted carefully for adolescents, explore big
 
 717
-00:49:46,554 --> 00:49:49,296
-than a direct sentence about feeling
-alone.
+00:50:15,544 --> 00:50:19,462
+human questions of freedom, responsibility,
+loneliness, and meaning, often through
 
 718
-00:49:49,296 --> 00:49:53,997
-In art work, the counselor does not
-interpret the picture like a
+00:50:19,462 --> 00:50:21,812
+honest conversation rather
+than formal philosophy.
 
 719
-00:49:53,997 --> 00:49:58,698
-secret code; instead, they ask the child
-to tell the story of
+00:50:21,812 --> 00:50:26,514
+Across all these methods, the
+rule is the same: the medium serves
 
 720
-00:49:58,698 --> 00:50:02,224
-the drawing, because the meaning belongs
-to the child.
+00:50:26,514 --> 00:50:29,256
+the relationship,
+not the other way around.
 
 721
-00:50:02,224 --> 00:50:05,358
-Gestalt-informed techniques invite
-awareness of the present moment:
+00:50:44,870 --> 00:50:49,862
+Trauma-informed practice is not a
+separate theory so much as a fundamental
 
 722
-00:50:05,358 --> 00:50:08,492
-noticing where you feel tension in your
-body,
+00:50:49,862 --> 00:50:53,190
+lens that should govern
+every theory we use.
 
 723
-00:50:08,492 --> 00:50:11,627
-or completing a sentence such as 'Right
-now,
+00:50:53,190 --> 00:50:58,182
+Trauma happens when an experience overwhelms
+a young person's ability to cope
 
 724
-00:50:11,627 --> 00:50:14,761
-I notice...' Existential approaches,
-adapted carefully for adolescents,
+00:50:58,182 --> 00:51:03,173
+and leaves lasting effects on their
+sense of safety, trust, and control.
 
 725
-00:50:14,761 --> 00:50:17,111
-explore big human questions of freedom,
+00:51:03,173 --> 00:51:07,333
+A child who flinches when
+an adult raises a hand
 
 726
-00:50:17,111 --> 00:50:21,812
-responsibility, loneliness, and meaning,
-often through honest conversation rather than formal philosophy.
+00:51:07,333 --> 00:51:12,325
+may be responding to a memory their
+conscious mind cannot yet explain.
 
 727
-00:50:21,812 --> 00:50:25,338
-Across all these methods, the rule is the
-same:
+00:51:12,325 --> 00:51:16,901
+A teenager who seems oppositional may
+actually be scanning every room
 
 728
-00:50:25,338 --> 00:50:29,256
-the medium serves the relationship, not
-the other way around.
+00:51:16,901 --> 00:51:18,101
+for threat.
 
 729
-00:50:44,870 --> 00:50:49,862
-Trauma-informed practice is not a separate
-theory so much as a fundamental
-
-730
-00:50:49,862 --> 00:50:53,190
-lens that should govern every theory we
-use.
-
-731
-00:50:53,190 --> 00:50:58,182
-Trauma happens when an experience
-overwhelms a young person's ability to cope
-
-732
-00:50:58,182 --> 00:51:03,173
-and leaves lasting effects on their sense
-of safety, trust, and control.
-
-733
-00:51:03,173 --> 00:51:08,165
-A child who flinches when an adult raises
-a hand may be
-
-734
-00:51:08,165 --> 00:51:12,325
-responding to a memory their conscious
-mind cannot yet explain.
-
-735
-00:51:12,325 --> 00:51:17,733
-A teenager who seems oppositional may
-actually be scanning every room for threat.
-
-736
-00:51:17,733 --> 00:51:22,725
+00:51:18,101 --> 00:51:22,725
 A trauma-informed counselor shifts the
 question from 'What is wrong with you?'
 
-737
+730
 00:51:22,725 --> 00:51:27,717
-to 'What happened to you, and what helps
-you feel safe now?'
+to 'What happened to you, and
+what helps you feel safe now?'
+
+731
+00:51:27,717 --> 00:51:32,293
+Six principles guide the work: safety;
+trustworthiness and transparency; peer support;
+
+732
+00:51:32,293 --> 00:51:36,452
+collaboration and mutuality; empowerment,
+voice, and choice; and cultural, historical,
+
+733
+00:51:36,452 --> 00:51:37,700
+and gender sensitivity.
+
+734
+00:51:37,700 --> 00:51:42,692
+In practice this means explaining
+what will happen in a session, asking
+
+735
+00:51:42,692 --> 00:51:46,436
+permission before sensitive topics, offering
+choices, keeping predictable boundaries,
+
+736
+00:51:46,436 --> 00:51:51,060
+and never forcing a child to retell a
+painful event before stability
+
+737
+00:51:51,060 --> 00:51:52,260
+is built.
 
 738
-00:51:27,717 --> 00:51:30,213
-Six principles guide the work: safety;
+00:52:07,053 --> 00:52:11,710
+A helpful trauma-informed sequence is often
+described in four stages: establish safety,
 
 739
-00:51:30,213 --> 00:51:33,541
-trustworthiness and transparency; peer
-support; collaboration and mutuality;
-
-740
-00:51:33,541 --> 00:51:36,036
-empowerment, voice, and choice; and
-cultural,
-
-741
-00:51:36,036 --> 00:51:37,700
-historical, and gender sensitivity.
-
-742
-00:51:37,700 --> 00:51:42,276
-In practice this means explaining what
-will happen in a session,
-
-743
-00:51:42,276 --> 00:51:45,188
-asking permission before sensitive topics,
-offering choices,
-
-744
-00:51:45,188 --> 00:51:50,180
-keeping predictable boundaries, and never
-forcing a child to retell a painful
-
-745
-00:51:50,180 --> 00:51:52,260
-event before stability is built.
-
-746
-00:52:07,053 --> 00:52:10,934
-A helpful trauma-informed sequence is
-often described in four stages:
-
-747
-00:52:10,934 --> 00:52:13,650
-establish safety, support regulation,
-build the relationship,
-
-748
-00:52:13,650 --> 00:52:16,366
+00:52:11,710 --> 00:52:16,366
+support regulation, build the relationship,
 and only then support learning and change.
 
-749
+740
 00:52:16,366 --> 00:52:19,083
-Regulation means helping the nervous
-system settle.
+Regulation means helping the
+nervous system settle.
+
+741
+00:52:19,083 --> 00:52:23,739
+For a young child this might be
+blowing bubbles, pressing feet firmly
+
+742
+00:52:23,739 --> 00:52:28,008
+into the floor, naming five
+things they can see, or holding
+
+743
+00:52:28,008 --> 00:52:29,208
+a weighted cushion.
+
+744
+00:52:29,208 --> 00:52:33,828
+For an adolescent it might be a
+short pause, a grounding exercise,
+
+745
+00:52:33,828 --> 00:52:38,485
+or agreeing on a signal that
+means 'I need a break.' Once
+
+746
+00:52:38,485 --> 00:52:42,754
+the young person is regulated,
+the thinking parts of the brain
+
+747
+00:52:42,754 --> 00:52:47,022
+can come back online, and cognitive
+or narrative work becomes possible.
+
+748
+00:52:47,022 --> 00:52:51,291
+In a crisis, such as a panic
+episode, a self-harm disclosure,
+
+749
+00:52:51,291 --> 00:52:55,947
+or an immediate safety risk, the
+priority is always safety and appropriate
 
 750
-00:52:19,083 --> 00:52:22,575
-For a young child this might be blowing
-bubbles,
+00:52:55,947 --> 00:52:58,664
+referral or safeguarding action,
+not theoretical elegance.
 
 751
-00:52:22,575 --> 00:52:24,903
-pressing feet firmly into the floor,
-
-752
-00:52:24,903 --> 00:52:27,232
-naming five things they can see,
-
-753
-00:52:27,232 --> 00:52:29,172
-or holding a weighted cushion.
-
-754
-00:52:29,172 --> 00:52:32,664
-For an adolescent it might be a short
-pause,
-
-755
-00:52:32,664 --> 00:52:37,321
-a grounding exercise, or agreeing on a
-signal that means 'I need
-
-756
-00:52:37,321 --> 00:52:40,425
-a break.' Once the young person is
-regulated,
-
-757
-00:52:40,425 --> 00:52:44,306
-the thinking parts of the brain can come
-back online,
-
-758
-00:52:44,306 --> 00:52:47,022
-and cognitive or narrative work becomes
-possible.
-
-759
-00:52:47,022 --> 00:52:50,127
-In a crisis, such as a panic episode,
-
-760
-00:52:50,127 --> 00:52:53,231
-a self-harm disclosure, or an immediate
-safety risk,
-
-761
-00:52:53,231 --> 00:52:58,664
-the priority is always safety and
-appropriate referral or safeguarding action, not theoretical elegance.
-
-762
 00:52:58,664 --> 00:53:03,320
 Competent counselors know when to pause
 exploration and activate a protective plan
 
-763
-00:53:03,320 --> 00:53:08,753
-with supervisors, caregivers, and
-emergency services according to the law and their agency policy.
+752
+00:53:03,320 --> 00:53:07,553
+with supervisors, caregivers, and emergency
+services according to the law and their
 
-764
+753
+00:53:07,553 --> 00:53:08,753
+agency policy.
+
+754
 00:53:22,749 --> 00:53:26,605
 Alongside trauma-informed care, a
 strengths-based and positive youth development
 
-765
+755
 00:53:26,605 --> 00:53:28,747
 perspective keeps our attention balanced.
 
-766
-00:53:28,747 --> 00:53:31,746
-It is easy, especially in referral notes,
+756
+00:53:28,747 --> 00:53:33,888
+It is easy, especially in referral
+notes, to see a young person
 
-767
-00:53:31,746 --> 00:53:36,459
-to see a young person only as a list of
-problems:
-
-768
-00:53:36,459 --> 00:53:38,173
+757
+00:53:33,888 --> 00:53:38,173
+only as a list of problems:
 aggressive, truant, withdrawn, defiant.
 
-769
+758
 00:53:38,173 --> 00:53:41,172
-Strengths-based practice asks what is
-already working.
+Strengths-based practice
+asks what is already working.
 
-770
+759
 00:53:41,172 --> 00:53:45,027
-What does this child love? Who do they
-trust?
+What does this child
+love? Who do they trust?
 
-771
+760
 00:53:45,027 --> 00:53:48,026
 When do they look alive and engaged?
 
-772
-00:53:48,026 --> 00:53:53,168
-What have they survived? A teenager who
-argues with every teacher may
+761
+00:53:48,026 --> 00:53:52,739
+What have they survived? A
+teenager who argues with every teacher
 
-773
-00:53:53,168 --> 00:53:58,737
-also be fiercely loyal to a younger
-sibling and quick to notice unfairness.
+762
+00:53:52,739 --> 00:53:57,452
+may also be fiercely loyal to a
+younger sibling and quick
 
-774
+763
+00:53:57,452 --> 00:53:58,737
+to notice unfairness.
+
+764
 00:53:58,737 --> 00:54:03,022
-Those are real capacities that can become
-levers for growth.
+Those are real capacities that
+can become levers for growth.
 
-775
+765
 00:54:03,022 --> 00:54:07,734
 Positive youth development describes the
 conditions that help young people thrive:
 
-776
-00:54:07,734 --> 00:54:10,305
+766
+00:54:07,734 --> 00:54:10,733
 supportive relationships, opportunities to
-contribute, competence-building,
+contribute, competence-building, autonomy
+
+767
+00:54:10,733 --> 00:54:13,732
+with guidance, and a sense of belonging.
+
+768
+00:54:13,732 --> 00:54:18,874
+Research consistently shows that a warm,
+stable relationship with even one caring
+
+769
+00:54:18,874 --> 00:54:24,015
+adult is one of the strongest
+protective factors in a young person's
+
+770
+00:54:24,015 --> 00:54:28,299
+life. Your clinical presence is
+therefore never a small thing.
+
+771
+00:54:38,844 --> 00:54:43,831
+We now reach the question that
+students ask most often: which theory
+
+772
+00:54:43,831 --> 00:54:45,078
+should I use?
+
+773
+00:54:45,078 --> 00:54:50,066
+The honest professional answer is
+that no single theory works for every
+
+774
+00:54:50,066 --> 00:54:53,391
+child, every problem,
+or every stage of change.
+
+775
+00:54:53,391 --> 00:54:57,547
+Modern counseling largely practices integration
+or eclecticism, which means drawing
+
+776
+00:54:57,547 --> 00:55:01,703
+deliberately from more than one
+approach based on assessment, evidence,
 
 777
-00:54:10,305 --> 00:54:13,732
-autonomy with guidance, and a sense of
-belonging.
+00:55:01,703 --> 00:55:03,781
+and the young person's needs.
 
 778
-00:54:13,732 --> 00:54:16,303
-Research consistently shows that a warm,
+00:55:03,781 --> 00:55:06,690
+There are several disciplined
+ways to integrate.
 
 779
-00:54:16,303 --> 00:54:21,444
-stable relationship with even one caring
-adult is one of the strongest
+00:55:06,690 --> 00:55:11,678
+Common factors research suggests that
+much of the benefit of counseling comes
 
 780
-00:54:21,444 --> 00:54:24,443
-protective factors in a young person's
-life.
+00:55:11,678 --> 00:55:16,249
+from shared elements: the therapeutic
+alliance, the client's hope and expectations,
 
 781
-00:54:24,443 --> 00:54:28,299
-Your clinical presence is therefore never
-a small thing.
-
-782
-00:54:38,844 --> 00:54:43,000
-We now reach the question that students
-ask most often:
-
-783
-00:54:43,000 --> 00:54:45,078
-which theory should I use?
-
-784
-00:54:45,078 --> 00:54:50,066
-The honest professional answer is that no
-single theory works for every
-
-785
-00:54:50,066 --> 00:54:53,391
-child, every problem, or every stage of
-change.
-
-786
-00:54:53,391 --> 00:54:56,300
-Modern counseling largely practices
-integration or eclecticism,
-
-787
-00:54:56,300 --> 00:55:01,287
-which means drawing deliberately from more
-than one approach based on assessment,
-
-788
-00:55:01,287 --> 00:55:03,781
-evidence, and the young person's needs.
-
-789
-00:55:03,781 --> 00:55:06,690
-There are several disciplined ways to
-integrate.
-
-790
-00:55:06,690 --> 00:55:11,678
-Common factors research suggests that much
-of the benefit of counseling comes
-
-791
-00:55:11,678 --> 00:55:14,171
-from shared elements: the therapeutic
-alliance,
-
-792
-00:55:14,171 --> 00:55:17,496
-the client's hope and expectations, the
-counselor's empathy,
-
-793
-00:55:17,496 --> 00:55:19,574
+00:55:16,249 --> 00:55:19,574
+the counselor's empathy,
 and a clear, agreed goal.
 
-794
+782
 00:55:19,574 --> 00:55:23,730
 Evidence-based practice means combining
 the best available research with clinical
 
-795
+783
 00:55:23,730 --> 00:55:26,640
-expertise and the client's values and
-culture.
+expertise and the client's
+values and culture.
 
-796
-00:55:26,640 --> 00:55:32,874
-And a developmental match means choosing
-tools that fit the child's age, language, and capacity.
+784
+00:55:26,640 --> 00:55:31,627
+And a developmental match means
+choosing tools that fit the child's age,
 
-797
+785
+00:55:31,627 --> 00:55:32,874
+language, and capacity.
+
+786
 00:55:45,797 --> 00:55:50,186
-Let us make integration concrete with a
-simple decision path.
+Let us make integration concrete
+with a simple decision path.
 
-798
-00:55:50,186 --> 00:55:53,258
-First, ask about safety and basic needs:
+787
+00:55:50,186 --> 00:55:55,452
+First, ask about safety and basic
+needs: Is the child at risk,
 
-799
-00:55:53,258 --> 00:55:55,891
-Is the child at risk, hungry,
+788
+00:55:55,452 --> 00:55:57,647
+hungry, unsafe, or in crisis?
 
-800
-00:55:55,891 --> 00:55:57,647
-unsafe, or in crisis?
-
-801
+789
 00:55:57,647 --> 00:56:01,597
-If yes, safety and stabilisation come
-before everything else.
+If yes, safety and stabilisation
+come before everything else.
 
-802
-00:56:01,597 --> 00:56:04,230
+790
+00:56:01,597 --> 00:56:06,863
 Second, ask about the developmental level:
-
-803
-00:56:04,230 --> 00:56:06,863
 a six-year-old will usually need play,
 
-804
+791
 00:56:06,863 --> 00:56:11,252
-drawings, and caregiver involvement, while
-a sixteen-year-old may welcome collaborative
+drawings, and caregiver involvement, while a
+sixteen-year-old may welcome collaborative
 
-805
+792
 00:56:11,252 --> 00:56:13,007
 CBT or narrative conversation.
 
-806
-00:56:13,007 --> 00:56:16,079
+793
+00:56:13,007 --> 00:56:18,274
 Third, ask about the main maintaining
-pattern:
+pattern: Is the difficulty kept alive
+
+794
+00:56:18,274 --> 00:56:21,346
+by a reward loop in the environment?
+
+795
+00:56:21,346 --> 00:56:26,290
+Behavioral tools may lead. Is it kept
+alive by a painful interpretation
+
+796
+00:56:26,290 --> 00:56:27,490
+of events?
+
+797
+00:56:27,490 --> 00:56:32,318
+Cognitive tools may lead. Is it
+tied to a relationship rupture
+
+798
+00:56:32,318 --> 00:56:34,073
+or a family pattern?
+
+799
+00:56:34,073 --> 00:56:37,145
+Attachment or family
+systems work may lead.
+
+800
+00:56:37,145 --> 00:56:41,973
+Fourth, ask what the young person
+values and wants, because goals
+
+801
+00:56:41,973 --> 00:56:44,167
+must be theirs, not ours.
+
+802
+00:56:44,167 --> 00:56:49,434
+Fifth, choose a small number of interventions,
+explain them plainly, measure whether
+
+803
+00:56:49,434 --> 00:56:54,700
+they help, and be willing to
+change course if they do not.
+
+804
+00:56:54,700 --> 00:56:58,650
+Integration without assessment is just
+improvisation; integration with assessment
+
+805
+00:56:58,650 --> 00:56:59,967
+is professional art.
+
+806
+00:57:15,708 --> 00:57:20,405
+We must give ethics the attention it
+deserves, because work with minors
 
 807
-00:56:16,079 --> 00:56:21,346
-Is the difficulty kept alive by a reward
-loop in the environment?
+00:57:20,405 --> 00:57:23,145
+carries duties that make
+this field distinct.
 
 808
-00:56:21,346 --> 00:56:27,490
-Behavioral tools may lead. Is it kept
-alive by a painful interpretation of events?
+00:57:23,145 --> 00:57:27,843
+Four ethical principles usually guide us:
+beneficence, acting for the young person's
 
 809
-00:56:27,490 --> 00:56:34,073
-Cognitive tools may lead. Is it tied to a
-relationship rupture or a family pattern?
+00:57:27,843 --> 00:57:31,757
+welfare; nonmaleficence, avoiding harm;
+autonomy, respecting the young person's growing
 
 810
-00:56:34,073 --> 00:56:37,145
-Attachment or family systems work may
-lead.
+00:57:31,757 --> 00:57:36,063
+capacity to choose; and justice, treating
+people fairly and without discrimination.
 
 811
-00:56:37,145 --> 00:56:41,095
-Fourth, ask what the young person values
-and wants,
-
-812
-00:56:41,095 --> 00:56:44,167
-because goals must be theirs, not ours.
-
-813
-00:56:44,167 --> 00:56:47,240
-Fifth, choose a small number of
-interventions,
-
-814
-00:56:47,240 --> 00:56:50,312
-explain them plainly, measure whether they
-help,
-
-815
-00:56:50,312 --> 00:56:54,700
-and be willing to change course if they do
-not.
-
-816
-00:56:54,700 --> 00:56:57,334
-Integration without assessment is just
-improvisation;
-
-817
-00:56:57,334 --> 00:56:59,967
-integration with assessment is
-professional art.
-
-818
-00:57:15,708 --> 00:57:18,840
-We must give ethics the attention it
-deserves,
-
-819
-00:57:18,840 --> 00:57:23,145
-because work with minors carries duties
-that make this field distinct.
-
-820
-00:57:23,145 --> 00:57:25,494
-Four ethical principles usually guide us:
-
-821
-00:57:25,494 --> 00:57:28,234
-beneficence, acting for the young person's
-welfare;
-
-822
-00:57:28,234 --> 00:57:32,148
-nonmaleficence, avoiding harm; autonomy,
-respecting the young person's growing capacity
-
-823
-00:57:32,148 --> 00:57:36,063
-to choose; and justice, treating people
-fairly and without discrimination.
-
-824
 00:57:36,063 --> 00:57:39,194
 Confidentiality with children and
 adolescents requires special care.
 
-825
-00:57:39,194 --> 00:57:43,109
-A young person needs a private space to
-speak honestly,
+812
+00:57:39,194 --> 00:57:43,892
+A young person needs a private
+space to speak honestly, so we
 
-826
-00:57:43,109 --> 00:57:48,197
-so we explain clearly at the start what
+813
+00:57:43,892 --> 00:57:48,197
+explain clearly at the start what
 stays private and what cannot.
 
-827
-00:57:48,197 --> 00:57:52,503
-The usual limits are risk of harm to self
-or others,
+814
+00:57:48,197 --> 00:57:52,895
+The usual limits are risk of
+harm to self or others, suspected
 
-828
-00:57:52,503 --> 00:57:57,200
-suspected abuse or neglect, and situations
+815
+00:57:52,895 --> 00:57:57,200
+abuse or neglect, and situations
 required by law or court order.
 
-829
+816
 00:57:57,200 --> 00:58:01,898
-We also negotiate with caregivers what the
-counselor will share in general
+We also negotiate with caregivers
+what the counselor will share in general
 
-830
+817
 00:58:01,898 --> 00:58:06,595
-terms, such as 'We are working on a calm
-bedtime routine,' without
+terms, such as 'We are working on a
+calm bedtime routine,' without
 
-831
+818
 00:58:06,595 --> 00:58:09,335
-revealing sensitive details that would
-break trust.
+revealing sensitive details
+that would break trust.
 
-832
+819
 00:58:09,335 --> 00:58:13,641
-The best practice is to be transparent
-from the first session,
+The best practice is to be
+transparent from the first session,
 
-833
-00:58:13,641 --> 00:58:16,381
-in words the child can actually
-understand,
-
-834
-00:58:16,381 --> 00:58:18,338
+820
+00:58:13,641 --> 00:58:18,338
+in words the child can actually understand,
 rather than surprising them later.
 
-835
+821
 00:58:32,464 --> 00:58:35,576
-Three more ethical matters deserve your
-attention.
+Three more ethical matters
+deserve your attention.
 
-836
-00:58:35,576 --> 00:58:38,244
-First, informed consent and assent:
-legally,
+822
+00:58:35,576 --> 00:58:40,912
+First, informed consent and assent: legally,
+a parent or guardian usually consents
 
-837
-00:58:38,244 --> 00:58:42,691
-a parent or guardian usually consents to a
-minor's counseling,
+823
+00:58:40,912 --> 00:58:46,248
+to a minor's counseling, while the young
+person's assent, their willing agreement,
 
-838
-00:58:42,691 --> 00:58:46,248
-while the young person's assent, their
-willing agreement,
-
-839
+824
 00:58:46,248 --> 00:58:48,916
 is equally important in the room.
 
-840
-00:58:48,916 --> 00:58:55,141
-We invite the child's agreement, explain
-the process at their level, and respect reluctance.
+825
+00:58:48,916 --> 00:58:53,807
+We invite the child's agreement,
+explain the process at their level,
 
-841
+826
+00:58:53,807 --> 00:58:55,141
+and respect reluctance.
+
+827
 00:58:55,141 --> 00:59:00,476
 Second, boundaries and dual relationships:
 a counselor who is also the child's
 
-842
-00:59:00,476 --> 00:59:04,033
-teacher, neighbour, or family friend faces
-divided loyalties,
+828
+00:59:00,476 --> 00:59:05,367
+teacher, neighbour, or family friend
+faces divided loyalties, and should refer
 
-843
-00:59:04,033 --> 00:59:07,146
-and should refer or clarify roles
-carefully.
+829
+00:59:05,367 --> 00:59:07,146
+or clarify roles carefully.
 
-844
-00:59:07,146 --> 00:59:11,592
-Third, cultural humility and
-self-awareness: our own assumptions about family,
+830
+00:59:07,146 --> 00:59:12,037
+Third, cultural humility and self-awareness:
+our own assumptions about family, gender,
 
-845
-00:59:11,592 --> 00:59:17,817
-gender, discipline, emotion, and success
-quietly shape what we notice and how we respond.
+831
+00:59:12,037 --> 00:59:16,617
+discipline, emotion, and success
+quietly shape what we notice and how we
 
-846
-00:59:17,817 --> 00:59:20,930
+832
+00:59:16,617 --> 00:59:17,817
+respond.
+
+833
+00:59:17,817 --> 00:59:21,819
 Regular supervision, personal reflection,
-accurate record keeping,
+accurate record keeping, and consultation
 
-847
-00:59:20,930 --> 00:59:24,932
-and consultation with colleagues are not
-signs of weakness;
+834
+00:59:21,819 --> 00:59:26,710
+with colleagues are not signs of
+weakness; they are the habits
 
-848
-00:59:24,932 --> 00:59:28,489
-they are the habits of a safe
-practitioner.
+835
+00:59:26,710 --> 00:59:28,489
+of a safe practitioner.
 
-849
-00:59:28,489 --> 00:59:31,601
+836
+00:59:28,489 --> 00:59:33,380
 When in doubt about an ethical dilemma,
+pause, consult your supervisor
 
-850
-00:59:31,601 --> 00:59:35,158
-pause, consult your supervisor and code of
-ethics,
+837
+00:59:33,380 --> 00:59:38,715
+and code of ethics, document your
+reasoning, and put the young person's
 
-851
-00:59:35,158 --> 00:59:40,494
-document your reasoning, and put the young
-person's safety at the centre.
+838
+00:59:38,715 --> 00:59:40,494
+safety at the centre.
 
-852
-00:59:51,386 --> 00:59:54,925
+839
+00:59:51,386 --> 00:59:55,633
 Let us now bring everything together
-through one continuous case,
+through one continuous case, and watch
 
-853
-00:59:54,925 --> 00:59:58,110
-and watch how different theories
+840
+00:59:55,633 --> 00:59:58,110
+how different theories
 illuminate the same story.
 
-854
-00:59:58,110 --> 01:00:02,357
-Meet Amara, thirteen years old. Over the
-past four months she has
+841
+00:59:58,110 --> 01:00:02,003
+Meet Amara, thirteen years
+old. Over the past four months she
 
-855
-01:00:02,357 --> 01:00:04,480
-stopped joining her friends at lunch,
+842
+01:00:02,003 --> 01:00:05,896
+has stopped joining her friends at
+lunch, comes home quiet, snaps
 
-856
-01:00:04,480 --> 01:00:07,311
-comes home quiet, snaps at her younger
-brother,
+843
+01:00:05,896 --> 01:00:10,142
+at her younger brother, and says
+she has stomach aches on school
 
-857
-01:00:07,311 --> 01:00:10,496
-and says she has stomach aches on school
-mornings.
+844
+01:00:10,142 --> 01:00:14,389
+mornings. Her mother is worried and
+says Amara used to love school.
 
-858
-01:00:10,496 --> 01:00:14,389
-Her mother is worried and says Amara used
-to love school.
-
-859
+845
 01:00:14,389 --> 01:00:18,282
-Her father travels often and says she
-should just be tougher.
+Her father travels often and
+says she should just be tougher.
 
-860
+846
 01:00:18,282 --> 01:00:22,528
 A psychodynamic counselor listens for the
 possible meaning of the stomach aches
 
-861
-01:00:22,528 --> 01:00:26,775
-and wonders whether a recent family move
-or a loss has not
+847
+01:00:22,528 --> 01:00:26,067
+and wonders whether a
+recent family move or a loss
 
-862
-01:00:26,775 --> 01:00:31,022
-been spoken about, and whether Amara is
-carrying a worry she believes
+848
+01:00:26,067 --> 01:00:30,314
+has not been spoken about, and
+whether Amara is carrying a worry
 
-863
-01:00:31,022 --> 01:00:33,499
-she must hide to protect her mother.
+849
+01:00:30,314 --> 01:00:33,499
+she believes she must
+hide to protect her mother.
 
-864
-01:00:33,499 --> 01:00:37,038
+850
+01:00:33,499 --> 01:00:37,392
 An attachment-focused counselor asks about
-the availability of a steady,
+the availability of a steady, comforting
 
-865
-01:00:37,038 --> 01:00:39,869
-comforting adult and how the family
+851
+01:00:37,392 --> 01:00:39,869
+adult and how the family
 handles separation.
 
-866
-01:00:39,869 --> 01:00:41,993
+852
+01:00:39,869 --> 01:00:44,116
 A behavioral counselor maps the pattern:
+does staying home or being excused
 
-867
-01:00:41,993 --> 01:00:46,239
-does staying home or being excused from
-school relieve the distress immediately
+853
+01:00:44,116 --> 01:00:47,655
+from school relieve the distress
+immediately and therefore maintain it?
 
-868
-01:00:46,239 --> 01:00:47,655
-and therefore maintain it?
-
-869
+854
 01:00:47,655 --> 01:00:51,902
 A cognitive counselor explores thoughts
 such as 'My friends have replaced me'
 
-870
-01:00:51,902 --> 01:00:56,856
-or 'If I go, I will be laughed at,' and
-checks the evidence gently.
+855
+01:00:51,902 --> 01:00:55,656
+or 'If I go, I will be
+laughed at,' and checks
 
-871
+856
+01:00:55,656 --> 01:00:56,856
+the evidence gently.
+
+857
 01:01:07,390 --> 01:01:11,883
-Now let us look at the same case through
-the remaining lenses.
+Now let us look at the same case
+through the remaining lenses.
 
-872
+858
 01:01:11,883 --> 01:01:16,375
 A family systems counselor notices that
 Amara's symptoms have coincided with her
 
-873
-01:01:16,375 --> 01:01:19,370
+859
+01:01:16,375 --> 01:01:20,493
 father's long absences and her mother's
-growing tiredness,
+growing tiredness, and wonders whether
 
-874
-01:01:19,370 --> 01:01:24,611
-and wonders whether the family has lost
-its way of talking about feelings together.
+860
+01:01:20,493 --> 01:01:24,611
+the family has lost its way of
+talking about feelings together.
 
-875
-01:01:24,611 --> 01:01:27,232
+861
+01:01:24,611 --> 01:01:29,104
 A solution-focused counselor asks about
-the exceptions:
+the exceptions: When in the last month
 
-876
-01:01:27,232 --> 01:01:31,725
-When in the last month did Amara feel even
-slightly more comfortable
+862
+01:01:29,104 --> 01:01:33,222
+did Amara feel even slightly more
+comfortable at school, and what
 
-877
-01:01:31,725 --> 01:01:34,720
-at school, and what was different that
-day?
+863
+01:01:33,222 --> 01:01:34,720
+was different that day?
 
-878
+864
 01:01:34,720 --> 01:01:39,212
 What would one small step up on a
 zero-to-ten scale look like?
 
-879
+865
 01:01:39,212 --> 01:01:43,705
-A narrative counselor helps Amara name the
-story that has taken over,
+A narrative counselor helps Amara
+name the story that has taken over,
 
-880
+866
 01:01:43,705 --> 01:01:48,197
-perhaps 'the Loneliness Story,' and notice
-the times she has resisted it,
+perhaps 'the Loneliness Story,' and
+notice the times she has resisted it,
 
-881
+867
 01:01:48,197 --> 01:01:51,192
 such as helping a new classmate last term.
 
-882
-01:01:51,192 --> 01:01:54,187
-A trauma-informed counselor checks gently
-for any bullying,
+868
+01:01:51,192 --> 01:01:55,685
+A trauma-informed counselor checks gently for
+any bullying, loss, or frightening event,
 
-883
-01:01:54,187 --> 01:01:58,680
-loss, or frightening event, while ensuring
-safety and choice at every step.
+869
+01:01:55,685 --> 01:01:58,680
+while ensuring safety and
+choice at every step.
 
-884
+870
 01:01:58,680 --> 01:02:01,675
-Notice that none of these counselors is
-wrong.
+Notice that none of these
+counselors is wrong.
 
-885
+871
 01:02:01,675 --> 01:02:06,167
 Each holds a partial truth. A skilled
 integration might begin with safety
 
-886
-01:02:06,167 --> 01:02:09,911
+872
+01:02:06,167 --> 01:02:10,660
 and relationship, use attachment and
-family work with the parents,
+family work with the parents, use gentle
 
-887
-01:02:09,911 --> 01:02:12,906
-use gentle cognitive and solution-focused
-tools with Amara,
+873
+01:02:10,660 --> 01:02:15,152
+cognitive and solution-focused tools with
+Amara, and measure progress every few sessions
 
-888
-01:02:12,906 --> 01:02:16,650
-and measure progress every few sessions
+874
+01:02:15,152 --> 01:02:16,650
 with simple, agreed goals.
 
-889
+875
 01:02:31,704 --> 01:02:36,773
-As we close, let us gather the essential
-takeaways of this lecture
+As we close, let us gather the
+essential takeaways of this lecture
 
-890
+876
 01:02:36,773 --> 01:02:41,420
-into a study guide you can return to
-throughout your programme.
+into a study guide you can
+return to throughout your programme.
 
-891
-01:02:41,420 --> 01:02:46,490
-First, a theory is an organised map of how
-people develop and
+877
+01:02:41,420 --> 01:02:46,067
+First, a theory is an organised
+map of how people develop
 
-892
-01:02:46,490 --> 01:02:50,292
-change; it makes our work clear, ethical,
-and explainable.
+878
+01:02:46,067 --> 01:02:50,292
+and change; it makes our work
+clear, ethical, and explainable.
 
-893
-01:02:50,292 --> 01:02:52,827
-Second, distinguish theory, approach, and
-technique,
+879
+01:02:50,292 --> 01:02:55,361
+Second, distinguish theory, approach,
+and technique, and never reach for a tool
 
-894
-01:02:52,827 --> 01:02:58,318
-and never reach for a tool before you
-understand the map behind it.
+880
+01:02:55,361 --> 01:02:58,318
+before you understand the map behind it.
 
-895
-01:02:58,318 --> 01:03:02,121
+881
+01:02:58,318 --> 01:03:03,388
 Third, the major lineages each answer a
-different question:
+different question: psychodynamic asks what
 
-896
-01:03:02,121 --> 01:03:06,345
-psychodynamic asks what lies beneath and
-how early relationships echo;
+882
+01:03:03,388 --> 01:03:08,457
+lies beneath and how early relationships
+echo; behavioral asks what the environment
 
-897
-01:03:06,345 --> 01:03:08,880
-behavioral asks what the environment
-rewards;
+883
+01:03:08,457 --> 01:03:13,527
+rewards; cognitive asks how thoughts shape
+feelings and actions; humanistic asks what
 
-898
-01:03:08,880 --> 01:03:12,259
-cognitive asks how thoughts shape feelings
-and actions;
+884
+01:03:13,527 --> 01:03:18,174
+blocks growth; developmental asks
+what is expected at this age; ecological
 
-899
-01:03:12,259 --> 01:03:17,329
-humanistic asks what blocks growth;
-developmental asks what is expected at this
+885
+01:03:18,174 --> 01:03:22,398
+and family systems ask what surrounding
+relationships and structures maintain
 
-900
-01:03:17,329 --> 01:03:21,976
-age; ecological and family systems ask
-what surrounding relationships and structures
+886
+01:03:22,398 --> 01:03:26,623
+the pattern; and brief, narrative, strengths-based,
+and trauma-informed approaches ask
 
-901
-01:03:21,976 --> 01:03:24,510
-maintain the pattern; and brief,
-narrative,
-
-902
-01:03:24,510 --> 01:03:28,313
-strengths-based, and trauma-informed
-approaches ask how to build safety,
-
-903
-01:03:28,313 --> 01:03:30,002
+887
+01:03:26,623 --> 01:03:30,002
+how to build safety,
 solutions, and preferred stories.
 
-904
-01:03:30,002 --> 01:03:32,959
-Fourth, young people are not small adults:
+888
+01:03:30,002 --> 01:03:34,649
+Fourth, young people are not small
+adults: match your language, methods,
 
-905
-01:03:32,959 --> 01:03:37,184
-match your language, methods, and goals to
-their developmental stage.
+889
+01:03:34,649 --> 01:03:37,184
+and goals to their developmental stage.
 
-906
-01:03:47,719 --> 01:03:51,003
+890
+01:03:47,719 --> 01:03:52,645
 Fifth, everyday examples are the
-laboratory of theory:
+laboratory of theory: a child who wets
 
-907
-01:03:51,003 --> 01:03:55,519
-a child who wets the bed after a new baby
-arrives,
+891
+01:03:52,645 --> 01:03:57,571
+the bed after a new baby arrives,
+a bedtime call that accidentally
 
-908
-01:03:55,519 --> 01:03:58,392
-a bedtime call that accidentally earns
-attention,
+892
+01:03:57,571 --> 01:04:02,087
+earns attention, a teenager who
+reads a delayed reply as rejection,
 
-909
-01:03:58,392 --> 01:04:02,087
-a teenager who reads a delayed reply as
-rejection,
+893
+01:04:02,087 --> 01:04:06,602
+a family whose conflict is
+quieted by a symptom, a boy
 
-910
-01:04:02,087 --> 01:04:05,781
-a family whose conflict is quieted by a
-symptom,
+894
+01:04:06,602 --> 01:04:10,707
+who is labelled aggressive
+yet once chose to walk away.
 
-911
-01:04:05,781 --> 01:04:10,707
-a boy who is labelled aggressive yet once
-chose to walk away.
+895
+01:04:10,707 --> 01:04:15,633
+Sixth, integration is not mixing
+ideas at random; it is a disciplined
 
-912
-01:04:10,707 --> 01:04:13,991
-Sixth, integration is not mixing ideas at
-random;
+896
+01:04:15,633 --> 01:04:19,328
+sequence that begins with safety, considers
+development, identifies maintaining
 
-913
-01:04:13,991 --> 01:04:17,686
-it is a disciplined sequence that begins
-with safety,
-
-914
-01:04:17,686 --> 01:04:21,380
-considers development, identifies
-maintaining patterns, honours the young person's
-
-915
-01:04:21,380 --> 01:04:25,075
+897
+01:04:19,328 --> 01:04:23,875
+patterns, honours the young person's
 goals, checks the evidence, and stays open
+
+898
+01:04:23,875 --> 01:04:25,075
 to revision.
 
-916
-01:04:25,075 --> 01:04:28,359
+899
+01:04:25,075 --> 01:04:29,590
 Seventh, ethics is the frame around every
-method:
+method: transparency about confidentiality
 
-917
-01:04:28,359 --> 01:04:31,643
-transparency about confidentiality with
-minors, consent and assent,
+900
+01:04:29,590 --> 01:04:33,695
+with minors, consent and assent, clear
+boundaries, cultural humility, documentation,
 
-918
-01:04:31,643 --> 01:04:34,927
-clear boundaries, cultural humility,
-documentation, and regular supervision.
+901
+01:04:33,695 --> 01:04:34,927
+and regular supervision.
 
-919
-01:04:34,927 --> 01:04:37,390
-Wherever you work, in a classroom,
+902
+01:04:34,927 --> 01:04:39,032
+Wherever you work, in a
+classroom, a clinic, a hospital,
 
-920
-01:04:37,390 --> 01:04:40,674
-a clinic, a hospital, or a community
-centre,
+903
+01:04:39,032 --> 01:04:43,547
+or a community centre, remember that
+the relationship is the foundation
 
-921
-01:04:40,674 --> 01:04:45,600
-remember that the relationship is the
-foundation on which every theory rests.
+904
+01:04:43,547 --> 01:04:45,600
+on which every theory rests.
 
-922
-01:04:45,600 --> 01:04:48,063
-Thank you for studying with us,
+905
+01:04:45,600 --> 01:04:50,115
+Thank you for studying with
+us, and we wish you excellence
 
-923
-01:04:48,063 --> 01:04:52,989
-and we wish you excellence in your
-practice with children and adolescents.
+906
+01:04:50,115 --> 01:04:52,989
+in your practice with
+children and adolescents.
 
