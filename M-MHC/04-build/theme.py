@@ -196,13 +196,17 @@ def footer(img, scene_no: str, chapter: str = ""):
     img.alpha_composite(band, (0, H - band_h))
     d = ImageDraw.Draw(img)
     d.line((0, H - band_h, W, H - band_h), fill=NAVY_LINE + (170,), width=2)
-    f = F(20, "medium")
-    draw_text(d, (96, H - band_h + 28), TITLE, f, MUTED, tracking=1.4)
-    fx = F(20, "semibold")
-    cw = text_width(d, CREDIT, fx, 1.4)
-    draw_text(d, ((W - cw) / 2 + 40, H - band_h + 28), CREDIT, fx, IVORY, tracking=1.4)
-    nw = text_width(d, scene_no, f, 1.4)
-    draw_text(d, (W - 96 - nw, H - band_h + 28), scene_no, f, TEAL, tracking=1.4)
+    f = F(19, "medium")
+    draw_text(d, (124, H - band_h + 29), TITLE, f, MUTED, tracking=1.5)
+    # locked author credit — right aligned, teal divider, scene number last
+    fx = F(19, "semibold")
+    cw = text_width(d, CREDIT, fx, 1.5)
+    nw = text_width(d, scene_no, f, 1.5)
+    cx = W - 124 - nw - 34 - cw
+    draw_text(d, (cx, H - band_h + 29), CREDIT, fx, IVORY, tracking=1.5)
+    d.rectangle((cx + cw + 15, H - band_h + 26, cx + cw + 17, H - band_h + 50),
+                fill=TEAL + (200,))
+    draw_text(d, (W - 124 - nw, H - band_h + 29), scene_no, f, TEAL, tracking=1.5)
 
 
 def chapter_tag(img, label: str, x=96, y=86, colour=TEAL):
