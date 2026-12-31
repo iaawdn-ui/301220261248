@@ -16,6 +16,7 @@
 | **This folder** — `CHAPTERS.md` | Chapter timestamps + all 80 slides with start times |
 | **This folder** — `captions/` | English subtitles (`.srt` and `.vtt`, 906 cues) — load next to the video in VLC, QuickTime, Windows Media Player or a web player |
 | **This folder** — `caption_preview_sample.mp4` | 30-second sample (02:00–02:30) with the captions burned in, so you can see exactly how they look before you load the sidecar file |
+| **This folder** — `TRANSCRIPT.md` / `TRANSCRIPT.txt` | Full timestamped transcript — read the whole lecture, search it, or cite a passage by its timestamp |
 | **This folder** — `audio/seg_000.mp3` … `seg_052.mp3` | All 53 narration clips |
 
 ## What is inside
@@ -25,6 +26,7 @@
 | `LECTURE_SCRIPT.md` | Complete narration script — **8,525 spoken words**, 53 segments |
 | `CHAPTERS.md` | Module chapter timestamps + full 80-slide index (jump straight to any topic) |
 | `captions/` | Sidecar English captions — `Fundamentals_of_Counseling_Theories.en.srt` and `.vtt`, generated from the script by `src/make_captions.py` |
+| `TRANSCRIPT.md` / `TRANSCRIPT.txt` | 8,525-word transcript in 15 module sections, 155 paragraphs, every paragraph stamped with its start time (Markdown and plain text) |
 | `PRODUCTION_PLAN.md` | Production blueprint and status log |
 | `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Rendered narrated opening section (11.76 min, 1080p) |
 | `assets/` | Hyper-photorealistic cover art + three section-opener illustrations |
