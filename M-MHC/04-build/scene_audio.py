@@ -10,6 +10,8 @@ import theme as T
 WORK = "/tmp/mhc_audio"
 LEAD = 0.9
 TAIL = 2.2
+# the closing chapter holds its credit plaque a little longer
+TAIL_BY_SCENE = {"13": 13.5}
 
 
 def scene_clips(scene):
@@ -32,7 +34,7 @@ def build_scene_audio(scene, workdir=WORK):
                     "-f", "concat", "-safe", "0", "-i", lst,
                     "-af", "highpass=f=80,acompressor=threshold=-18dB:ratio=2:attack=12:release=220",
                     "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", bed], check=True)
-    total = LEAD + E.media_duration(bed) + TAIL
+    total = LEAD + E.media_duration(bed) + TAIL_BY_SCENE.get(scene, TAIL)
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", bed,
                     "-af", f"adelay={int(LEAD*1000)}|{int(LEAD*1000)},apad",
                     "-t", f"{total:.2f}", "-ar", "48000", "-ac", "2",

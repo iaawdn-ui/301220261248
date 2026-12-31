@@ -31,7 +31,7 @@ import sys
 import theme as T
 
 ORDER = [f"{i:02d}" for i in range(14)]
-D = 0.70
+D = 0.50
 BS = chr(92)
 TMP = "/tmp/mhc_asm"
 

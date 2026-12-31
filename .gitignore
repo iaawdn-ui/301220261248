@@ -3,6 +3,7 @@ M-MHC/05-output/*.mp4
 M-MHC/05-output/*.mov
 # narration audio IS tracked — it is the irreplaceable asset of this production
 M-MHC/05-output/_audio/*
+M-MHC/05-output/parts/
 *.wav
 
 # ---- python ----
