@@ -94,8 +94,8 @@ def build(duration):
         tracks.append(E.Track(sb, x - 17, PATH_Y - 108, t0=4.6 + i * 0.22, dur=0.5, dy=14))
 
         # spotlight halo on the active stage
-        halo = glow_ring(120, 120, colour, radius=60)
-        tracks.append(E.Track(halo, x - 82, PATH_Y - 82, t0=t_in, dur=0.55, fade="in",
+        halo = glow_ring(78, 78, colour, radius=39)
+        tracks.append(E.Track(halo, x - 61, PATH_Y - 61, t0=t_in, dur=0.55, fade="in",
                               t_out=t_out, out_dur=0.45, out_dy=0))
 
     # ---------------- detail plates -----------------------------------
@@ -106,15 +106,16 @@ def build(duration):
         T.draw_text(d, (34, 26), f"STAGE {num}", T.F(19, "display2"), colour, tracking=3.4)
         T.draw_text(d, (34, 56), f"{name}  ·  {sub}", T.F(34, "black"), T.IVORY, tracking=0.8)
         d.rectangle((34, 116, w - 34, 118), fill=colour + (110,))
+        tracks.append(E.Track(box, 124, 540, t0=t_in, dur=0.7, dy=40, ease="outquart",
+                              t_out=t_out, out_dy=-26, out_dur=0.5))
         for j, b in enumerate(bullets):
             col = j % 2
             row = j // 2
-            bullet = E.text_layer(["—  " + b], T.F(21, "medium"), (206, 219, 240), tracking=0.2)
+            bullet = E.text_layer(["—  " + b], T.F(21, "medium"), (206, 219, 240),
+                                  tracking=0.2)
             tracks.append(E.Track(bullet, 124 + 38 + col * 800, 540 + 146 + row * 52,
                                   t0=t_in + 2.0 + j * 0.5, dur=0.5, dy=14,
                                   t_out=t_out, out_dy=-16, out_dur=0.4))
-        tracks.append(E.Track(box, 124, 540, t0=t_in, dur=0.7, dy=40, ease="outquart",
-                              t_out=t_out, out_dy=-26, out_dur=0.5))
 
     # ---------------- the illusion breaks ------------------------------
     crash = C.card(1672, 320, (255, 140, 120), fill=(14, 20, 46, 226))
