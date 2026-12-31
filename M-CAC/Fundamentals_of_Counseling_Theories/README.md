@@ -11,7 +11,7 @@
 |---|---|
 | **This folder** — `Fundamentals_of_Counseling_Theories_1080p.mp4` | The complete lecture, **65:04, 1920×1080, 30 fps**, single file (82 MB — encoded to stay inside GitHub's 100 MB file limit) |
 | **Google Drive → `M-CAC` → "Full Lecture (65 min, 1080p, single file) [corrected audio]"** | The same single-file master |
-| **Google Drive → `M-CAC` → "Full Lecture Part A / Part B"** | The lecture in two halves (00:00–32:32 and 32:32–65:04) for slower connections |
+| **Google Drive → `M-CAC` → "Full Lecture Part A / Part B"** | The lecture in two halves (00:00–32:48 and 32:48–65:04), split exactly on a block pause so no sentence is cut, for slower connections |
 | **This folder** — `Fundamentals_of_Counseling_Theories_Part1_1080p.mp4` | Opening-section preview, 11:46 |
 | **This folder** — `CHAPTERS.md` | Chapter timestamps + all 80 slides with start times |
 | **This folder** — `audio/seg_000.mp3` … `seg_052.mp3` | All 53 narration clips |
