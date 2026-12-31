@@ -455,28 +455,68 @@ def render(timeline, seg_dir, max_slides=None, log=print):
             log(f"  rendered slide {i+1}/{n}  ({s['title'][:48]})")
     return parts
 
-def build_audio(chunk_indices, out_wav, gap=1.2):
-    """Concatenate available narration clips with clean silence gaps."""
+def build_audio(chunk_indices, out_wav, gap=1.2, targets=None, total=None):
+    """Concatenate narration clips and pad each chunk to its slide-block duration.
+
+    `targets` maps chunk -> seconds of video that chunk occupies. Padding each clip to
+    its target keeps narration locked to the visuals at every chunk boundary, so the
+    track length equals the video length and nothing drifts.
+
+    (Earlier versions reused one shared silence source for every gap, which ffmpeg
+    duplicated into the neighbouring speech and corrupted the track - each gap now
+    gets its own source, and padding is done per chunk with apad.)
+    """
     audio_dir = os.path.join(ROOT, "audio")
     cmd = [ffmpeg(), "-y", "-loglevel", "error"]
-    filters, inputs = [], []
+    filters, inputs, present = [], [], []
     for c in chunk_indices:
         p = os.path.join(audio_dir, f"seg_{c:03d}.mp3")
         if os.path.exists(p):
+            idx = len(present)
             inputs += ["-i", p]
-            filters.append(f"[{len(inputs)//2-1}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo[a{len(inputs)//2-1}]")
-    n = len(inputs)//2
+            present.append(c)
+            chain = f"[{idx}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"
+            if targets and c in targets:
+                t = float(targets[c])
+                chain += f",apad=whole_dur={t:.3f},atrim=0:{t:.3f},asetpts=PTS-STARTPTS"
+            else:
+                chain += f",apad=pad_dur={gap}"
+            filters.append(chain + f"[a{idx}]")
+    n = len(present)
     if not n:
         raise RuntimeError("No audio clips found")
-    filters.append(f"anullsrc=r=48000:cl=stereo,atrim=duration={gap},asetpts=PTS-STARTPTS[g]")
-    seq = []
-    for i in range(n):
-        seq.append(f"[a{i}]")
-        if i < n-1: seq.append("[g]")
-    filters.append(f"{''.join(seq)}concat=n={2*n-1}:v=0:a=1[cat]")
-    filters.append(f"[cat]loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur=8[out]")
-    cmd += inputs + ["-filter_complex", ";".join(filters), "-map", "[out]", "-ar", "48000", "-ac", "2", out_wav]
+    seq = "".join(f"[a{i}]" for i in range(n))
+    filters.append(f"{seq}concat=n={n}:v=0:a=1[cat]")
+    tail = "loudnorm=I=-16:TP=-1.5:LRA=11"
+    if total:
+        tail += f",apad=whole_dur={float(total):.3f},atrim=0:{float(total):.3f}"
+    filters.append(f"[cat]{tail}[out]")
+    cmd += inputs + ["-filter_complex", ";".join(filters), "-map", "[out]",
+                     "-ar", "48000", "-ac", "2", out_wav]
     subprocess.run(cmd, check=True)
+
+def chunk_targets(timeline):
+    """Seconds of video each chunk occupies in the rendered timeline."""
+    out = {}
+    for item in timeline:
+        out[item["chunk"]] = out.get(item["chunk"], 0.0) + item["duration"]
+    return out
+
+def remux_audio(video_in, video_out, timeline, log=print):
+    """Replace the audio of an already-rendered video with a correctly built track."""
+    chunks = sorted(chunk_targets(timeline))
+    wav = os.path.join(os.path.dirname(video_out) or ".", "_narration_fixed.wav")
+    log(f"  building narration for chunks {chunks[0]}..{chunks[-1]} ...")
+    build_audio(chunks, wav, targets=chunk_targets(timeline),
+                total=sum(i["duration"] for i in timeline))
+    cmd = [ffmpeg(), "-y", "-loglevel", "error", "-i", video_in, "-i", wav,
+           "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
+           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2",
+           "-movflags", "+faststart", "-shortest", video_out]
+    subprocess.run(cmd, check=True)
+    if os.path.exists(wav):
+        os.remove(wav)
+    log(f"  wrote {video_out}  ({media_duration(video_out)/60:.2f} min)")
 
 def concat_video(parts, out_mp4, audio_wav=None, exact_duration=None):
     list_path = os.path.join(os.path.dirname(parts[0]), "concat.txt")
@@ -501,6 +541,8 @@ if __name__ == "__main__":
     ap.add_argument("--max-chunk", type=int, default=None)
     ap.add_argument("--out", default="preview_part1.mp4")
     ap.add_argument("--segments", default="render/part1")
+    ap.add_argument("--remux-audio", action="store_true",
+                    help="rebuild only the narration track and mux it onto the existing --out video")
     args = ap.parse_args()
     tl, total = build_timeline()
     if args.max_chunk is not None:
@@ -508,12 +550,20 @@ if __name__ == "__main__":
     print(f"Slides in scope: {len(tl)}   Estimated full runtime: {total/60:.2f} min")
     audio_chunks = [c for c in sorted(set(i["chunk"] for i in tl)) if os.path.exists(os.path.join(ROOT, "audio", f"seg_{c:03d}.mp3"))]
     print(f"Audio clips available: {len(audio_chunks)}  (chunks {min(audio_chunks)}..{max(audio_chunks)})")
+    if args.remux_audio:
+        src = os.path.join(ROOT, args.out)
+        tmp = src + ".new.mp4"
+        remux_audio(src, tmp, tl, log=lambda m: print(m, flush=True))
+        os.replace(tmp, src)
+        print("Re-muxed audio into", src, round(media_duration(src)/60, 2), "min")
+        raise SystemExit(0)
     parts = render(tl, args.segments, max_slides=args.max_slides,
                    log=lambda m: print(m, flush=True))
     n = len(parts)//2
     vid_dur = sum(i["duration"] for i in tl[:n])
     wav = os.path.join(ROOT, args.segments, "narration.wav")
-    build_audio(audio_chunks, wav)
+    build_audio(audio_chunks, wav, targets=chunk_targets(tl[:n]),
+                total=sum(i["duration"] for i in tl[:n]))
     outp = os.path.join(ROOT, args.out)
     concat_video(parts, outp, wav if len(audio_chunks) else None, exact_duration=vid_dur)
     print("WROTE", outp, "duration", round(media_duration(outp)/60, 2), "min")
