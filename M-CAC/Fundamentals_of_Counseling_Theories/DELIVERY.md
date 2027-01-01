@@ -20,6 +20,7 @@
 | `caption_preview_sample.mp4` — 30 s sample with captions burned in | MP4 (H.264/AAC) | 00:30, 1920×1080 | 727,486 B | `9f989e059148e2008d68b51495346ba411fdef87b72d2c5a8fa1e52a2a8315c0` |
 | `TRANSCRIPT.md` — timestamped transcript | Markdown | 8,525 words / 15 sections / 155 paragraphs | 56,252 B | `e3cfe26a745a65d84f9850df70777e7855b3caccad343b605c6f176850e8c564` |
 | `TRANSCRIPT.txt` — same transcript, plain text | Text | 8,525 words | 56,550 B | `bcd90970ccc045011331aab14185f7666939fabd46747f0c55c257444e0a106f` |
+| `SLIDES_Fundamentals_of_Counseling_Theories.pdf` — printable slide deck | PDF | 80 pages, 13.33 × 7.5 in (1920×1080 frames) | 10,485,679 B | `05ba0b797e833ca8d7869ce6a9b40d2beea1b925cb9fe70c7abd2c0997f7cc8c` |
 | `assets/` — hyper-photorealistic cover + 3 section openers | PNG / JPG | — | — | see `assets/` |
 | `src/` — storyboard (80 slides), 32 diagrams, renderer | Python | — | — | see `src/` |
 
@@ -71,6 +72,7 @@ EOF
 | Faith-content scan | regex scan of script, slides and chapter map | no faith-related teaching content |
 | Captions | generated from the script with the real segment starts; every cue ≤ 12 words / ≤ 88 characters / 2 lines, no cue ends on a function word, no cue on screen under 1.2 s | 906 cues, 0 overlaps, mean 3.59 s per cue, mean 15.8 characters/s, first cue 00:00.000, last ends 64:52.99 |
 | Transcript | derived from the caption cues, so the words are exactly what was narrated | 8,525 words, 155 paragraphs, word-for-word identical to `LECTURE_SCRIPT.md`, same 4,000 Hz sync anchors as the video |
+| Slide deck | one frame per slide taken from the finished master 1.5 s after the slide appears, so entrances have settled | 80 pages, footer credit `TRIUNE BIBLICAL UNIVERSITY GLOBAL EXTENSION, USA` on all 80, no re-render and no re-encode of the video |
 
 ## 5. Where the files live
 
